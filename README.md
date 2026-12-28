@@ -1,10 +1,12 @@
 <p align="center">
-  <img src="icon.svg" alt="Ember Relics Logo" width="128" />
+  <img src="assets/logo.png" alt="Ember Relics Logo" width="128" />
 </p>
 
 # Ember Relics
 
 **Ember Relics** é um jogo 3D *Top-Down Isométrico* de exploração e coleta sob pressão, com estética *Medieval Dark Fantasy*, desenvolvido na **Godot 4.7.2**.
+
+Meu objetivo com o projeto era fazer o jogo mais básico possível usando extritamente assets gratuitos e programar usando IA (Google Gemini/Antigravity). É o primeiro de um desafio pessoal de 30 projetos, onde vou aumentar gradativamente a complexidade do escopo com projetos do início ao fim.
 
 ## Sobre o Jogo
 
@@ -31,10 +33,12 @@ Explore ruínas escuras guiado apenas pela luz da sua tocha, gerencie sua estami
 
 ## Screenshots
 
-| Visão Isométrica (NE) | Visão Isométrica (SW) |
-| :---: | :---: |
-| ![Visão Isométrica NE](build/preview/iso_ne.png) | ![Visão Isométrica SW](build/preview/iso_sw.png) |
+![Main Menu](images/main-menu.png)
 
-| Visão Superior (Top-Down) |
-| :---: |
-| ![Visão Superior](build/preview/top_down.png) |
+![Play](images/play.png)
+
+![With Relic](images/with-relic.png)
+
+![You Lose](images/you-lose.png)
+
+![You Win](images/you-win.png)
