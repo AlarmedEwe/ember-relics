@@ -1,0 +1,5136 @@
+{
+	"asset_count": 270,
+	"assets": [
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/fantasy_props/Exports/glTF/Anvil.gltf",
+			"pivot_offset": [
+				-0.0614,
+				-0.0027,
+				0.0
+			],
+			"size_xyz": [
+				1.0816,
+				0.556,
+				0.4016
+			],
+			"snap_modules": {
+				"x": 1.0,
+				"y": 0.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/fantasy_props/Exports/glTF/Anvil_Log.gltf",
+			"pivot_offset": [
+				-0.0527,
+				-0.0014,
+				-0.0638
+			],
+			"size_xyz": [
+				0.9293,
+				1.0734,
+				0.8214
+			],
+			"snap_modules": {
+				"x": 1.0,
+				"y": 1.0,
+				"z": 1.0
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/fantasy_props/Exports/glTF/Axe_Bronze.gltf",
+			"pivot_offset": [
+				0.0486,
+				0.3806,
+				0.0
+			],
+			"size_xyz": [
+				0.2945,
+				0.8269,
+				0.046
+			],
+			"snap_modules": {
+				"x": 0.5,
+				"y": 1.0,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/fantasy_props/Exports/glTF/Bag.gltf",
+			"pivot_offset": [
+				0.0022,
+				-0.0024,
+				-0.0283
+			],
+			"size_xyz": [
+				0.6552,
+				0.7992,
+				0.5444
+			],
+			"snap_modules": {
+				"x": 0.5,
+				"y": 1.0,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/fantasy_props/Exports/glTF/Banner_1.gltf",
+			"pivot_offset": [
+				-0.8057,
+				1.5487,
+				-0.0023
+			],
+			"size_xyz": [
+				1.6131,
+				2.3922,
+				0.1906
+			],
+			"snap_modules": {
+				"x": 1.5,
+				"y": 2.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/fantasy_props/Exports/glTF/Banner_1_Cloth.gltf",
+			"pivot_offset": [
+				0.0028,
+				2.2464,
+				0.0054
+			],
+			"size_xyz": [
+				0.8102,
+				2.2464,
+				0.0568
+			],
+			"snap_modules": {
+				"x": 1.0,
+				"y": 2.0,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/fantasy_props/Exports/glTF/Banner_2.gltf",
+			"pivot_offset": [
+				-0.8057,
+				1.2336,
+				-0.0023
+			],
+			"size_xyz": [
+				1.6131,
+				2.0771,
+				0.1906
+			],
+			"snap_modules": {
+				"x": 1.5,
+				"y": 2.0,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/fantasy_props/Exports/glTF/Banner_2_Cloth.gltf",
+			"pivot_offset": [
+				0.0028,
+				1.9313,
+				0.0054
+			],
+			"size_xyz": [
+				0.8102,
+				1.9313,
+				0.0568
+			],
+			"snap_modules": {
+				"x": 1.0,
+				"y": 2.0,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/fantasy_props/Exports/glTF/Barrel.gltf",
+			"pivot_offset": [
+				0.0,
+				-0.0034,
+				0.0
+			],
+			"size_xyz": [
+				0.698,
+				0.898,
+				0.698
+			],
+			"snap_modules": {
+				"x": 0.5,
+				"y": 1.0,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/fantasy_props/Exports/glTF/Barrel_Apples.gltf",
+			"pivot_offset": [
+				0.0,
+				-0.0034,
+				0.0
+			],
+			"size_xyz": [
+				0.698,
+				0.898,
+				0.698
+			],
+			"snap_modules": {
+				"x": 0.5,
+				"y": 1.0,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/fantasy_props/Exports/glTF/Barrel_Holder.gltf",
+			"pivot_offset": [
+				0.0,
+				0.0063,
+				-0.0185
+			],
+			"size_xyz": [
+				1.3592,
+				1.2574,
+				0.741
+			],
+			"snap_modules": {
+				"x": 1.5,
+				"y": 1.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/fantasy_props/Exports/glTF/Bed_Twin1.gltf",
+			"pivot_offset": [
+				0.0,
+				-0.0005,
+				0.0
+			],
+			"size_xyz": [
+				1.8757,
+				0.8051,
+				2.4119
+			],
+			"snap_modules": {
+				"x": 2.0,
+				"y": 1.0,
+				"z": 2.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/fantasy_props/Exports/glTF/Bed_Twin2.gltf",
+			"pivot_offset": [
+				0.0,
+				-0.0005,
+				0.0
+			],
+			"size_xyz": [
+				1.8757,
+				0.7596,
+				2.4119
+			],
+			"snap_modules": {
+				"x": 2.0,
+				"y": 1.0,
+				"z": 2.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/fantasy_props/Exports/glTF/Bench.gltf",
+			"pivot_offset": [
+				0.0,
+				0.0073,
+				-0.005
+			],
+			"size_xyz": [
+				2.7767,
+				0.5332,
+				0.5343
+			],
+			"snap_modules": {
+				"x": 3.0,
+				"y": 0.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/fantasy_props/Exports/glTF/BookGroup_Medium_1.gltf",
+			"pivot_offset": [
+				0.0116,
+				0.0038,
+				0.0339
+			],
+			"size_xyz": [
+				1.0626,
+				0.2983,
+				0.2475
+			],
+			"snap_modules": {
+				"x": 1.0,
+				"y": 0.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/fantasy_props/Exports/glTF/BookGroup_Medium_2.gltf",
+			"pivot_offset": [
+				0.0,
+				0.0004,
+				0.0343
+			],
+			"size_xyz": [
+				1.1046,
+				0.2949,
+				0.2475
+			],
+			"snap_modules": {
+				"x": 1.0,
+				"y": 0.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/fantasy_props/Exports/glTF/BookGroup_Medium_3.gltf",
+			"pivot_offset": [
+				0.0074,
+				0.0005,
+				0.0348
+			],
+			"size_xyz": [
+				1.0419,
+				0.2949,
+				0.2475
+			],
+			"snap_modules": {
+				"x": 1.0,
+				"y": 0.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/fantasy_props/Exports/glTF/BookGroup_Small_1.gltf",
+			"pivot_offset": [
+				0.0283,
+				0.0045,
+				0.0081
+			],
+			"size_xyz": [
+				0.2893,
+				0.2983,
+				0.2256
+			],
+			"snap_modules": {
+				"x": 0.5,
+				"y": 0.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/fantasy_props/Exports/glTF/BookGroup_Small_2.gltf",
+			"pivot_offset": [
+				-0.0099,
+				0.0011,
+				0.0139
+			],
+			"size_xyz": [
+				0.2276,
+				0.2831,
+				0.2372
+			],
+			"snap_modules": {
+				"x": 0.5,
+				"y": 0.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/fantasy_props/Exports/glTF/BookGroup_Small_3.gltf",
+			"pivot_offset": [
+				-0.0185,
+				0.0011,
+				0.0139
+			],
+			"size_xyz": [
+				0.2448,
+				0.2774,
+				0.2372
+			],
+			"snap_modules": {
+				"x": 0.5,
+				"y": 0.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/fantasy_props/Exports/glTF/BookStand.gltf",
+			"pivot_offset": [
+				-0.0001,
+				0.0025,
+				-0.0001
+			],
+			"size_xyz": [
+				0.5071,
+				1.4468,
+				0.5112
+			],
+			"snap_modules": {
+				"x": 0.5,
+				"y": 1.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/fantasy_props/Exports/glTF/Book_5.gltf",
+			"pivot_offset": [
+				0.0141,
+				0.0318,
+				0.0
+			],
+			"size_xyz": [
+				0.2129,
+				0.0636,
+				0.2871
+			],
+			"snap_modules": {
+				"x": 0.5,
+				"y": 0.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/fantasy_props/Exports/glTF/Book_7.gltf",
+			"pivot_offset": [
+				0.0078,
+				0.0339,
+				0.0
+			],
+			"size_xyz": [
+				0.247,
+				0.0679,
+				0.3333
+			],
+			"snap_modules": {
+				"x": 0.5,
+				"y": 0.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/fantasy_props/Exports/glTF/Book_Simplified_Single.gltf",
+			"pivot_offset": [
+				-0.0034,
+				0.0008,
+				0.0159
+			],
+			"size_xyz": [
+				0.0646,
+				0.2683,
+				0.21
+			],
+			"snap_modules": {
+				"x": 0.5,
+				"y": 0.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/fantasy_props/Exports/glTF/Book_Stack_1.gltf",
+			"pivot_offset": [
+				0.0033,
+				-0.0012,
+				-0.0061
+			],
+			"size_xyz": [
+				0.2849,
+				0.2137,
+				0.2263
+			],
+			"snap_modules": {
+				"x": 0.5,
+				"y": 0.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/fantasy_props/Exports/glTF/Book_Stack_2.gltf",
+			"pivot_offset": [
+				0.003,
+				0.0014,
+				-0.0124
+			],
+			"size_xyz": [
+				0.2745,
+				0.1984,
+				0.2273
+			],
+			"snap_modules": {
+				"x": 0.5,
+				"y": 0.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/fantasy_props/Exports/glTF/Bookcase_2.gltf",
+			"pivot_offset": [
+				0.0,
+				0.0174,
+				0.0
+			],
+			"size_xyz": [
+				1.4612,
+				2.5449,
+				0.429
+			],
+			"snap_modules": {
+				"x": 1.5,
+				"y": 2.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/fantasy_props/Exports/glTF/Bottle_1.gltf",
+			"pivot_offset": [
+				-0.0006,
+				-0.0016,
+				0.0
+			],
+			"size_xyz": [
+				0.1127,
+				0.3647,
+				0.1129
+			],
+			"snap_modules": {
+				"x": 0.5,
+				"y": 0.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/fantasy_props/Exports/glTF/Bucket_Metal.gltf",
+			"pivot_offset": [
+				0.0,
+				0.0052,
+				-0.0177
+			],
+			"size_xyz": [
+				0.4854,
+				0.365,
+				0.449
+			],
+			"snap_modules": {
+				"x": 0.5,
+				"y": 0.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/fantasy_props/Exports/glTF/Bucket_Wooden_1.gltf",
+			"pivot_offset": [
+				-0.001,
+				-0.0007,
+				0.0077
+			],
+			"size_xyz": [
+				0.4339,
+				0.2928,
+				0.3835
+			],
+			"snap_modules": {
+				"x": 0.5,
+				"y": 0.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/fantasy_props/Exports/glTF/Cabinet.gltf",
+			"pivot_offset": [
+				0.0,
+				-0.0002,
+				0.002
+			],
+			"size_xyz": [
+				1.3618,
+				0.9974,
+				0.3571
+			],
+			"snap_modules": {
+				"x": 1.5,
+				"y": 1.0,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/fantasy_props/Exports/glTF/Cage_Small.gltf",
+			"pivot_offset": [
+				0.0061,
+				0.0425,
+				-0.0172
+			],
+			"size_xyz": [
+				0.8549,
+				0.8052,
+				0.8843
+			],
+			"snap_modules": {
+				"x": 1.0,
+				"y": 1.0,
+				"z": 1.0
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/fantasy_props/Exports/glTF/CandleStick.gltf",
+			"pivot_offset": [
+				0.0458,
+				-0.0015,
+				0.0
+			],
+			"size_xyz": [
+				0.2609,
+				0.1552,
+				0.1794
+			],
+			"snap_modules": {
+				"x": 0.5,
+				"y": 0.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/fantasy_props/Exports/glTF/CandleStick_Stand.gltf",
+			"pivot_offset": [
+				0.0005,
+				0.0079,
+				0.0
+			],
+			"size_xyz": [
+				0.7323,
+				1.3125,
+				0.7313
+			],
+			"snap_modules": {
+				"x": 0.5,
+				"y": 1.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/fantasy_props/Exports/glTF/CandleStick_Triple.gltf",
+			"pivot_offset": [
+				-0.003,
+				0.0008,
+				-0.0022
+			],
+			"size_xyz": [
+				0.4423,
+				0.4633,
+				0.1364
+			],
+			"snap_modules": {
+				"x": 0.5,
+				"y": 0.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/fantasy_props/Exports/glTF/Candle_1.gltf",
+			"pivot_offset": [
+				0.0001,
+				-0.0007,
+				0.0034
+			],
+			"size_xyz": [
+				0.0939,
+				0.132,
+				0.1079
+			],
+			"snap_modules": {
+				"x": 0.5,
+				"y": 0.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/fantasy_props/Exports/glTF/Candle_2.gltf",
+			"pivot_offset": [
+				-0.0004,
+				-0.0023,
+				0.0011
+			],
+			"size_xyz": [
+				0.0944,
+				0.2511,
+				0.0975
+			],
+			"snap_modules": {
+				"x": 0.5,
+				"y": 0.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/fantasy_props/Exports/glTF/Carrot.gltf",
+			"pivot_offset": [
+				0.0246,
+				0.2378,
+				-0.004
+			],
+			"size_xyz": [
+				0.1799,
+				0.5658,
+				0.222
+			],
+			"snap_modules": {
+				"x": 0.5,
+				"y": 0.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/fantasy_props/Exports/glTF/Cauldron.gltf",
+			"pivot_offset": [
+				0.0,
+				0.0028,
+				0.0
+			],
+			"size_xyz": [
+				0.9891,
+				0.8155,
+				0.944
+			],
+			"snap_modules": {
+				"x": 1.0,
+				"y": 1.0,
+				"z": 1.0
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/fantasy_props/Exports/glTF/Chain_Coil.gltf",
+			"pivot_offset": [
+				0.0466,
+				-0.0047,
+				-0.0475
+			],
+			"size_xyz": [
+				1.0703,
+				0.0872,
+				0.9077
+			],
+			"snap_modules": {
+				"x": 1.0,
+				"y": 0.5,
+				"z": 1.0
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/fantasy_props/Exports/glTF/Chair_1.gltf",
+			"pivot_offset": [
+				0.0,
+				0.0027,
+				0.0171
+			],
+			"size_xyz": [
+				0.5805,
+				1.1233,
+				0.5489
+			],
+			"snap_modules": {
+				"x": 0.5,
+				"y": 1.0,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/fantasy_props/Exports/glTF/Chalice.gltf",
+			"pivot_offset": [
+				0.0,
+				0.0009,
+				0.0
+			],
+			"size_xyz": [
+				0.1184,
+				0.2567,
+				0.1245
+			],
+			"snap_modules": {
+				"x": 0.5,
+				"y": 0.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/fantasy_props/Exports/glTF/Chandelier.gltf",
+			"pivot_offset": [
+				0.0,
+				1.4217,
+				0.0
+			],
+			"size_xyz": [
+				1.3025,
+				1.4576,
+				1.3025
+			],
+			"snap_modules": {
+				"x": 1.5,
+				"y": 1.5,
+				"z": 1.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/fantasy_props/Exports/glTF/Chest_Wood.gltf",
+			"pivot_offset": [
+				0.0004,
+				0.0227,
+				0.0
+			],
+			"size_xyz": [
+				1.276,
+				0.7152,
+				0.7554
+			],
+			"snap_modules": {
+				"x": 1.5,
+				"y": 0.5,
+				"z": 1.0
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/fantasy_props/Exports/glTF/Coin.gltf",
+			"pivot_offset": [
+				0.0,
+				0.0341,
+				0.0
+			],
+			"size_xyz": [
+				0.0683,
+				0.0683,
+				0.0145
+			],
+			"snap_modules": {
+				"x": 0.5,
+				"y": 0.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/fantasy_props/Exports/glTF/Coin_Pile.gltf",
+			"pivot_offset": [
+				-0.0003,
+				0.0035,
+				-0.0013
+			],
+			"size_xyz": [
+				0.1975,
+				0.0735,
+				0.1542
+			],
+			"snap_modules": {
+				"x": 0.5,
+				"y": 0.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/fantasy_props/Exports/glTF/Coin_Pile_2.gltf",
+			"pivot_offset": [
+				0.0305,
+				-0.0003,
+				-0.0029
+			],
+			"size_xyz": [
+				0.2787,
+				0.0584,
+				0.2002
+			],
+			"snap_modules": {
+				"x": 0.5,
+				"y": 0.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/fantasy_props/Exports/glTF/Crate_Metal.gltf",
+			"pivot_offset": [
+				0.0,
+				-0.0026,
+				0.0
+			],
+			"size_xyz": [
+				0.8639,
+				0.8679,
+				0.8659
+			],
+			"snap_modules": {
+				"x": 1.0,
+				"y": 1.0,
+				"z": 1.0
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/fantasy_props/Exports/glTF/Crate_Wooden.gltf",
+			"pivot_offset": [
+				0.0047,
+				0.0524,
+				0.0
+			],
+			"size_xyz": [
+				0.8423,
+				0.9309,
+				0.9083
+			],
+			"snap_modules": {
+				"x": 1.0,
+				"y": 1.0,
+				"z": 1.0
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/fantasy_props/Exports/glTF/Dummy.gltf",
+			"pivot_offset": [
+				-0.0002,
+				0.0029,
+				-0.0002
+			],
+			"size_xyz": [
+				0.8085,
+				1.8627,
+				0.5846
+			],
+			"snap_modules": {
+				"x": 1.0,
+				"y": 2.0,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/fantasy_props/Exports/glTF/FarmCrate_Apple.gltf",
+			"pivot_offset": [
+				0.0,
+				0.016,
+				0.0
+			],
+			"size_xyz": [
+				0.7138,
+				0.2438,
+				0.4142
+			],
+			"snap_modules": {
+				"x": 0.5,
+				"y": 0.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/fantasy_props/Exports/glTF/FarmCrate_Carrot.gltf",
+			"pivot_offset": [
+				0.0,
+				0.016,
+				0.0764
+			],
+			"size_xyz": [
+				0.7138,
+				0.4113,
+				0.567
+			],
+			"snap_modules": {
+				"x": 0.5,
+				"y": 0.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/fantasy_props/Exports/glTF/FarmCrate_Empty.gltf",
+			"pivot_offset": [
+				0.0,
+				0.016,
+				0.0
+			],
+			"size_xyz": [
+				0.7138,
+				0.2438,
+				0.4142
+			],
+			"snap_modules": {
+				"x": 0.5,
+				"y": 0.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/fantasy_props/Exports/glTF/Key_Gold.gltf",
+			"pivot_offset": [
+				0.0,
+				0.0063,
+				-0.0098
+			],
+			"size_xyz": [
+				0.0581,
+				0.0123,
+				0.1223
+			],
+			"snap_modules": {
+				"x": 0.5,
+				"y": 0.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/fantasy_props/Exports/glTF/Key_Metal.gltf",
+			"pivot_offset": [
+				0.0007,
+				0.0063,
+				-0.003
+			],
+			"size_xyz": [
+				0.048,
+				0.0124,
+				0.111
+			],
+			"snap_modules": {
+				"x": 0.5,
+				"y": 0.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/fantasy_props/Exports/glTF/Lantern_Wall.gltf",
+			"pivot_offset": [
+				0.0,
+				-0.0818,
+				-0.6002
+			],
+			"size_xyz": [
+				0.3573,
+				1.337,
+				1.3023
+			],
+			"snap_modules": {
+				"x": 0.5,
+				"y": 1.5,
+				"z": 1.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/fantasy_props/Exports/glTF/Mug.gltf",
+			"pivot_offset": [
+				-0.0257,
+				0.0046,
+				0.0013
+			],
+			"size_xyz": [
+				0.1921,
+				0.1839,
+				0.1468
+			],
+			"snap_modules": {
+				"x": 0.5,
+				"y": 0.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/fantasy_props/Exports/glTF/Nightstand_Shelf.gltf",
+			"pivot_offset": [
+				0.0,
+				0.0062,
+				-0.0036
+			],
+			"size_xyz": [
+				0.6933,
+				1.2156,
+				0.3935
+			],
+			"snap_modules": {
+				"x": 0.5,
+				"y": 1.0,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/fantasy_props/Exports/glTF/Peg_Rack.gltf",
+			"pivot_offset": [
+				0.0,
+				0.1739,
+				-0.0478
+			],
+			"size_xyz": [
+				1.1839,
+				0.3479,
+				0.0957
+			],
+			"snap_modules": {
+				"x": 1.0,
+				"y": 0.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/fantasy_props/Exports/glTF/Pickaxe_Bronze.gltf",
+			"pivot_offset": [
+				0.0039,
+				0.4939,
+				0.0
+			],
+			"size_xyz": [
+				0.8129,
+				1.1976,
+				0.1357
+			],
+			"snap_modules": {
+				"x": 1.0,
+				"y": 1.0,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/fantasy_props/Exports/glTF/Pot_1.gltf",
+			"pivot_offset": [
+				0.0,
+				0.0226,
+				0.0
+			],
+			"size_xyz": [
+				0.5393,
+				0.2238,
+				0.486
+			],
+			"snap_modules": {
+				"x": 0.5,
+				"y": 0.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/fantasy_props/Exports/glTF/Pot_1_Lid.gltf",
+			"pivot_offset": [
+				0.0,
+				0.0226,
+				0.0
+			],
+			"size_xyz": [
+				0.5393,
+				0.2805,
+				0.486
+			],
+			"snap_modules": {
+				"x": 0.5,
+				"y": 0.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/fantasy_props/Exports/glTF/Potion_1.gltf",
+			"pivot_offset": [
+				0.0,
+				0.0004,
+				0.0
+			],
+			"size_xyz": [
+				0.1139,
+				0.1404,
+				0.1139
+			],
+			"snap_modules": {
+				"x": 0.5,
+				"y": 0.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/fantasy_props/Exports/glTF/Potion_2.gltf",
+			"pivot_offset": [
+				0.0,
+				0.0002,
+				0.0
+			],
+			"size_xyz": [
+				0.1274,
+				0.2615,
+				0.1274
+			],
+			"snap_modules": {
+				"x": 0.5,
+				"y": 0.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/fantasy_props/Exports/glTF/Potion_4.gltf",
+			"pivot_offset": [
+				0.0,
+				0.0002,
+				0.0
+			],
+			"size_xyz": [
+				0.1477,
+				0.2006,
+				0.1477
+			],
+			"snap_modules": {
+				"x": 0.5,
+				"y": 0.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/fantasy_props/Exports/glTF/Pouch_Large.gltf",
+			"pivot_offset": [
+				0.001,
+				-0.0007,
+				-0.0119
+			],
+			"size_xyz": [
+				0.2255,
+				0.1591,
+				0.1198
+			],
+			"snap_modules": {
+				"x": 0.5,
+				"y": 0.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/fantasy_props/Exports/glTF/Rope_1.gltf",
+			"pivot_offset": [
+				0.0069,
+				0.0269,
+				0.0286
+			],
+			"size_xyz": [
+				0.5574,
+				0.0979,
+				0.6063
+			],
+			"snap_modules": {
+				"x": 0.5,
+				"y": 0.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/fantasy_props/Exports/glTF/Rope_2.gltf",
+			"pivot_offset": [
+				-0.0206,
+				0.0033,
+				0.023
+			],
+			"size_xyz": [
+				0.8078,
+				0.1236,
+				0.845
+			],
+			"snap_modules": {
+				"x": 1.0,
+				"y": 0.5,
+				"z": 1.0
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/fantasy_props/Exports/glTF/Rope_3.gltf",
+			"pivot_offset": [
+				0.2156,
+				0.0271,
+				0.0373
+			],
+			"size_xyz": [
+				1.228,
+				0.1018,
+				0.9508
+			],
+			"snap_modules": {
+				"x": 1.0,
+				"y": 0.5,
+				"z": 1.0
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/fantasy_props/Exports/glTF/Scroll_1.gltf",
+			"pivot_offset": [
+				-0.0013,
+				-0.001,
+				-0.0061
+			],
+			"size_xyz": [
+				0.2439,
+				0.0588,
+				0.0631
+			],
+			"snap_modules": {
+				"x": 0.5,
+				"y": 0.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/fantasy_props/Exports/glTF/Scroll_2.gltf",
+			"pivot_offset": [
+				-0.0038,
+				-0.0004,
+				-0.0064
+			],
+			"size_xyz": [
+				0.2329,
+				0.0587,
+				0.0637
+			],
+			"snap_modules": {
+				"x": 0.5,
+				"y": 0.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/fantasy_props/Exports/glTF/Shelf_Arch.gltf",
+			"pivot_offset": [
+				0.0,
+				0.6145,
+				-0.151
+			],
+			"size_xyz": [
+				1.2452,
+				1.5892,
+				0.3116
+			],
+			"snap_modules": {
+				"x": 1.0,
+				"y": 1.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/fantasy_props/Exports/glTF/Shelf_Simple.gltf",
+			"pivot_offset": [
+				0.0006,
+				0.2011,
+				-0.1897
+			],
+			"size_xyz": [
+				1.1839,
+				0.3087,
+				0.2923
+			],
+			"snap_modules": {
+				"x": 1.0,
+				"y": 0.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/fantasy_props/Exports/glTF/Shelf_Small_Bottles.gltf",
+			"pivot_offset": [
+				0.0001,
+				0.0191,
+				-0.1524
+			],
+			"size_xyz": [
+				1.1371,
+				0.6474,
+				0.2846
+			],
+			"snap_modules": {
+				"x": 1.0,
+				"y": 0.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/fantasy_props/Exports/glTF/Shield_Wooden.gltf",
+			"pivot_offset": [
+				0.0,
+				0.3104,
+				-0.0886
+			],
+			"size_xyz": [
+				0.6146,
+				0.6209,
+				0.1788
+			],
+			"snap_modules": {
+				"x": 0.5,
+				"y": 0.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/fantasy_props/Exports/glTF/SmallBottle.gltf",
+			"pivot_offset": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"size_xyz": [
+				0.0604,
+				0.1195,
+				0.0492
+			],
+			"snap_modules": {
+				"x": 0.5,
+				"y": 0.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/fantasy_props/Exports/glTF/SmallBottles_1.gltf",
+			"pivot_offset": [
+				0.0054,
+				-0.0013,
+				0.0
+			],
+			"size_xyz": [
+				0.2151,
+				0.1454,
+				0.0558
+			],
+			"snap_modules": {
+				"x": 0.5,
+				"y": 0.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/fantasy_props/Exports/glTF/Stall_Cart_Empty.gltf",
+			"pivot_offset": [
+				0.5965,
+				0.0039,
+				0.0
+			],
+			"size_xyz": [
+				3.0205,
+				2.6318,
+				1.0597
+			],
+			"snap_modules": {
+				"x": 3.0,
+				"y": 2.5,
+				"z": 1.0
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/fantasy_props/Exports/glTF/Stall_Empty.gltf",
+			"pivot_offset": [
+				0.0,
+				0.0048,
+				-0.0054
+			],
+			"size_xyz": [
+				1.8449,
+				2.6272,
+				0.9323
+			],
+			"snap_modules": {
+				"x": 2.0,
+				"y": 2.5,
+				"z": 1.0
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/fantasy_props/Exports/glTF/Stool.gltf",
+			"pivot_offset": [
+				0.0003,
+				0.0064,
+				0.0003
+			],
+			"size_xyz": [
+				0.4746,
+				0.5887,
+				0.4746
+			],
+			"snap_modules": {
+				"x": 0.5,
+				"y": 0.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/fantasy_props/Exports/glTF/Sword_Bronze.gltf",
+			"pivot_offset": [
+				0.0,
+				0.2081,
+				0.0
+			],
+			"size_xyz": [
+				0.2666,
+				1.1322,
+				0.0654
+			],
+			"snap_modules": {
+				"x": 0.5,
+				"y": 1.0,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/fantasy_props/Exports/glTF/Table_Fork.gltf",
+			"pivot_offset": [
+				0.0004,
+				0.0031,
+				0.0488
+			],
+			"size_xyz": [
+				0.0505,
+				0.0062,
+				0.2626
+			],
+			"snap_modules": {
+				"x": 0.5,
+				"y": 0.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/fantasy_props/Exports/glTF/Table_Knife.gltf",
+			"pivot_offset": [
+				0.0075,
+				0.0031,
+				0.0608
+			],
+			"size_xyz": [
+				0.0417,
+				0.0062,
+				0.2866
+			],
+			"snap_modules": {
+				"x": 0.5,
+				"y": 0.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/fantasy_props/Exports/glTF/Table_Large.gltf",
+			"pivot_offset": [
+				0.0,
+				-0.0013,
+				-0.0063
+			],
+			"size_xyz": [
+				2.8485,
+				0.8134,
+				1.0967
+			],
+			"snap_modules": {
+				"x": 3.0,
+				"y": 1.0,
+				"z": 1.0
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/fantasy_props/Exports/glTF/Table_Plate.gltf",
+			"pivot_offset": [
+				-0.0001,
+				0.0008,
+				0.0
+			],
+			"size_xyz": [
+				0.3333,
+				0.0202,
+				0.3369
+			],
+			"snap_modules": {
+				"x": 0.5,
+				"y": 0.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/fantasy_props/Exports/glTF/Table_Spoon.gltf",
+			"pivot_offset": [
+				-0.0004,
+				0.0151,
+				0.0534
+			],
+			"size_xyz": [
+				0.046,
+				0.0182,
+				0.2718
+			],
+			"snap_modules": {
+				"x": 0.5,
+				"y": 0.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/fantasy_props/Exports/glTF/Torch_Metal.gltf",
+			"pivot_offset": [
+				0.0,
+				0.2776,
+				-0.1943
+			],
+			"size_xyz": [
+				0.2232,
+				0.6482,
+				0.3884
+			],
+			"snap_modules": {
+				"x": 0.5,
+				"y": 0.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/fantasy_props/Exports/glTF/Vase_2.gltf",
+			"pivot_offset": [
+				0.0,
+				0.0009,
+				0.0
+			],
+			"size_xyz": [
+				0.6947,
+				0.5163,
+				0.6947
+			],
+			"snap_modules": {
+				"x": 0.5,
+				"y": 0.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/fantasy_props/Exports/glTF/Vase_4.gltf",
+			"pivot_offset": [
+				0.0,
+				-0.0008,
+				0.0
+			],
+			"size_xyz": [
+				0.3596,
+				0.4855,
+				0.3596
+			],
+			"snap_modules": {
+				"x": 0.5,
+				"y": 0.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/fantasy_props/Exports/glTF/Vase_Rubble_Medium.gltf",
+			"pivot_offset": [
+				-0.0188,
+				-0.0032,
+				-0.0213
+			],
+			"size_xyz": [
+				0.7969,
+				0.1746,
+				0.5984
+			],
+			"snap_modules": {
+				"x": 1.0,
+				"y": 0.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/fantasy_props/Exports/glTF/WeaponStand.gltf",
+			"pivot_offset": [
+				0.0,
+				0.0034,
+				0.0031
+			],
+			"size_xyz": [
+				1.3862,
+				1.1093,
+				0.9831
+			],
+			"snap_modules": {
+				"x": 1.5,
+				"y": 1.0,
+				"z": 1.0
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/fantasy_props/Exports/glTF/Whetstone.gltf",
+			"pivot_offset": [
+				-0.0077,
+				-0.0029,
+				-0.076
+			],
+			"size_xyz": [
+				1.1409,
+				1.1699,
+				0.9018
+			],
+			"snap_modules": {
+				"x": 1.0,
+				"y": 1.0,
+				"z": 1.0
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/fantasy_props/Exports/glTF/Workbench.gltf",
+			"pivot_offset": [
+				0.0,
+				-0.0002,
+				0.0027
+			],
+			"size_xyz": [
+				2.0191,
+				0.8946,
+				1.0242
+			],
+			"snap_modules": {
+				"x": 2.0,
+				"y": 1.0,
+				"z": 1.0
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/fantasy_props/Exports/glTF/Workbench_Drawers.gltf",
+			"pivot_offset": [
+				-0.516,
+				-0.8842,
+				0.3455
+			],
+			"size_xyz": [
+				0.4231,
+				0.2423,
+				0.299
+			],
+			"snap_modules": {
+				"x": 0.5,
+				"y": 0.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Balcony_Cross_Corner.gltf",
+			"pivot_offset": [
+				-0.0521,
+				0.1051,
+				0.0521
+			],
+			"size_xyz": [
+				2.1043,
+				1.2299,
+				2.1043
+			],
+			"snap_modules": {
+				"x": 2.0,
+				"y": 1.0,
+				"z": 2.0
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Balcony_Cross_Straight.gltf",
+			"pivot_offset": [
+				0.0,
+				0.1051,
+				-1.0011
+			],
+			"size_xyz": [
+				2.0,
+				1.2299,
+				0.2063
+			],
+			"snap_modules": {
+				"x": 2.0,
+				"y": 1.0,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Balcony_Simple_Corner.gltf",
+			"pivot_offset": [
+				-0.0521,
+				0.1051,
+				0.0521
+			],
+			"size_xyz": [
+				2.1043,
+				1.2299,
+				2.1043
+			],
+			"snap_modules": {
+				"x": 2.0,
+				"y": 1.0,
+				"z": 2.0
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Balcony_Simple_Straight.gltf",
+			"pivot_offset": [
+				0.0,
+				0.1051,
+				-1.0011
+			],
+			"size_xyz": [
+				2.0,
+				1.2299,
+				0.2063
+			],
+			"snap_modules": {
+				"x": 2.0,
+				"y": 1.0,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Corner_ExteriorWide_Brick.gltf",
+			"pivot_offset": [
+				0.1337,
+				0.0185,
+				-0.156
+			],
+			"size_xyz": [
+				0.7123,
+				3.0428,
+				0.7564
+			],
+			"snap_modules": {
+				"x": 0.5,
+				"y": 3.0,
+				"z": 1.0
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Corner_ExteriorWide_Wood.gltf",
+			"pivot_offset": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"size_xyz": [
+				0.2905,
+				3.0,
+				0.3312
+			],
+			"snap_modules": {
+				"x": 0.5,
+				"y": 3.0,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Corner_Exterior_Brick.gltf",
+			"pivot_offset": [
+				0.0876,
+				0.0071,
+				-0.0888
+			],
+			"size_xyz": [
+				0.5307,
+				3.0156,
+				0.5758
+			],
+			"snap_modules": {
+				"x": 0.5,
+				"y": 3.0,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Corner_Exterior_TopDown.gltf",
+			"pivot_offset": [
+				0.046,
+				-0.6496,
+				-0.046
+			],
+			"size_xyz": [
+				0.093,
+				2.4672,
+				0.093
+			],
+			"snap_modules": {
+				"x": 0.5,
+				"y": 2.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Corner_Exterior_TopOnly.gltf",
+			"pivot_offset": [
+				0.0459,
+				-2.8832,
+				-0.0459
+			],
+			"size_xyz": [
+				0.0928,
+				0.2335,
+				0.0928
+			],
+			"snap_modules": {
+				"x": 0.5,
+				"y": 0.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Corner_Exterior_Wood.gltf",
+			"pivot_offset": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"size_xyz": [
+				0.2102,
+				3.0,
+				0.2396
+			],
+			"snap_modules": {
+				"x": 0.5,
+				"y": 3.0,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Corner_Interior_Big.gltf",
+			"pivot_offset": [
+				-0.1573,
+				0.0,
+				0.1398
+			],
+			"size_xyz": [
+				0.3331,
+				3.0,
+				0.3681
+			],
+			"snap_modules": {
+				"x": 0.5,
+				"y": 3.0,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Corner_Interior_Small.gltf",
+			"pivot_offset": [
+				-0.3,
+				0.0,
+				0.3
+			],
+			"size_xyz": [
+				0.2102,
+				3.0,
+				0.2396
+			],
+			"snap_modules": {
+				"x": 0.5,
+				"y": 3.0,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/DoorFrame_Flat_Brick.gltf",
+			"pivot_offset": [
+				0.0009,
+				0.0017,
+				0.048
+			],
+			"size_xyz": [
+				1.5746,
+				2.3757,
+				0.4943
+			],
+			"snap_modules": {
+				"x": 1.5,
+				"y": 2.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/DoorFrame_Flat_WoodDark.gltf",
+			"pivot_offset": [
+				-0.0008,
+				0.0085,
+				0.0491
+			],
+			"size_xyz": [
+				1.574,
+				2.3123,
+				0.3885
+			],
+			"snap_modules": {
+				"x": 1.5,
+				"y": 2.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/DoorFrame_Round_Brick.gltf",
+			"pivot_offset": [
+				0.0026,
+				0.0017,
+				0.0565
+			],
+			"size_xyz": [
+				1.6031,
+				2.5862,
+				0.4772
+			],
+			"snap_modules": {
+				"x": 1.5,
+				"y": 2.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/DoorFrame_Round_WoodDark.gltf",
+			"pivot_offset": [
+				0.0,
+				0.0085,
+				-0.0295
+			],
+			"size_xyz": [
+				1.407,
+				2.5634,
+				0.539
+			],
+			"snap_modules": {
+				"x": 1.5,
+				"y": 2.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Door_1_Flat.gltf",
+			"pivot_offset": [
+				-0.5127,
+				-0.0352,
+				-0.0028
+			],
+			"size_xyz": [
+				1.1179,
+				2.0997,
+				0.1207
+			],
+			"snap_modules": {
+				"x": 1.0,
+				"y": 2.0,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Door_1_Round.gltf",
+			"pivot_offset": [
+				-0.5137,
+				-0.0331,
+				-0.0028
+			],
+			"size_xyz": [
+				1.12,
+				2.3182,
+				0.1207
+			],
+			"snap_modules": {
+				"x": 1.0,
+				"y": 2.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Door_2_Flat.gltf",
+			"pivot_offset": [
+				-0.5142,
+				-0.0396,
+				0.0032
+			],
+			"size_xyz": [
+				1.1138,
+				2.1004,
+				0.2609
+			],
+			"snap_modules": {
+				"x": 1.0,
+				"y": 2.0,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Door_2_Round.gltf",
+			"pivot_offset": [
+				-0.5151,
+				-0.0283,
+				0.0032
+			],
+			"size_xyz": [
+				1.1154,
+				2.3275,
+				0.2609
+			],
+			"snap_modules": {
+				"x": 1.0,
+				"y": 2.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Door_4_Flat.gltf",
+			"pivot_offset": [
+				-0.5127,
+				-0.0352,
+				0.0129
+			],
+			"size_xyz": [
+				1.1179,
+				2.0919,
+				0.2093
+			],
+			"snap_modules": {
+				"x": 1.0,
+				"y": 2.0,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Door_4_Round.gltf",
+			"pivot_offset": [
+				-0.5142,
+				-0.0331,
+				0.0129
+			],
+			"size_xyz": [
+				1.1147,
+				2.3228,
+				0.2093
+			],
+			"snap_modules": {
+				"x": 1.0,
+				"y": 2.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Door_8_Flat.gltf",
+			"pivot_offset": [
+				-0.5127,
+				-0.0352,
+				0.008
+			],
+			"size_xyz": [
+				1.1179,
+				2.0993,
+				0.1995
+			],
+			"snap_modules": {
+				"x": 1.0,
+				"y": 2.0,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Door_8_Round.gltf",
+			"pivot_offset": [
+				-0.5126,
+				-0.0331,
+				0.008
+			],
+			"size_xyz": [
+				1.1516,
+				2.324,
+				0.1995
+			],
+			"snap_modules": {
+				"x": 1.0,
+				"y": 2.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Floor_Brick.gltf",
+			"pivot_offset": [
+				0.0,
+				0.01,
+				0.0
+			],
+			"size_xyz": [
+				2.0,
+				0.02,
+				2.0
+			],
+			"snap_modules": {
+				"x": 2.0,
+				"y": 0.5,
+				"z": 2.0
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Floor_RedBrick.gltf",
+			"pivot_offset": [
+				0.0,
+				0.01,
+				0.0
+			],
+			"size_xyz": [
+				2.0,
+				0.02,
+				2.0
+			],
+			"snap_modules": {
+				"x": 2.0,
+				"y": 0.5,
+				"z": 2.0
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Floor_UnevenBrick.gltf",
+			"pivot_offset": [
+				0.0,
+				0.01,
+				0.0
+			],
+			"size_xyz": [
+				2.0,
+				0.02,
+				2.0
+			],
+			"snap_modules": {
+				"x": 2.0,
+				"y": 0.5,
+				"z": 2.0
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Floor_WoodDark.gltf",
+			"pivot_offset": [
+				0.0,
+				0.01,
+				0.0
+			],
+			"size_xyz": [
+				2.0,
+				0.02,
+				2.0
+			],
+			"snap_modules": {
+				"x": 2.0,
+				"y": 0.5,
+				"z": 2.0
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Floor_WoodDark_Half1.gltf",
+			"pivot_offset": [
+				0.5,
+				0.01,
+				0.0
+			],
+			"size_xyz": [
+				1.0,
+				0.02,
+				2.0
+			],
+			"snap_modules": {
+				"x": 1.0,
+				"y": 0.5,
+				"z": 2.0
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Floor_WoodDark_Half2.gltf",
+			"pivot_offset": [
+				-0.5,
+				0.01,
+				0.0
+			],
+			"size_xyz": [
+				1.0,
+				0.02,
+				2.0
+			],
+			"snap_modules": {
+				"x": 1.0,
+				"y": 0.5,
+				"z": 2.0
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Floor_WoodDark_Half3.gltf",
+			"pivot_offset": [
+				0.0,
+				0.01,
+				0.5
+			],
+			"size_xyz": [
+				2.0,
+				0.02,
+				1.0
+			],
+			"snap_modules": {
+				"x": 2.0,
+				"y": 0.5,
+				"z": 1.0
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Floor_WoodDark_OverhangCorner.gltf",
+			"pivot_offset": [
+				0.5,
+				0.01,
+				-0.1218
+			],
+			"size_xyz": [
+				1.0,
+				0.02,
+				1.7565
+			],
+			"snap_modules": {
+				"x": 1.0,
+				"y": 0.5,
+				"z": 2.0
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Floor_WoodDark_OverhangCorner2.gltf",
+			"pivot_offset": [
+				0.5217,
+				0.01,
+				-0.125
+			],
+			"size_xyz": [
+				0.9566,
+				0.02,
+				1.75
+			],
+			"snap_modules": {
+				"x": 1.0,
+				"y": 0.5,
+				"z": 2.0
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Floor_WoodLight.gltf",
+			"pivot_offset": [
+				0.0,
+				0.01,
+				0.0
+			],
+			"size_xyz": [
+				2.0,
+				0.02,
+				2.0
+			],
+			"snap_modules": {
+				"x": 2.0,
+				"y": 0.5,
+				"z": 2.0
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Floor_WoodLight_OverhangCorner.gltf",
+			"pivot_offset": [
+				0.5,
+				0.01,
+				-0.1218
+			],
+			"size_xyz": [
+				1.0,
+				0.02,
+				1.7565
+			],
+			"snap_modules": {
+				"x": 1.0,
+				"y": 0.5,
+				"z": 2.0
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Floor_WoodLight_OverhangCorner2.gltf",
+			"pivot_offset": [
+				0.5217,
+				0.01,
+				-0.125
+			],
+			"size_xyz": [
+				0.9566,
+				0.02,
+				1.75
+			],
+			"snap_modules": {
+				"x": 1.0,
+				"y": 0.5,
+				"z": 2.0
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/HoleCover_90Angle.gltf",
+			"pivot_offset": [
+				-0.0599,
+				0.1051,
+				0.0599
+			],
+			"size_xyz": [
+				2.1198,
+				0.2102,
+				2.1198
+			],
+			"snap_modules": {
+				"x": 2.0,
+				"y": 0.5,
+				"z": 2.0
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/HoleCover_90Half.gltf",
+			"pivot_offset": [
+				-0.5599,
+				0.1051,
+				0.5599
+			],
+			"size_xyz": [
+				1.1198,
+				0.2102,
+				1.1198
+			],
+			"snap_modules": {
+				"x": 1.0,
+				"y": 0.5,
+				"z": 1.0
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/HoleCover_90Stairs.gltf",
+			"pivot_offset": [
+				-0.9577,
+				0.1051,
+				0.0599
+			],
+			"size_xyz": [
+				0.3242,
+				0.2102,
+				2.1198
+			],
+			"snap_modules": {
+				"x": 0.5,
+				"y": 0.5,
+				"z": 2.0
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/HoleCover_Straight.gltf",
+			"pivot_offset": [
+				0.0,
+				0.1051,
+				1.0
+			],
+			"size_xyz": [
+				2.0,
+				0.2102,
+				0.2396
+			],
+			"snap_modules": {
+				"x": 2.0,
+				"y": 0.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/HoleCover_StraightHalf.gltf",
+			"pivot_offset": [
+				0.0,
+				0.1051,
+				1.0
+			],
+			"size_xyz": [
+				1.0,
+				0.2102,
+				0.2396
+			],
+			"snap_modules": {
+				"x": 1.0,
+				"y": 0.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Overhang_Plaster_Corner.gltf",
+			"pivot_offset": [
+				0.4496,
+				0.0,
+				-0.4496
+			],
+			"size_xyz": [
+				3.1008,
+				3.1168,
+				3.1008
+			],
+			"snap_modules": {
+				"x": 3.0,
+				"y": 3.0,
+				"z": 3.0
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Overhang_Plaster_Corner_Front.gltf",
+			"pivot_offset": [
+				0.4412,
+				0.023,
+				-0.4412
+			],
+			"size_xyz": [
+				3.1176,
+				3.1398,
+				3.1176
+			],
+			"snap_modules": {
+				"x": 3.0,
+				"y": 3.0,
+				"z": 3.0
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Overhang_Plaster_Long.gltf",
+			"pivot_offset": [
+				0.0,
+				0.0,
+				-0.9
+			],
+			"size_xyz": [
+				2.0,
+				3.028,
+				2.2
+			],
+			"snap_modules": {
+				"x": 2.0,
+				"y": 3.0,
+				"z": 2.0
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Overhang_Plaster_Short.gltf",
+			"pivot_offset": [
+				0.0,
+				0.0,
+				-0.4614
+			],
+			"size_xyz": [
+				2.0,
+				3.1227,
+				1.3228
+			],
+			"snap_modules": {
+				"x": 2.0,
+				"y": 3.0,
+				"z": 1.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Overhang_RoofIncline_Plaster.gltf",
+			"pivot_offset": [
+				0.0,
+				0.3244,
+				0.3068
+			],
+			"size_xyz": [
+				2.0,
+				0.2659,
+				1.4295
+			],
+			"snap_modules": {
+				"x": 2.0,
+				"y": 0.5,
+				"z": 1.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Overhang_RoofIncline_UnevenBricks.gltf",
+			"pivot_offset": [
+				0.0,
+				0.3244,
+				0.3068
+			],
+			"size_xyz": [
+				2.0,
+				0.2659,
+				1.4295
+			],
+			"snap_modules": {
+				"x": 2.0,
+				"y": 0.5,
+				"z": 1.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Overhang_Roof_Plaster.gltf",
+			"pivot_offset": [
+				0.0,
+				0.3244,
+				0.0108
+			],
+			"size_xyz": [
+				2.0,
+				0.2659,
+				2.0216
+			],
+			"snap_modules": {
+				"x": 2.0,
+				"y": 0.5,
+				"z": 2.0
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Overhang_Roof_UnevenBricks.gltf",
+			"pivot_offset": [
+				0.0,
+				0.3244,
+				0.0108
+			],
+			"size_xyz": [
+				2.0,
+				0.2659,
+				2.0216
+			],
+			"snap_modules": {
+				"x": 2.0,
+				"y": 0.5,
+				"z": 2.0
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Overhang_Side_Plaster_Long_L.gltf",
+			"pivot_offset": [
+				0.9256,
+				0.0,
+				-0.843
+			],
+			"size_xyz": [
+				0.4793,
+				6.1168,
+				2.314
+			],
+			"snap_modules": {
+				"x": 0.5,
+				"y": 6.0,
+				"z": 2.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Overhang_Side_Plaster_Long_R.gltf",
+			"pivot_offset": [
+				-0.9256,
+				0.0,
+				-0.843
+			],
+			"size_xyz": [
+				0.4793,
+				6.1168,
+				2.314
+			],
+			"snap_modules": {
+				"x": 0.5,
+				"y": 6.0,
+				"z": 2.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Overhang_Side_Plaster_Short_L.gltf",
+			"pivot_offset": [
+				0.9256,
+				0.0,
+				-0.4044
+			],
+			"size_xyz": [
+				0.4793,
+				6.1168,
+				1.4369
+			],
+			"snap_modules": {
+				"x": 0.5,
+				"y": 6.0,
+				"z": 1.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Overhang_Side_Plaster_Short_R.gltf",
+			"pivot_offset": [
+				-0.9256,
+				0.0,
+				-0.4044
+			],
+			"size_xyz": [
+				0.4793,
+				6.1168,
+				1.4369
+			],
+			"snap_modules": {
+				"x": 0.5,
+				"y": 6.0,
+				"z": 1.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Overhang_Side_UnevenBrick_Long_L.gltf",
+			"pivot_offset": [
+				0.9256,
+				0.0,
+				-0.843
+			],
+			"size_xyz": [
+				0.4793,
+				6.1168,
+				2.314
+			],
+			"snap_modules": {
+				"x": 0.5,
+				"y": 6.0,
+				"z": 2.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Overhang_Side_UnevenBrick_Long_R.gltf",
+			"pivot_offset": [
+				-0.9256,
+				0.0,
+				-0.843
+			],
+			"size_xyz": [
+				0.4793,
+				6.1168,
+				2.314
+			],
+			"snap_modules": {
+				"x": 0.5,
+				"y": 6.0,
+				"z": 2.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Overhang_Side_UnevenBrick_Short_L.gltf",
+			"pivot_offset": [
+				0.9256,
+				0.0,
+				-0.4044
+			],
+			"size_xyz": [
+				0.4793,
+				6.1168,
+				1.4369
+			],
+			"snap_modules": {
+				"x": 0.5,
+				"y": 6.0,
+				"z": 1.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Overhang_Side_UnevenBrick_Short_R.gltf",
+			"pivot_offset": [
+				-0.9256,
+				0.0,
+				-0.4044
+			],
+			"size_xyz": [
+				0.4793,
+				6.1168,
+				1.4369
+			],
+			"snap_modules": {
+				"x": 0.5,
+				"y": 6.0,
+				"z": 1.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Overhang_UnevenBrick_Corner.gltf",
+			"pivot_offset": [
+				0.4496,
+				0.0,
+				-0.4496
+			],
+			"size_xyz": [
+				3.1008,
+				3.1168,
+				3.1008
+			],
+			"snap_modules": {
+				"x": 3.0,
+				"y": 3.0,
+				"z": 3.0
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Overhang_UnevenBrick_Corner_Front.gltf",
+			"pivot_offset": [
+				0.4412,
+				0.0,
+				-0.4412
+			],
+			"size_xyz": [
+				3.1176,
+				3.1168,
+				3.1176
+			],
+			"snap_modules": {
+				"x": 3.0,
+				"y": 3.0,
+				"z": 3.0
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Overhang_UnevenBrick_Long.gltf",
+			"pivot_offset": [
+				0.0,
+				0.0,
+				-0.9
+			],
+			"size_xyz": [
+				2.0,
+				3.028,
+				2.2
+			],
+			"snap_modules": {
+				"x": 2.0,
+				"y": 3.0,
+				"z": 2.0
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Overhang_UnevenBrick_Short.gltf",
+			"pivot_offset": [
+				0.0,
+				0.0,
+				-0.4614
+			],
+			"size_xyz": [
+				2.0,
+				3.1227,
+				1.3228
+			],
+			"snap_modules": {
+				"x": 2.0,
+				"y": 3.0,
+				"z": 1.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Prop_Brick1.gltf",
+			"pivot_offset": [
+				-0.0049,
+				0.1104,
+				0.0003
+			],
+			"size_xyz": [
+				0.3456,
+				0.208,
+				0.2502
+			],
+			"snap_modules": {
+				"x": 0.5,
+				"y": 0.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Prop_Brick2.gltf",
+			"pivot_offset": [
+				-0.0074,
+				0.112,
+				-0.0001
+			],
+			"size_xyz": [
+				0.3954,
+				0.2449,
+				0.2169
+			],
+			"snap_modules": {
+				"x": 0.5,
+				"y": 0.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Prop_Brick3.gltf",
+			"pivot_offset": [
+				-0.0075,
+				0.1149,
+				0.0009
+			],
+			"size_xyz": [
+				0.3814,
+				0.2497,
+				0.2156
+			],
+			"snap_modules": {
+				"x": 0.5,
+				"y": 0.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Prop_Brick4.gltf",
+			"pivot_offset": [
+				0.0,
+				0.1149,
+				0.0052
+			],
+			"size_xyz": [
+				0.2567,
+				0.2497,
+				0.2156
+			],
+			"snap_modules": {
+				"x": 0.5,
+				"y": 0.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Prop_Chimney.gltf",
+			"pivot_offset": [
+				0.0271,
+				0.0,
+				0.0
+			],
+			"size_xyz": [
+				0.9458,
+				3.1779,
+				1.0
+			],
+			"snap_modules": {
+				"x": 1.0,
+				"y": 3.0,
+				"z": 1.0
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Prop_Chimney2.gltf",
+			"pivot_offset": [
+				0.0271,
+				0.0,
+				0.0
+			],
+			"size_xyz": [
+				0.9458,
+				3.0,
+				0.988
+			],
+			"snap_modules": {
+				"x": 1.0,
+				"y": 3.0,
+				"z": 1.0
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Prop_Crate.gltf",
+			"pivot_offset": [
+				0.0,
+				-0.0034,
+				0.0
+			],
+			"size_xyz": [
+				1.0836,
+				1.0596,
+				1.0836
+			],
+			"snap_modules": {
+				"x": 1.0,
+				"y": 1.0,
+				"z": 1.0
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Prop_ExteriorBorder_Corner.gltf",
+			"pivot_offset": [
+				0.35,
+				0.0,
+				-0.35
+			],
+			"size_xyz": [
+				0.7,
+				0.134,
+				0.7
+			],
+			"snap_modules": {
+				"x": 0.5,
+				"y": 0.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Prop_ExteriorBorder_Straight1.gltf",
+			"pivot_offset": [
+				0.0,
+				0.0,
+				-0.35
+			],
+			"size_xyz": [
+				2.0,
+				0.134,
+				0.7
+			],
+			"snap_modules": {
+				"x": 2.0,
+				"y": 0.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Prop_ExteriorBorder_Straight2.gltf",
+			"pivot_offset": [
+				0.0,
+				0.0,
+				-0.35
+			],
+			"size_xyz": [
+				2.0,
+				0.134,
+				0.7
+			],
+			"snap_modules": {
+				"x": 2.0,
+				"y": 0.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Prop_MetalFence_Ornament.gltf",
+			"pivot_offset": [
+				-0.0028,
+				0.0,
+				0.0
+			],
+			"size_xyz": [
+				1.9523,
+				2.8524,
+				0.1561
+			],
+			"snap_modules": {
+				"x": 2.0,
+				"y": 3.0,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Prop_MetalFence_Simple.gltf",
+			"pivot_offset": [
+				-0.0044,
+				0.0,
+				0.0
+			],
+			"size_xyz": [
+				1.9491,
+				2.8684,
+				0.1561
+			],
+			"snap_modules": {
+				"x": 2.0,
+				"y": 3.0,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Prop_Support.gltf",
+			"pivot_offset": [
+				0.0,
+				-1.2114,
+				-0.9
+			],
+			"size_xyz": [
+				0.1986,
+				1.7086,
+				2.0363
+			],
+			"snap_modules": {
+				"x": 0.5,
+				"y": 1.5,
+				"z": 2.0
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Prop_Vine1.gltf",
+			"pivot_offset": [
+				0.0153,
+				2.1205,
+				-0.0648
+			],
+			"size_xyz": [
+				1.5358,
+				2.6026,
+				0.219
+			],
+			"snap_modules": {
+				"x": 1.5,
+				"y": 2.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Prop_Vine2.gltf",
+			"pivot_offset": [
+				-0.199,
+				2.1205,
+				-0.0622
+			],
+			"size_xyz": [
+				1.3861,
+				2.6026,
+				0.2138
+			],
+			"snap_modules": {
+				"x": 1.5,
+				"y": 2.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Prop_Vine4.gltf",
+			"pivot_offset": [
+				0.2098,
+				1.0139,
+				-0.0482
+			],
+			"size_xyz": [
+				1.0166,
+				1.5882,
+				0.15
+			],
+			"snap_modules": {
+				"x": 1.0,
+				"y": 1.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Prop_Vine5.gltf",
+			"pivot_offset": [
+				0.1678,
+				1.9548,
+				0.4612
+			],
+			"size_xyz": [
+				2.3011,
+				2.9857,
+				1.1258
+			],
+			"snap_modules": {
+				"x": 2.5,
+				"y": 3.0,
+				"z": 1.0
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Prop_Vine6.gltf",
+			"pivot_offset": [
+				-0.0334,
+				1.072,
+				0.6336
+			],
+			"size_xyz": [
+				4.137,
+				2.4683,
+				1.4705
+			],
+			"snap_modules": {
+				"x": 4.0,
+				"y": 2.5,
+				"z": 1.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Prop_Vine9.gltf",
+			"pivot_offset": [
+				-0.0334,
+				0.6334,
+				0.017
+			],
+			"size_xyz": [
+				4.137,
+				1.4672,
+				1.4705
+			],
+			"snap_modules": {
+				"x": 4.0,
+				"y": 1.5,
+				"z": 1.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Prop_Wagon.gltf",
+			"pivot_offset": [
+				0.0037,
+				-0.0031,
+				1.1384
+			],
+			"size_xyz": [
+				1.9514,
+				1.5292,
+				4.024
+			],
+			"snap_modules": {
+				"x": 2.0,
+				"y": 1.5,
+				"z": 4.0
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Prop_WoodenFence_Extension1.gltf",
+			"pivot_offset": [
+				-0.0101,
+				0.0283,
+				0.0
+			],
+			"size_xyz": [
+				2.045,
+				0.8381,
+				0.1104
+			],
+			"snap_modules": {
+				"x": 2.0,
+				"y": 1.0,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Prop_WoodenFence_Extension2.gltf",
+			"pivot_offset": [
+				-0.0191,
+				0.0283,
+				0.0
+			],
+			"size_xyz": [
+				2.027,
+				0.8381,
+				0.1104
+			],
+			"snap_modules": {
+				"x": 2.0,
+				"y": 1.0,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Prop_WoodenFence_Single.gltf",
+			"pivot_offset": [
+				-0.0006,
+				0.0283,
+				0.0
+			],
+			"size_xyz": [
+				2.0641,
+				0.8381,
+				0.1198
+			],
+			"snap_modules": {
+				"x": 2.0,
+				"y": 1.0,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Roof_2x4_RoundTile.gltf",
+			"pivot_offset": [
+				0.0,
+				0.3416,
+				0.0084
+			],
+			"size_xyz": [
+				3.2934,
+				2.6657,
+				4.2322
+			],
+			"snap_modules": {
+				"x": 3.5,
+				"y": 2.5,
+				"z": 4.0
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Roof_Dormer_RoundTile.gltf",
+			"pivot_offset": [
+				-0.9169,
+				-0.0297,
+				-0.0001
+			],
+			"size_xyz": [
+				1.9664,
+				2.6731,
+				2.4392
+			],
+			"snap_modules": {
+				"x": 2.0,
+				"y": 2.5,
+				"z": 2.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Roof_FrontSupports.gltf",
+			"pivot_offset": [
+				0.0,
+				0.1183,
+				-0.3
+			],
+			"size_xyz": [
+				5.4863,
+				0.2312,
+				0.6545
+			],
+			"snap_modules": {
+				"x": 5.5,
+				"y": 0.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Roof_Front_Brick2.gltf",
+			"pivot_offset": [
+				0.0287,
+				0.1331,
+				-0.0407
+			],
+			"size_xyz": [
+				2.6071,
+				1.7749,
+				0.7513
+			],
+			"snap_modules": {
+				"x": 2.5,
+				"y": 2.0,
+				"z": 1.0
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Roof_Front_Brick4.gltf",
+			"pivot_offset": [
+				-0.0161,
+				0.1318,
+				-0.2296
+			],
+			"size_xyz": [
+				4.3998,
+				3.0685,
+				1.1291
+			],
+			"snap_modules": {
+				"x": 4.5,
+				"y": 3.0,
+				"z": 1.0
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Roof_Front_Brick4_Half_L.gltf",
+			"pivot_offset": [
+				1.0757,
+				0.1318,
+				0.0902
+			],
+			"size_xyz": [
+				2.4101,
+				3.1967,
+				0.4896
+			],
+			"snap_modules": {
+				"x": 2.5,
+				"y": 3.0,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Roof_Front_Brick4_Half_R.gltf",
+			"pivot_offset": [
+				-1.0788,
+				0.1318,
+				0.0902
+			],
+			"size_xyz": [
+				2.4163,
+				3.1967,
+				0.4896
+			],
+			"snap_modules": {
+				"x": 2.5,
+				"y": 3.0,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Roof_Front_Brick6.gltf",
+			"pivot_offset": [
+				-0.0007,
+				0.1318,
+				-0.2296
+			],
+			"size_xyz": [
+				6.6944,
+				4.5158,
+				1.1291
+			],
+			"snap_modules": {
+				"x": 6.5,
+				"y": 4.5,
+				"z": 1.0
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Roof_Front_Brick6_Half_L.gltf",
+			"pivot_offset": [
+				1.6567,
+				0.1318,
+				0.0902
+			],
+			"size_xyz": [
+				3.4143,
+				4.5158,
+				0.4896
+			],
+			"snap_modules": {
+				"x": 3.5,
+				"y": 4.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Roof_Front_Brick6_Half_R.gltf",
+			"pivot_offset": [
+				-1.6496,
+				0.1318,
+				0.0902
+			],
+			"size_xyz": [
+				3.4002,
+				4.5158,
+				0.4896
+			],
+			"snap_modules": {
+				"x": 3.5,
+				"y": 4.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Roof_Front_Brick8.gltf",
+			"pivot_offset": [
+				-0.0007,
+				0.1318,
+				-0.2296
+			],
+			"size_xyz": [
+				8.5108,
+				5.4459,
+				1.1291
+			],
+			"snap_modules": {
+				"x": 8.5,
+				"y": 5.5,
+				"z": 1.0
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Roof_Front_Brick8_Half_L.gltf",
+			"pivot_offset": [
+				2.1128,
+				0.1318,
+				0.0902
+			],
+			"size_xyz": [
+				4.3265,
+				5.4459,
+				0.4896
+			],
+			"snap_modules": {
+				"x": 4.5,
+				"y": 5.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Roof_Front_Brick8_Half_R.gltf",
+			"pivot_offset": [
+				-2.1242,
+				0.1318,
+				0.0902
+			],
+			"size_xyz": [
+				4.3493,
+				5.4459,
+				0.4896
+			],
+			"snap_modules": {
+				"x": 4.5,
+				"y": 5.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Roof_Log.gltf",
+			"pivot_offset": [
+				0.0119,
+				-3.8487,
+				0.0
+			],
+			"size_xyz": [
+				1.1489,
+				1.3869,
+				10.6958
+			],
+			"snap_modules": {
+				"x": 1.0,
+				"y": 1.5,
+				"z": 10.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Roof_Modular_RoundTiles.gltf",
+			"pivot_offset": [
+				0.0009,
+				-0.0064,
+				0.0803
+			],
+			"size_xyz": [
+				0.6632,
+				0.5055,
+				2.2517
+			],
+			"snap_modules": {
+				"x": 0.5,
+				"y": 0.5,
+				"z": 2.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Roof_RoundTile_2x1.gltf",
+			"pivot_offset": [
+				0.0,
+				0.3416,
+				-0.5072
+			],
+			"size_xyz": [
+				3.297,
+				2.6589,
+				1.9522
+			],
+			"snap_modules": {
+				"x": 3.5,
+				"y": 2.5,
+				"z": 2.0
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Roof_RoundTile_2x1_Long.gltf",
+			"pivot_offset": [
+				0.0,
+				1.0081,
+				-0.5072
+			],
+			"size_xyz": [
+				4.3473,
+				3.3254,
+				1.9522
+			],
+			"snap_modules": {
+				"x": 4.5,
+				"y": 3.5,
+				"z": 2.0
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Roof_RoundTiles_4x4.gltf",
+			"pivot_offset": [
+				0.0,
+				0.5157,
+				-0.0408
+			],
+			"size_xyz": [
+				5.5131,
+				4.2494,
+				5.5615
+			],
+			"snap_modules": {
+				"x": 5.5,
+				"y": 4.0,
+				"z": 5.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Roof_RoundTiles_4x6.gltf",
+			"pivot_offset": [
+				0.0,
+				0.5157,
+				-0.0001
+			],
+			"size_xyz": [
+				5.5131,
+				4.2336,
+				7.5723
+			],
+			"snap_modules": {
+				"x": 5.5,
+				"y": 4.0,
+				"z": 7.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Roof_RoundTiles_4x8.gltf",
+			"pivot_offset": [
+				0.0,
+				0.5157,
+				-0.0126
+			],
+			"size_xyz": [
+				5.5131,
+				4.2292,
+				9.6827
+			],
+			"snap_modules": {
+				"x": 5.5,
+				"y": 4.0,
+				"z": 9.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Roof_RoundTiles_6x10.gltf",
+			"pivot_offset": [
+				0.0,
+				0.7821,
+				-0.0285
+			],
+			"size_xyz": [
+				8.2498,
+				5.6722,
+				11.8522
+			],
+			"snap_modules": {
+				"x": 8.0,
+				"y": 5.5,
+				"z": 12.0
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Roof_RoundTiles_6x12.gltf",
+			"pivot_offset": [
+				0.0,
+				0.7821,
+				0.0
+			],
+			"size_xyz": [
+				8.2498,
+				5.6722,
+				13.6575
+			],
+			"snap_modules": {
+				"x": 8.0,
+				"y": 5.5,
+				"z": 13.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Roof_RoundTiles_6x14.gltf",
+			"pivot_offset": [
+				0.0,
+				0.7821,
+				0.0242
+			],
+			"size_xyz": [
+				8.2498,
+				5.6722,
+				15.7059
+			],
+			"snap_modules": {
+				"x": 8.0,
+				"y": 5.5,
+				"z": 15.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Roof_RoundTiles_6x4.gltf",
+			"pivot_offset": [
+				0.0,
+				0.7821,
+				-2.3579
+			],
+			"size_xyz": [
+				8.2498,
+				5.6722,
+				4.9922
+			],
+			"snap_modules": {
+				"x": 8.0,
+				"y": 5.5,
+				"z": 5.0
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Roof_RoundTiles_6x6.gltf",
+			"pivot_offset": [
+				0.0,
+				0.7821,
+				-0.0779
+			],
+			"size_xyz": [
+				8.2498,
+				5.6722,
+				8.0322
+			],
+			"snap_modules": {
+				"x": 8.0,
+				"y": 5.5,
+				"z": 8.0
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Roof_RoundTiles_6x8.gltf",
+			"pivot_offset": [
+				0.0,
+				0.7821,
+				-0.0126
+			],
+			"size_xyz": [
+				8.2498,
+				5.6722,
+				9.6827
+			],
+			"snap_modules": {
+				"x": 8.0,
+				"y": 5.5,
+				"z": 9.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Roof_RoundTiles_8x10.gltf",
+			"pivot_offset": [
+				0.0,
+				0.78,
+				-0.0777
+			],
+			"size_xyz": [
+				9.952,
+				6.7813,
+				11.8594
+			],
+			"snap_modules": {
+				"x": 10.0,
+				"y": 7.0,
+				"z": 12.0
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Roof_RoundTiles_8x12.gltf",
+			"pivot_offset": [
+				0.0,
+				0.78,
+				0.051
+			],
+			"size_xyz": [
+				9.952,
+				6.7813,
+				14.1322
+			],
+			"snap_modules": {
+				"x": 10.0,
+				"y": 7.0,
+				"z": 14.0
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Roof_RoundTiles_8x14.gltf",
+			"pivot_offset": [
+				0.0,
+				0.78,
+				0.0242
+			],
+			"size_xyz": [
+				9.952,
+				6.7813,
+				15.7059
+			],
+			"snap_modules": {
+				"x": 10.0,
+				"y": 7.0,
+				"z": 15.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Roof_RoundTiles_8x8.gltf",
+			"pivot_offset": [
+				0.0,
+				0.78,
+				-0.0814
+			],
+			"size_xyz": [
+				9.952,
+				6.7813,
+				10.3322
+			],
+			"snap_modules": {
+				"x": 10.0,
+				"y": 7.0,
+				"z": 10.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Roof_Support2.gltf",
+			"pivot_offset": [
+				0.0,
+				0.6773,
+				-0.3826
+			],
+			"size_xyz": [
+				0.1997,
+				0.7429,
+				0.7651
+			],
+			"snap_modules": {
+				"x": 0.5,
+				"y": 0.5,
+				"z": 1.0
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Roof_Tower_RoundTiles.gltf",
+			"pivot_offset": [
+				0.0,
+				0.572,
+				0.0
+			],
+			"size_xyz": [
+				5.6505,
+				7.3608,
+				5.4271
+			],
+			"snap_modules": {
+				"x": 5.5,
+				"y": 7.5,
+				"z": 5.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Roof_Wooden_2x1.gltf",
+			"pivot_offset": [
+				0.0,
+				0.1612,
+				-0.739
+			],
+			"size_xyz": [
+				2.2579,
+				1.2484,
+				1.5603
+			],
+			"snap_modules": {
+				"x": 2.5,
+				"y": 1.0,
+				"z": 1.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Roof_Wooden_2x1_Center.gltf",
+			"pivot_offset": [
+				0.0,
+				0.1453,
+				-0.7495
+			],
+			"size_xyz": [
+				2.0,
+				1.2075,
+				1.499
+			],
+			"snap_modules": {
+				"x": 2.0,
+				"y": 1.0,
+				"z": 1.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Roof_Wooden_2x1_Center_Mirror.gltf",
+			"pivot_offset": [
+				0.0,
+				0.1453,
+				0.7495
+			],
+			"size_xyz": [
+				2.0,
+				1.2075,
+				1.499
+			],
+			"snap_modules": {
+				"x": 2.0,
+				"y": 1.0,
+				"z": 1.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Roof_Wooden_2x1_Corner.gltf",
+			"pivot_offset": [
+				-0.6712,
+				0.1688,
+				0.6645
+			],
+			"size_xyz": [
+				1.5443,
+				1.1831,
+				1.5569
+			],
+			"snap_modules": {
+				"x": 1.5,
+				"y": 1.0,
+				"z": 1.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Roof_Wooden_2x1_L.gltf",
+			"pivot_offset": [
+				0.0645,
+				0.1612,
+				-0.739
+			],
+			"size_xyz": [
+				2.1289,
+				1.2484,
+				1.5603
+			],
+			"snap_modules": {
+				"x": 2.0,
+				"y": 1.0,
+				"z": 1.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Roof_Wooden_2x1_Middle.gltf",
+			"pivot_offset": [
+				0.0,
+				-0.9243,
+				0.0
+			],
+			"size_xyz": [
+				2.0,
+				0.1379,
+				2.0
+			],
+			"snap_modules": {
+				"x": 2.0,
+				"y": 0.5,
+				"z": 2.0
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Roof_Wooden_2x1_R.gltf",
+			"pivot_offset": [
+				-0.0645,
+				0.1612,
+				-0.739
+			],
+			"size_xyz": [
+				2.1289,
+				1.2484,
+				1.5603
+			],
+			"snap_modules": {
+				"x": 2.0,
+				"y": 1.0,
+				"z": 1.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Stair_Interior_Rails.gltf",
+			"pivot_offset": [
+				0.0,
+				-0.0225,
+				2.0373
+			],
+			"size_xyz": [
+				1.7167,
+				3.9306,
+				4.5632
+			],
+			"snap_modules": {
+				"x": 1.5,
+				"y": 4.0,
+				"z": 4.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Stair_Interior_Simple.gltf",
+			"pivot_offset": [
+				-0.0032,
+				0.0104,
+				2.275
+			],
+			"size_xyz": [
+				1.6762,
+				3.035,
+				4.6195
+			],
+			"snap_modules": {
+				"x": 1.5,
+				"y": 3.0,
+				"z": 4.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Stair_Interior_Solid.gltf",
+			"pivot_offset": [
+				0.0,
+				0.0182,
+				1.997
+			],
+			"size_xyz": [
+				1.7688,
+				3.046,
+				4.7097
+			],
+			"snap_modules": {
+				"x": 2.0,
+				"y": 3.0,
+				"z": 4.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Stair_Interior_SolidExtended.gltf",
+			"pivot_offset": [
+				0.0,
+				0.0182,
+				2.7213
+			],
+			"size_xyz": [
+				1.7688,
+				3.046,
+				6.1583
+			],
+			"snap_modules": {
+				"x": 2.0,
+				"y": 3.0,
+				"z": 6.0
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Stairs_Exterior_NoFirstStep.gltf",
+			"pivot_offset": [
+				0.0,
+				0.0,
+				0.0386
+			],
+			"size_xyz": [
+				2.0,
+				1.0,
+				2.0772
+			],
+			"snap_modules": {
+				"x": 2.0,
+				"y": 1.0,
+				"z": 2.0
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Stairs_Exterior_Platform.gltf",
+			"pivot_offset": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"size_xyz": [
+				2.0,
+				1.0,
+				2.0013
+			],
+			"snap_modules": {
+				"x": 2.0,
+				"y": 1.0,
+				"z": 2.0
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Stairs_Exterior_Platform45.gltf",
+			"pivot_offset": [
+				-0.0003,
+				0.0,
+				-0.0003
+			],
+			"size_xyz": [
+				2.0007,
+				1.0,
+				2.0007
+			],
+			"snap_modules": {
+				"x": 2.0,
+				"y": 1.0,
+				"z": 2.0
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Stairs_Exterior_Platform45Clean.gltf",
+			"pivot_offset": [
+				0.0,
+				0.0,
+				-0.0003
+			],
+			"size_xyz": [
+				2.0,
+				1.0,
+				2.0007
+			],
+			"snap_modules": {
+				"x": 2.0,
+				"y": 1.0,
+				"z": 2.0
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Stairs_Exterior_PlatformU.gltf",
+			"pivot_offset": [
+				0.0,
+				0.0,
+				-0.0003
+			],
+			"size_xyz": [
+				2.0,
+				1.0,
+				2.0007
+			],
+			"snap_modules": {
+				"x": 2.0,
+				"y": 1.0,
+				"z": 2.0
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Stairs_Exterior_SidePlatform.gltf",
+			"pivot_offset": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"size_xyz": [
+				2.0,
+				1.0,
+				2.0013
+			],
+			"snap_modules": {
+				"x": 2.0,
+				"y": 1.0,
+				"z": 2.0
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Stairs_Exterior_Sides.gltf",
+			"pivot_offset": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"size_xyz": [
+				2.0,
+				1.0,
+				2.0
+			],
+			"snap_modules": {
+				"x": 2.0,
+				"y": 1.0,
+				"z": 2.0
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Stairs_Exterior_Sides45.gltf",
+			"pivot_offset": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"size_xyz": [
+				2.0,
+				1.0,
+				2.0
+			],
+			"snap_modules": {
+				"x": 2.0,
+				"y": 1.0,
+				"z": 2.0
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Stairs_Exterior_SidesU.gltf",
+			"pivot_offset": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"size_xyz": [
+				2.0,
+				1.0,
+				2.0
+			],
+			"snap_modules": {
+				"x": 2.0,
+				"y": 1.0,
+				"z": 2.0
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Stairs_Exterior_SingleSide.gltf",
+			"pivot_offset": [
+				0.9,
+				0.0,
+				0.0
+			],
+			"size_xyz": [
+				0.2,
+				1.0,
+				2.0
+			],
+			"snap_modules": {
+				"x": 0.5,
+				"y": 1.0,
+				"z": 2.0
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Stairs_Exterior_SingleSideThick.gltf",
+			"pivot_offset": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"size_xyz": [
+				0.4,
+				1.0,
+				2.0
+			],
+			"snap_modules": {
+				"x": 0.5,
+				"y": 1.0,
+				"z": 2.0
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Stairs_Exterior_Straight.gltf",
+			"pivot_offset": [
+				0.0,
+				0.2037,
+				0.0383
+			],
+			"size_xyz": [
+				2.0,
+				1.2037,
+				2.0779
+			],
+			"snap_modules": {
+				"x": 2.0,
+				"y": 1.0,
+				"z": 2.0
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Stairs_Exterior_Straight_Center.gltf",
+			"pivot_offset": [
+				0.0,
+				0.2037,
+				0.0383
+			],
+			"size_xyz": [
+				2.0,
+				1.0221,
+				2.0779
+			],
+			"snap_modules": {
+				"x": 2.0,
+				"y": 1.0,
+				"z": 2.0
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Stairs_Exterior_Straight_L.gltf",
+			"pivot_offset": [
+				0.0,
+				0.2037,
+				0.0383
+			],
+			"size_xyz": [
+				2.0,
+				1.2037,
+				2.0779
+			],
+			"snap_modules": {
+				"x": 2.0,
+				"y": 1.0,
+				"z": 2.0
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Stairs_Exterior_Straight_R.gltf",
+			"pivot_offset": [
+				0.0,
+				0.2037,
+				0.0383
+			],
+			"size_xyz": [
+				2.0,
+				1.2037,
+				2.0779
+			],
+			"snap_modules": {
+				"x": 2.0,
+				"y": 1.0,
+				"z": 2.0
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Wall_Arch.gltf",
+			"pivot_offset": [
+				0.0,
+				0.0,
+				-0.032
+			],
+			"size_xyz": [
+				2.0,
+				3.0,
+				0.064
+			],
+			"snap_modules": {
+				"x": 2.0,
+				"y": 3.0,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Wall_BottomCover.gltf",
+			"pivot_offset": [
+				0.0,
+				0.1168,
+				0.0982
+			],
+			"size_xyz": [
+				2.0,
+				0.2375,
+				0.4316
+			],
+			"snap_modules": {
+				"x": 2.0,
+				"y": 0.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Wall_Plaster_Door_Flat.gltf",
+			"pivot_offset": [
+				0.0,
+				0.0,
+				0.1108
+			],
+			"size_xyz": [
+				2.0,
+				3.1227,
+				0.4065
+			],
+			"snap_modules": {
+				"x": 2.0,
+				"y": 3.0,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Wall_Plaster_Door_Round.gltf",
+			"pivot_offset": [
+				0.0,
+				0.0,
+				0.1108
+			],
+			"size_xyz": [
+				2.0,
+				3.1227,
+				0.4065
+			],
+			"snap_modules": {
+				"x": 2.0,
+				"y": 3.0,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Wall_Plaster_Door_RoundInset.gltf",
+			"pivot_offset": [
+				0.0,
+				0.0,
+				0.4538
+			],
+			"size_xyz": [
+				2.0,
+				3.1227,
+				1.0924
+			],
+			"snap_modules": {
+				"x": 2.0,
+				"y": 3.0,
+				"z": 1.0
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Wall_Plaster_Straight.gltf",
+			"pivot_offset": [
+				0.0,
+				0.0021,
+				0.1108
+			],
+			"size_xyz": [
+				2.0,
+				3.1248,
+				0.4065
+			],
+			"snap_modules": {
+				"x": 2.0,
+				"y": 3.0,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Wall_Plaster_Straight_Base.gltf",
+			"pivot_offset": [
+				0.0,
+				0.0,
+				0.1108
+			],
+			"size_xyz": [
+				2.0,
+				3.1227,
+				0.4065
+			],
+			"snap_modules": {
+				"x": 2.0,
+				"y": 3.0,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Wall_Plaster_Straight_L.gltf",
+			"pivot_offset": [
+				-0.0009,
+				0.0,
+				0.1108
+			],
+			"size_xyz": [
+				2.0018,
+				3.1227,
+				0.4065
+			],
+			"snap_modules": {
+				"x": 2.0,
+				"y": 3.0,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Wall_Plaster_Straight_R.gltf",
+			"pivot_offset": [
+				0.0009,
+				0.0,
+				0.1108
+			],
+			"size_xyz": [
+				2.0018,
+				3.1227,
+				0.4065
+			],
+			"snap_modules": {
+				"x": 2.0,
+				"y": 3.0,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Wall_Plaster_Window_Thin_Round.gltf",
+			"pivot_offset": [
+				0.0,
+				0.0,
+				0.1108
+			],
+			"size_xyz": [
+				2.0,
+				3.1227,
+				0.4065
+			],
+			"snap_modules": {
+				"x": 2.0,
+				"y": 3.0,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Wall_Plaster_Window_Wide_Flat.gltf",
+			"pivot_offset": [
+				0.0,
+				0.0,
+				0.1108
+			],
+			"size_xyz": [
+				2.0,
+				3.1227,
+				0.4065
+			],
+			"snap_modules": {
+				"x": 2.0,
+				"y": 3.0,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Wall_Plaster_Window_Wide_Flat2.gltf",
+			"pivot_offset": [
+				0.0,
+				0.023,
+				0.1108
+			],
+			"size_xyz": [
+				2.0,
+				3.1457,
+				0.4065
+			],
+			"snap_modules": {
+				"x": 2.0,
+				"y": 3.0,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Wall_Plaster_Window_Wide_Round.gltf",
+			"pivot_offset": [
+				0.0,
+				0.0,
+				0.1108
+			],
+			"size_xyz": [
+				2.0,
+				3.1227,
+				0.4065
+			],
+			"snap_modules": {
+				"x": 2.0,
+				"y": 3.0,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Wall_Plaster_WoodGrid.gltf",
+			"pivot_offset": [
+				0.0,
+				0.0,
+				0.1108
+			],
+			"size_xyz": [
+				2.0,
+				3.1227,
+				0.4065
+			],
+			"snap_modules": {
+				"x": 2.0,
+				"y": 3.0,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Wall_UnevenBrick_Door_Flat.gltf",
+			"pivot_offset": [
+				0.0,
+				0.0,
+				0.1108
+			],
+			"size_xyz": [
+				2.0,
+				3.1227,
+				0.4065
+			],
+			"snap_modules": {
+				"x": 2.0,
+				"y": 3.0,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Wall_UnevenBrick_Door_Round.gltf",
+			"pivot_offset": [
+				0.0,
+				0.0,
+				0.1108
+			],
+			"size_xyz": [
+				2.0,
+				3.1227,
+				0.4065
+			],
+			"snap_modules": {
+				"x": 2.0,
+				"y": 3.0,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Wall_UnevenBrick_Straight.gltf",
+			"pivot_offset": [
+				0.0,
+				0.0,
+				0.1108
+			],
+			"size_xyz": [
+				2.0,
+				3.1227,
+				0.4065
+			],
+			"snap_modules": {
+				"x": 2.0,
+				"y": 3.0,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Wall_UnevenBrick_Window_Thin_Round.gltf",
+			"pivot_offset": [
+				0.0,
+				0.0,
+				0.1108
+			],
+			"size_xyz": [
+				2.0,
+				3.1227,
+				0.4065
+			],
+			"snap_modules": {
+				"x": 2.0,
+				"y": 3.0,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Wall_UnevenBrick_Window_Wide_Flat.gltf",
+			"pivot_offset": [
+				0.0,
+				0.0,
+				0.1108
+			],
+			"size_xyz": [
+				2.0,
+				3.1227,
+				0.4065
+			],
+			"snap_modules": {
+				"x": 2.0,
+				"y": 3.0,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Wall_UnevenBrick_Window_Wide_Round.gltf",
+			"pivot_offset": [
+				0.0,
+				0.0,
+				0.1108
+			],
+			"size_xyz": [
+				2.0,
+				3.1227,
+				0.4065
+			],
+			"snap_modules": {
+				"x": 2.0,
+				"y": 3.0,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/WindowShutters_Thin_Flat_Closed.gltf",
+			"pivot_offset": [
+				-0.0072,
+				-1.0932,
+				-0.2389
+			],
+			"size_xyz": [
+				0.8518,
+				1.424,
+				0.1358
+			],
+			"snap_modules": {
+				"x": 1.0,
+				"y": 1.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/WindowShutters_Thin_Flat_Open.gltf",
+			"pivot_offset": [
+				0.0165,
+				-1.0932,
+				-0.3251
+			],
+			"size_xyz": [
+				1.354,
+				1.4242,
+				0.3771
+			],
+			"snap_modules": {
+				"x": 1.5,
+				"y": 1.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/WindowShutters_Thin_Round_Closed.gltf",
+			"pivot_offset": [
+				-0.005,
+				-1.0932,
+				-0.2203
+			],
+			"size_xyz": [
+				0.8674,
+				1.5184,
+				0.1358
+			],
+			"snap_modules": {
+				"x": 1.0,
+				"y": 1.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/WindowShutters_Thin_Round_Open.gltf",
+			"pivot_offset": [
+				0.0164,
+				-1.0932,
+				-0.2473
+			],
+			"size_xyz": [
+				1.6063,
+				1.5184,
+				0.3765
+			],
+			"snap_modules": {
+				"x": 1.5,
+				"y": 1.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/WindowShutters_Wide_Flat_Closed.gltf",
+			"pivot_offset": [
+				0.0,
+				-1.0932,
+				-0.2203
+			],
+			"size_xyz": [
+				1.3469,
+				1.424,
+				0.1358
+			],
+			"snap_modules": {
+				"x": 1.5,
+				"y": 1.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/WindowShutters_Wide_Flat_Open.gltf",
+			"pivot_offset": [
+				-0.0016,
+				-1.0932,
+				-0.3649
+			],
+			"size_xyz": [
+				2.4806,
+				1.424,
+				0.4565
+			],
+			"snap_modules": {
+				"x": 2.5,
+				"y": 1.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/WindowShutters_Wide_Round_Closed.gltf",
+			"pivot_offset": [
+				0.0,
+				-1.0932,
+				-0.2203
+			],
+			"size_xyz": [
+				1.3469,
+				1.6472,
+				0.1358
+			],
+			"snap_modules": {
+				"x": 1.5,
+				"y": 1.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/WindowShutters_Wide_Round_Open.gltf",
+			"pivot_offset": [
+				0.0482,
+				-1.0932,
+				-0.327
+			],
+			"size_xyz": [
+				2.3035,
+				1.6472,
+				0.4724
+			],
+			"snap_modules": {
+				"x": 2.5,
+				"y": 1.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Window_Roof_Thin.gltf",
+			"pivot_offset": [
+				-0.0357,
+				-1.3382,
+				-0.5117
+			],
+			"size_xyz": [
+				0.8518,
+				1.1773,
+				1.1791
+			],
+			"snap_modules": {
+				"x": 1.0,
+				"y": 1.0,
+				"z": 1.0
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Window_Roof_Wide.gltf",
+			"pivot_offset": [
+				-0.0475,
+				-1.3382,
+				-0.5117
+			],
+			"size_xyz": [
+				1.4165,
+				1.1811,
+				1.1791
+			],
+			"snap_modules": {
+				"x": 1.5,
+				"y": 1.0,
+				"z": 1.0
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Window_Thin_Flat1.gltf",
+			"pivot_offset": [
+				0.0111,
+				-0.9747,
+				0.0487
+			],
+			"size_xyz": [
+				0.788,
+				1.558,
+				0.4357
+			],
+			"snap_modules": {
+				"x": 1.0,
+				"y": 1.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Window_Thin_Round1.gltf",
+			"pivot_offset": [
+				0.0,
+				-1.016,
+				0.0798
+			],
+			"size_xyz": [
+				0.8876,
+				1.6047,
+				0.3444
+			],
+			"snap_modules": {
+				"x": 1.0,
+				"y": 1.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Window_Wide_Flat1.gltf",
+			"pivot_offset": [
+				0.0,
+				-0.9442,
+				-0.0751
+			],
+			"size_xyz": [
+				1.6082,
+				1.5801,
+				0.6834
+			],
+			"snap_modules": {
+				"x": 1.5,
+				"y": 1.5,
+				"z": 0.5
+			}
+		},
+		{
+			"default_yaw_facing": 0.0,
+			"path": "res://assets/medieval_village/glTF/Window_Wide_Round1.gltf",
+			"pivot_offset": [
+				0.0,
+				-1.016,
+				-0.0125
+			],
+			"size_xyz": [
+				1.3649,
+				1.7257,
+				0.5296
+			],
+			"snap_modules": {
+				"x": 1.5,
+				"y": 1.5,
+				"z": 0.5
+			}
+		}
+	],
+	"version": 1
+}

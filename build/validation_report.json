@@ -1,0 +1,41 @@
+{
+	"aabb_overlaps": [],
+	"clearance": {
+		"arch_opening_width": 2.0,
+		"bridge_width": 2.0,
+		"corridor_clear_width": 3.187,
+		"min_required_width": 0.875,
+		"passed": true,
+		"player_radius": 0.35,
+		"wall_thickness": 0.4065
+	},
+	"collisions_without_mesh": [],
+	"connectivity": {
+		"all_reachable": true,
+		"altar": "4,4",
+		"altar_reachable": true,
+		"relic_slots_total": 8,
+		"spawn": "4,5",
+		"unreachable_relic_slots": []
+	},
+	"corner_fit": {
+		"overhangs": [],
+		"passed": true
+	},
+	"isolated_walls": {
+		"isolated_segments": [],
+		"passed": true
+	},
+	"layout": "res://levels/ArenaLayout_01.json",
+	"meshes_without_collision": [
+		"Player/VisualRoot/Model/CharacterArmature/Skeleton3D/Adventurer_Body",
+		"Player/VisualRoot/Model/CharacterArmature/Skeleton3D/Adventurer_Feet",
+		"Player/VisualRoot/Model/CharacterArmature/Skeleton3D/Adventurer_Head",
+		"Player/VisualRoot/Model/CharacterArmature/Skeleton3D/Adventurer_Legs",
+		"Player/VisualRoot/Model/CharacterArmature/Skeleton3D/Backpack",
+		"Altar/AltarVisual/Cauldron"
+	],
+	"orphan_or_error_nodes": [],
+	"passed": true,
+	"world_scene": "res://scenes/world/World.tscn"
+}

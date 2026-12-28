@@ -1,0 +1,64 @@
+[gd_scene load_steps=8 format=3]
+
+[ext_resource type="Script" path="res://scripts/items/relic.gd" id="1_relic"]
+[ext_resource type="PackedScene" path="res://assets/fantasy_props/Exports/glTF/Chalice.gltf" id="2_chalice"]
+[ext_resource type="AudioStream" path="res://assets/audio/relic_pickup.wav" id="3_pickup_sfx"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_relic"]
+radius = 0.75
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_relic"]
+emission_shape = 1
+emission_sphere_radius = 0.35
+direction = Vector3(0, 1, 0)
+spread = 25.0
+initial_velocity_min = 0.4
+initial_velocity_max = 0.9
+gravity = Vector3(0, 0.2, 0)
+scale_min = 0.5
+scale_max = 1.0
+color = Color(1, 0.82, 0.3, 0.85)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_relic_particle"]
+shading_mode = 0
+albedo_color = Color(1, 0.85, 0.35, 1)
+
+[sub_resource type="SphereMesh" id="SphereMesh_relic_particle"]
+material = SubResource("StandardMaterial3D_relic_particle")
+radius = 0.04
+height = 0.08
+radial_segments = 6
+rings = 4
+
+[node name="Relic" type="Area3D" groups=["relics"]]
+collision_layer = 4
+collision_mask = 2
+script = ExtResource("1_relic")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+shape = SubResource("SphereShape3D_relic")
+
+[node name="VisualRoot" type="Node3D" parent="."]
+
+[node name="Model" parent="VisualRoot" instance=ExtResource("2_chalice")]
+transform = Transform3D(1.8, 0, 0, 0, 1.8, 0, 0, 0, 1.8, 0, 0.25, 0)
+
+[node name="RelicLight" type="OmniLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8, 0)
+light_color = Color(1, 0.78, 0.25, 1)
+light_energy = 1.6
+omni_range = 4.5
+omni_attenuation = 1.6
+
+[node name="RelicParticles" type="GPUParticles3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+amount = 10
+lifetime = 1.4
+process_material = SubResource("ParticleProcessMaterial_relic")
+draw_pass_1 = SubResource("SphereMesh_relic_particle")
+
+[node name="PickupAudio" type="AudioStreamPlayer3D" parent="."]
+stream = ExtResource("3_pickup_sfx")
+unit_size = 6.0
+attenuation_model = 3

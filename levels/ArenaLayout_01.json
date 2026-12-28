@@ -1,0 +1,679 @@
+{
+	"version": 1,
+	"seed": 1337,
+	"cell_size": 4.0,
+	"width": 9,
+	"height": 9,
+	"wall_mask_bits": {
+		"N": 1,
+		"E": 2,
+		"S": 4,
+		"W": 8
+	},
+	"cell_types": [
+		"floor",
+		"pit",
+		"bridge_ns",
+		"bridge_ew",
+		"altar",
+		"spawn"
+	],
+	"cells": [
+		{
+			"x": 0,
+			"z": 0,
+			"type": "floor",
+			"wall_mask": 9,
+			"relic_slot": false,
+			"elevation": 0.0
+		},
+		{
+			"x": 1,
+			"z": 0,
+			"type": "floor",
+			"wall_mask": 1,
+			"relic_slot": false,
+			"elevation": 0.0
+		},
+		{
+			"x": 2,
+			"z": 0,
+			"type": "floor",
+			"wall_mask": 1,
+			"relic_slot": false,
+			"elevation": 0.0
+		},
+		{
+			"x": 3,
+			"z": 0,
+			"type": "floor",
+			"wall_mask": 3,
+			"relic_slot": false,
+			"elevation": 0.0
+		},
+		{
+			"x": 4,
+			"z": 0,
+			"type": "floor",
+			"wall_mask": 1,
+			"relic_slot": false,
+			"elevation": 0.0
+		},
+		{
+			"x": 5,
+			"z": 0,
+			"type": "floor",
+			"wall_mask": 1,
+			"relic_slot": false,
+			"elevation": 0.0
+		},
+		{
+			"x": 6,
+			"z": 0,
+			"type": "floor",
+			"wall_mask": 1,
+			"relic_slot": false,
+			"elevation": 0.0
+		},
+		{
+			"x": 7,
+			"z": 0,
+			"type": "floor",
+			"wall_mask": 1,
+			"relic_slot": false,
+			"elevation": 0.0
+		},
+		{
+			"x": 8,
+			"z": 0,
+			"type": "floor",
+			"wall_mask": 3,
+			"relic_slot": false,
+			"elevation": 0.0
+		},
+		{
+			"x": 0,
+			"z": 1,
+			"type": "floor",
+			"wall_mask": 8,
+			"relic_slot": false,
+			"elevation": 0.0
+		},
+		{
+			"x": 1,
+			"z": 1,
+			"type": "floor",
+			"wall_mask": 0,
+			"relic_slot": true,
+			"elevation": 0.0
+		},
+		{
+			"x": 2,
+			"z": 1,
+			"type": "floor",
+			"wall_mask": 0,
+			"relic_slot": false,
+			"elevation": 0.0
+		},
+		{
+			"x": 3,
+			"z": 1,
+			"type": "floor",
+			"wall_mask": 2,
+			"relic_slot": false,
+			"elevation": 0.0
+		},
+		{
+			"x": 4,
+			"z": 1,
+			"type": "floor",
+			"wall_mask": 0,
+			"relic_slot": true,
+			"elevation": 0.0
+		},
+		{
+			"x": 5,
+			"z": 1,
+			"type": "floor",
+			"wall_mask": 0,
+			"relic_slot": false,
+			"elevation": 0.0
+		},
+		{
+			"x": 6,
+			"z": 1,
+			"type": "floor",
+			"wall_mask": 0,
+			"relic_slot": false,
+			"elevation": 0.0
+		},
+		{
+			"x": 7,
+			"z": 1,
+			"type": "floor",
+			"wall_mask": 0,
+			"relic_slot": true,
+			"elevation": 0.0
+		},
+		{
+			"x": 8,
+			"z": 1,
+			"type": "floor",
+			"wall_mask": 2,
+			"relic_slot": false,
+			"elevation": 0.0
+		},
+		{
+			"x": 0,
+			"z": 2,
+			"type": "floor",
+			"wall_mask": 8,
+			"relic_slot": false,
+			"elevation": 0.0
+		},
+		{
+			"x": 1,
+			"z": 2,
+			"type": "floor",
+			"wall_mask": 0,
+			"relic_slot": false,
+			"elevation": 0.0
+		},
+		{
+			"x": 2,
+			"z": 2,
+			"type": "pit",
+			"wall_mask": 0,
+			"relic_slot": false,
+			"elevation": -2.0
+		},
+		{
+			"x": 3,
+			"z": 2,
+			"type": "pit",
+			"wall_mask": 0,
+			"relic_slot": false,
+			"elevation": -2.0
+		},
+		{
+			"x": 4,
+			"z": 2,
+			"type": "bridge_ns",
+			"wall_mask": 0,
+			"relic_slot": false,
+			"elevation": 0.0
+		},
+		{
+			"x": 5,
+			"z": 2,
+			"type": "pit",
+			"wall_mask": 0,
+			"relic_slot": false,
+			"elevation": -2.0
+		},
+		{
+			"x": 6,
+			"z": 2,
+			"type": "pit",
+			"wall_mask": 0,
+			"relic_slot": false,
+			"elevation": -2.0
+		},
+		{
+			"x": 7,
+			"z": 2,
+			"type": "floor",
+			"wall_mask": 0,
+			"relic_slot": false,
+			"elevation": 0.0
+		},
+		{
+			"x": 8,
+			"z": 2,
+			"type": "floor",
+			"wall_mask": 2,
+			"relic_slot": false,
+			"elevation": 0.0
+		},
+		{
+			"x": 0,
+			"z": 3,
+			"type": "floor",
+			"wall_mask": 8,
+			"relic_slot": false,
+			"elevation": 0.0
+		},
+		{
+			"x": 1,
+			"z": 3,
+			"type": "floor",
+			"wall_mask": 0,
+			"relic_slot": false,
+			"elevation": 0.0
+		},
+		{
+			"x": 2,
+			"z": 3,
+			"type": "pit",
+			"wall_mask": 0,
+			"relic_slot": false,
+			"elevation": -2.0
+		},
+		{
+			"x": 3,
+			"z": 3,
+			"type": "floor",
+			"wall_mask": 0,
+			"relic_slot": false,
+			"elevation": 0.0
+		},
+		{
+			"x": 4,
+			"z": 3,
+			"type": "floor",
+			"wall_mask": 0,
+			"relic_slot": false,
+			"elevation": 0.0
+		},
+		{
+			"x": 5,
+			"z": 3,
+			"type": "floor",
+			"wall_mask": 0,
+			"relic_slot": false,
+			"elevation": 0.0
+		},
+		{
+			"x": 6,
+			"z": 3,
+			"type": "pit",
+			"wall_mask": 0,
+			"relic_slot": false,
+			"elevation": -2.0
+		},
+		{
+			"x": 7,
+			"z": 3,
+			"type": "floor",
+			"wall_mask": 4,
+			"relic_slot": false,
+			"elevation": 0.0
+		},
+		{
+			"x": 8,
+			"z": 3,
+			"type": "floor",
+			"wall_mask": 6,
+			"relic_slot": false,
+			"elevation": 0.0
+		},
+		{
+			"x": 0,
+			"z": 4,
+			"type": "floor",
+			"wall_mask": 8,
+			"relic_slot": false,
+			"elevation": 0.0
+		},
+		{
+			"x": 1,
+			"z": 4,
+			"type": "floor",
+			"wall_mask": 0,
+			"relic_slot": true,
+			"elevation": 0.0
+		},
+		{
+			"x": 2,
+			"z": 4,
+			"type": "bridge_ew",
+			"wall_mask": 0,
+			"relic_slot": false,
+			"elevation": 0.0
+		},
+		{
+			"x": 3,
+			"z": 4,
+			"type": "floor",
+			"wall_mask": 0,
+			"relic_slot": false,
+			"elevation": 0.0
+		},
+		{
+			"x": 4,
+			"z": 4,
+			"type": "altar",
+			"wall_mask": 0,
+			"relic_slot": false,
+			"elevation": 0.5
+		},
+		{
+			"x": 5,
+			"z": 4,
+			"type": "floor",
+			"wall_mask": 0,
+			"relic_slot": false,
+			"elevation": 0.0
+		},
+		{
+			"x": 6,
+			"z": 4,
+			"type": "bridge_ew",
+			"wall_mask": 0,
+			"relic_slot": false,
+			"elevation": 0.0
+		},
+		{
+			"x": 7,
+			"z": 4,
+			"type": "floor",
+			"wall_mask": 0,
+			"relic_slot": true,
+			"elevation": 0.0
+		},
+		{
+			"x": 8,
+			"z": 4,
+			"type": "floor",
+			"wall_mask": 2,
+			"relic_slot": false,
+			"elevation": 0.0
+		},
+		{
+			"x": 0,
+			"z": 5,
+			"type": "floor",
+			"wall_mask": 9,
+			"relic_slot": false,
+			"elevation": 0.0
+		},
+		{
+			"x": 1,
+			"z": 5,
+			"type": "floor",
+			"wall_mask": 1,
+			"relic_slot": false,
+			"elevation": 0.0
+		},
+		{
+			"x": 2,
+			"z": 5,
+			"type": "pit",
+			"wall_mask": 0,
+			"relic_slot": false,
+			"elevation": -2.0
+		},
+		{
+			"x": 3,
+			"z": 5,
+			"type": "floor",
+			"wall_mask": 0,
+			"relic_slot": false,
+			"elevation": 0.0
+		},
+		{
+			"x": 4,
+			"z": 5,
+			"type": "spawn",
+			"wall_mask": 0,
+			"relic_slot": false,
+			"elevation": 0.0
+		},
+		{
+			"x": 5,
+			"z": 5,
+			"type": "floor",
+			"wall_mask": 0,
+			"relic_slot": false,
+			"elevation": 0.0
+		},
+		{
+			"x": 6,
+			"z": 5,
+			"type": "pit",
+			"wall_mask": 0,
+			"relic_slot": false,
+			"elevation": -2.0
+		},
+		{
+			"x": 7,
+			"z": 5,
+			"type": "floor",
+			"wall_mask": 0,
+			"relic_slot": false,
+			"elevation": 0.0
+		},
+		{
+			"x": 8,
+			"z": 5,
+			"type": "floor",
+			"wall_mask": 2,
+			"relic_slot": false,
+			"elevation": 0.0
+		},
+		{
+			"x": 0,
+			"z": 6,
+			"type": "floor",
+			"wall_mask": 8,
+			"relic_slot": false,
+			"elevation": 0.0
+		},
+		{
+			"x": 1,
+			"z": 6,
+			"type": "floor",
+			"wall_mask": 0,
+			"relic_slot": false,
+			"elevation": 0.0
+		},
+		{
+			"x": 2,
+			"z": 6,
+			"type": "pit",
+			"wall_mask": 0,
+			"relic_slot": false,
+			"elevation": -2.0
+		},
+		{
+			"x": 3,
+			"z": 6,
+			"type": "pit",
+			"wall_mask": 0,
+			"relic_slot": false,
+			"elevation": -2.0
+		},
+		{
+			"x": 4,
+			"z": 6,
+			"type": "bridge_ns",
+			"wall_mask": 0,
+			"relic_slot": false,
+			"elevation": 0.0
+		},
+		{
+			"x": 5,
+			"z": 6,
+			"type": "pit",
+			"wall_mask": 0,
+			"relic_slot": false,
+			"elevation": -2.0
+		},
+		{
+			"x": 6,
+			"z": 6,
+			"type": "pit",
+			"wall_mask": 0,
+			"relic_slot": false,
+			"elevation": -2.0
+		},
+		{
+			"x": 7,
+			"z": 6,
+			"type": "floor",
+			"wall_mask": 0,
+			"relic_slot": false,
+			"elevation": 0.0
+		},
+		{
+			"x": 8,
+			"z": 6,
+			"type": "floor",
+			"wall_mask": 2,
+			"relic_slot": false,
+			"elevation": 0.0
+		},
+		{
+			"x": 0,
+			"z": 7,
+			"type": "floor",
+			"wall_mask": 8,
+			"relic_slot": false,
+			"elevation": 0.0
+		},
+		{
+			"x": 1,
+			"z": 7,
+			"type": "floor",
+			"wall_mask": 0,
+			"relic_slot": true,
+			"elevation": 0.0
+		},
+		{
+			"x": 2,
+			"z": 7,
+			"type": "floor",
+			"wall_mask": 0,
+			"relic_slot": false,
+			"elevation": 0.0
+		},
+		{
+			"x": 3,
+			"z": 7,
+			"type": "floor",
+			"wall_mask": 0,
+			"relic_slot": false,
+			"elevation": 0.0
+		},
+		{
+			"x": 4,
+			"z": 7,
+			"type": "floor",
+			"wall_mask": 0,
+			"relic_slot": true,
+			"elevation": 0.0
+		},
+		{
+			"x": 5,
+			"z": 7,
+			"type": "floor",
+			"wall_mask": 8,
+			"relic_slot": false,
+			"elevation": 0.0
+		},
+		{
+			"x": 6,
+			"z": 7,
+			"type": "floor",
+			"wall_mask": 0,
+			"relic_slot": false,
+			"elevation": 0.0
+		},
+		{
+			"x": 7,
+			"z": 7,
+			"type": "floor",
+			"wall_mask": 0,
+			"relic_slot": true,
+			"elevation": 0.0
+		},
+		{
+			"x": 8,
+			"z": 7,
+			"type": "floor",
+			"wall_mask": 2,
+			"relic_slot": false,
+			"elevation": 0.0
+		},
+		{
+			"x": 0,
+			"z": 8,
+			"type": "floor",
+			"wall_mask": 12,
+			"relic_slot": false,
+			"elevation": 0.0
+		},
+		{
+			"x": 1,
+			"z": 8,
+			"type": "floor",
+			"wall_mask": 4,
+			"relic_slot": false,
+			"elevation": 0.0
+		},
+		{
+			"x": 2,
+			"z": 8,
+			"type": "floor",
+			"wall_mask": 4,
+			"relic_slot": false,
+			"elevation": 0.0
+		},
+		{
+			"x": 3,
+			"z": 8,
+			"type": "floor",
+			"wall_mask": 4,
+			"relic_slot": false,
+			"elevation": 0.0
+		},
+		{
+			"x": 4,
+			"z": 8,
+			"type": "floor",
+			"wall_mask": 4,
+			"relic_slot": false,
+			"elevation": 0.0
+		},
+		{
+			"x": 5,
+			"z": 8,
+			"type": "floor",
+			"wall_mask": 12,
+			"relic_slot": false,
+			"elevation": 0.0
+		},
+		{
+			"x": 6,
+			"z": 8,
+			"type": "floor",
+			"wall_mask": 4,
+			"relic_slot": false,
+			"elevation": 0.0
+		},
+		{
+			"x": 7,
+			"z": 8,
+			"type": "floor",
+			"wall_mask": 4,
+			"relic_slot": false,
+			"elevation": 0.0
+		},
+		{
+			"x": 8,
+			"z": 8,
+			"type": "floor",
+			"wall_mask": 6,
+			"relic_slot": false,
+			"elevation": 0.0
+		}
+	],
+	"altar_elevation_transition": {
+		"altar_cell": [
+			4,
+			4
+		],
+		"step_elevation": 0.25,
+		"target_elevation": 0.5
+	}
+}

@@ -1,0 +1,72 @@
+[gd_scene load_steps=9 format=3]
+
+[ext_resource type="Script" path="res://scripts/player/player_controller.gd" id="1_player"]
+[ext_resource type="Script" path="res://scripts/player/stamina_component.gd" id="2_stamina"]
+[ext_resource type="PackedScene" path="res://assets/modular_men/Individual Characters/glTF/Adventurer.gltf" id="3_model"]
+[ext_resource type="AudioStream" path="res://assets/audio/footstep.wav" id="4_footstep_sfx"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_player"]
+radius = 0.35
+height = 1.6
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_torch"]
+emission_shape = 1
+emission_sphere_radius = 0.12
+direction = Vector3(0, 1, 0)
+spread = 18.0
+initial_velocity_min = 0.6
+initial_velocity_max = 1.2
+gravity = Vector3(0, 0.4, 0)
+scale_min = 0.5
+scale_max = 1.1
+color = Color(1, 0.58, 0.18, 0.9)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_torch_particle"]
+shading_mode = 0
+albedo_color = Color(1, 0.65, 0.2, 1)
+
+[sub_resource type="SphereMesh" id="SphereMesh_torch_particle"]
+material = SubResource("StandardMaterial3D_torch_particle")
+radius = 0.035
+height = 0.07
+radial_segments = 6
+rings = 4
+
+[node name="Player" type="CharacterBody3D"]
+collision_layer = 2
+collision_mask = 1
+script = ExtResource("1_player")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8, 0)
+shape = SubResource("CapsuleShape3D_player")
+
+[node name="VisualRoot" type="Node3D" parent="."]
+
+[node name="Model" parent="VisualRoot" instance=ExtResource("3_model")]
+
+[node name="CarryMarker" type="Marker3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.1, 0)
+
+[node name="TorchLight" type="OmniLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.35, 1.4, 0.35)
+light_color = Color(1, 0.580392, 0.258824, 1)
+light_energy = 2.5
+shadow_enabled = true
+omni_range = 10.0
+omni_attenuation = 1.2
+
+[node name="StaminaComponent" type="Node" parent="."]
+script = ExtResource("2_stamina")
+
+[node name="TorchParticles" type="GPUParticles3D" parent="TorchLight"]
+amount = 10
+lifetime = 0.8
+process_material = SubResource("ParticleProcessMaterial_torch")
+draw_pass_1 = SubResource("SphereMesh_torch_particle")
+
+[node name="FootstepAudio" type="AudioStreamPlayer3D" parent="."]
+stream = ExtResource("4_footstep_sfx")
+volume_db = -6.0
+unit_size = 5.0
+attenuation_model = 3

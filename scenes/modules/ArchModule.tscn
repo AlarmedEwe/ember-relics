@@ -1,0 +1,33 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Wall_Arch.gltf" id="1_arch"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_arch_pillar"]
+size = Vector3(0.4, 3.0, 0.2)
+
+[node name="ArchModule" type="Node3D"]
+
+[node name="Mesh" parent="." instance=ExtResource("1_arch")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.032)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="."]
+
+[node name="CollisionLeft" type="CollisionShape3D" parent="StaticBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8, 1.5, 0)
+shape = SubResource("BoxShape3D_arch_pillar")
+
+[node name="CollisionRight" type="CollisionShape3D" parent="StaticBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8, 1.5, 0)
+shape = SubResource("BoxShape3D_arch_pillar")
+
+[node name="Snap_N" type="Marker3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2.0)
+
+[node name="Snap_S" type="Marker3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 2.0)
+
+[node name="Snap_E" type="Marker3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.0, 0, 0)
+
+[node name="Snap_W" type="Marker3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.0, 0, 0)

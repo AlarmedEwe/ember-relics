@@ -1,0 +1,794 @@
+{
+	"categories": {
+		"fantasy_props": 94,
+		"medieval_village": 176,
+		"modular_ruins": 0,
+		"scenes": 1
+	},
+	"missing_assets": [
+		"res://scenes/world/PitHazard.tscn"
+	],
+	"pivots_outside_y0": [
+		{
+			"path": "res://assets/fantasy_props/Exports/glTF/Anvil.gltf",
+			"pivot_offset_y": -0.0027
+		},
+		{
+			"path": "res://assets/fantasy_props/Exports/glTF/Anvil_Log.gltf",
+			"pivot_offset_y": -0.0014
+		},
+		{
+			"path": "res://assets/fantasy_props/Exports/glTF/Axe_Bronze.gltf",
+			"pivot_offset_y": 0.3806
+		},
+		{
+			"path": "res://assets/fantasy_props/Exports/glTF/Bag.gltf",
+			"pivot_offset_y": -0.0024
+		},
+		{
+			"path": "res://assets/fantasy_props/Exports/glTF/Banner_1.gltf",
+			"pivot_offset_y": 1.5487
+		},
+		{
+			"path": "res://assets/fantasy_props/Exports/glTF/Banner_1_Cloth.gltf",
+			"pivot_offset_y": 2.2464
+		},
+		{
+			"path": "res://assets/fantasy_props/Exports/glTF/Banner_2.gltf",
+			"pivot_offset_y": 1.2336
+		},
+		{
+			"path": "res://assets/fantasy_props/Exports/glTF/Banner_2_Cloth.gltf",
+			"pivot_offset_y": 1.9313
+		},
+		{
+			"path": "res://assets/fantasy_props/Exports/glTF/Barrel.gltf",
+			"pivot_offset_y": -0.0034
+		},
+		{
+			"path": "res://assets/fantasy_props/Exports/glTF/Barrel_Apples.gltf",
+			"pivot_offset_y": -0.0034
+		},
+		{
+			"path": "res://assets/fantasy_props/Exports/glTF/Barrel_Holder.gltf",
+			"pivot_offset_y": 0.0063
+		},
+		{
+			"path": "res://assets/fantasy_props/Exports/glTF/Bench.gltf",
+			"pivot_offset_y": 0.0073
+		},
+		{
+			"path": "res://assets/fantasy_props/Exports/glTF/BookGroup_Medium_1.gltf",
+			"pivot_offset_y": 0.0038
+		},
+		{
+			"path": "res://assets/fantasy_props/Exports/glTF/BookGroup_Small_1.gltf",
+			"pivot_offset_y": 0.0045
+		},
+		{
+			"path": "res://assets/fantasy_props/Exports/glTF/BookGroup_Small_2.gltf",
+			"pivot_offset_y": 0.0011
+		},
+		{
+			"path": "res://assets/fantasy_props/Exports/glTF/BookGroup_Small_3.gltf",
+			"pivot_offset_y": 0.0011
+		},
+		{
+			"path": "res://assets/fantasy_props/Exports/glTF/BookStand.gltf",
+			"pivot_offset_y": 0.0025
+		},
+		{
+			"path": "res://assets/fantasy_props/Exports/glTF/Book_5.gltf",
+			"pivot_offset_y": 0.0318
+		},
+		{
+			"path": "res://assets/fantasy_props/Exports/glTF/Book_7.gltf",
+			"pivot_offset_y": 0.0339
+		},
+		{
+			"path": "res://assets/fantasy_props/Exports/glTF/Book_Stack_1.gltf",
+			"pivot_offset_y": -0.0012
+		},
+		{
+			"path": "res://assets/fantasy_props/Exports/glTF/Book_Stack_2.gltf",
+			"pivot_offset_y": 0.0014
+		},
+		{
+			"path": "res://assets/fantasy_props/Exports/glTF/Bookcase_2.gltf",
+			"pivot_offset_y": 0.0174
+		},
+		{
+			"path": "res://assets/fantasy_props/Exports/glTF/Bottle_1.gltf",
+			"pivot_offset_y": -0.0016
+		},
+		{
+			"path": "res://assets/fantasy_props/Exports/glTF/Bucket_Metal.gltf",
+			"pivot_offset_y": 0.0052
+		},
+		{
+			"path": "res://assets/fantasy_props/Exports/glTF/Cage_Small.gltf",
+			"pivot_offset_y": 0.0425
+		},
+		{
+			"path": "res://assets/fantasy_props/Exports/glTF/CandleStick.gltf",
+			"pivot_offset_y": -0.0015
+		},
+		{
+			"path": "res://assets/fantasy_props/Exports/glTF/CandleStick_Stand.gltf",
+			"pivot_offset_y": 0.0079
+		},
+		{
+			"path": "res://assets/fantasy_props/Exports/glTF/Candle_2.gltf",
+			"pivot_offset_y": -0.0023
+		},
+		{
+			"path": "res://assets/fantasy_props/Exports/glTF/Carrot.gltf",
+			"pivot_offset_y": 0.2378
+		},
+		{
+			"path": "res://assets/fantasy_props/Exports/glTF/Cauldron.gltf",
+			"pivot_offset_y": 0.0028
+		},
+		{
+			"path": "res://assets/fantasy_props/Exports/glTF/Chain_Coil.gltf",
+			"pivot_offset_y": -0.0047
+		},
+		{
+			"path": "res://assets/fantasy_props/Exports/glTF/Chair_1.gltf",
+			"pivot_offset_y": 0.0027
+		},
+		{
+			"path": "res://assets/fantasy_props/Exports/glTF/Chandelier.gltf",
+			"pivot_offset_y": 1.4217
+		},
+		{
+			"path": "res://assets/fantasy_props/Exports/glTF/Chest_Wood.gltf",
+			"pivot_offset_y": 0.0227
+		},
+		{
+			"path": "res://assets/fantasy_props/Exports/glTF/Coin.gltf",
+			"pivot_offset_y": 0.0341
+		},
+		{
+			"path": "res://assets/fantasy_props/Exports/glTF/Coin_Pile.gltf",
+			"pivot_offset_y": 0.0035
+		},
+		{
+			"path": "res://assets/fantasy_props/Exports/glTF/Crate_Metal.gltf",
+			"pivot_offset_y": -0.0026
+		},
+		{
+			"path": "res://assets/fantasy_props/Exports/glTF/Crate_Wooden.gltf",
+			"pivot_offset_y": 0.0524
+		},
+		{
+			"path": "res://assets/fantasy_props/Exports/glTF/Dummy.gltf",
+			"pivot_offset_y": 0.0029
+		},
+		{
+			"path": "res://assets/fantasy_props/Exports/glTF/FarmCrate_Apple.gltf",
+			"pivot_offset_y": 0.016
+		},
+		{
+			"path": "res://assets/fantasy_props/Exports/glTF/FarmCrate_Carrot.gltf",
+			"pivot_offset_y": 0.016
+		},
+		{
+			"path": "res://assets/fantasy_props/Exports/glTF/FarmCrate_Empty.gltf",
+			"pivot_offset_y": 0.016
+		},
+		{
+			"path": "res://assets/fantasy_props/Exports/glTF/Key_Gold.gltf",
+			"pivot_offset_y": 0.0063
+		},
+		{
+			"path": "res://assets/fantasy_props/Exports/glTF/Key_Metal.gltf",
+			"pivot_offset_y": 0.0063
+		},
+		{
+			"path": "res://assets/fantasy_props/Exports/glTF/Lantern_Wall.gltf",
+			"pivot_offset_y": -0.0818
+		},
+		{
+			"path": "res://assets/fantasy_props/Exports/glTF/Mug.gltf",
+			"pivot_offset_y": 0.0046
+		},
+		{
+			"path": "res://assets/fantasy_props/Exports/glTF/Nightstand_Shelf.gltf",
+			"pivot_offset_y": 0.0062
+		},
+		{
+			"path": "res://assets/fantasy_props/Exports/glTF/Peg_Rack.gltf",
+			"pivot_offset_y": 0.1739
+		},
+		{
+			"path": "res://assets/fantasy_props/Exports/glTF/Pickaxe_Bronze.gltf",
+			"pivot_offset_y": 0.4939
+		},
+		{
+			"path": "res://assets/fantasy_props/Exports/glTF/Pot_1.gltf",
+			"pivot_offset_y": 0.0226
+		},
+		{
+			"path": "res://assets/fantasy_props/Exports/glTF/Pot_1_Lid.gltf",
+			"pivot_offset_y": 0.0226
+		},
+		{
+			"path": "res://assets/fantasy_props/Exports/glTF/Rope_1.gltf",
+			"pivot_offset_y": 0.0269
+		},
+		{
+			"path": "res://assets/fantasy_props/Exports/glTF/Rope_2.gltf",
+			"pivot_offset_y": 0.0033
+		},
+		{
+			"path": "res://assets/fantasy_props/Exports/glTF/Rope_3.gltf",
+			"pivot_offset_y": 0.0271
+		},
+		{
+			"path": "res://assets/fantasy_props/Exports/glTF/Shelf_Arch.gltf",
+			"pivot_offset_y": 0.6145
+		},
+		{
+			"path": "res://assets/fantasy_props/Exports/glTF/Shelf_Simple.gltf",
+			"pivot_offset_y": 0.2011
+		},
+		{
+			"path": "res://assets/fantasy_props/Exports/glTF/Shelf_Small_Bottles.gltf",
+			"pivot_offset_y": 0.0191
+		},
+		{
+			"path": "res://assets/fantasy_props/Exports/glTF/Shield_Wooden.gltf",
+			"pivot_offset_y": 0.3104
+		},
+		{
+			"path": "res://assets/fantasy_props/Exports/glTF/SmallBottles_1.gltf",
+			"pivot_offset_y": -0.0013
+		},
+		{
+			"path": "res://assets/fantasy_props/Exports/glTF/Stall_Cart_Empty.gltf",
+			"pivot_offset_y": 0.0039
+		},
+		{
+			"path": "res://assets/fantasy_props/Exports/glTF/Stall_Empty.gltf",
+			"pivot_offset_y": 0.0048
+		},
+		{
+			"path": "res://assets/fantasy_props/Exports/glTF/Stool.gltf",
+			"pivot_offset_y": 0.0064
+		},
+		{
+			"path": "res://assets/fantasy_props/Exports/glTF/Sword_Bronze.gltf",
+			"pivot_offset_y": 0.2081
+		},
+		{
+			"path": "res://assets/fantasy_props/Exports/glTF/Table_Fork.gltf",
+			"pivot_offset_y": 0.0031
+		},
+		{
+			"path": "res://assets/fantasy_props/Exports/glTF/Table_Knife.gltf",
+			"pivot_offset_y": 0.0031
+		},
+		{
+			"path": "res://assets/fantasy_props/Exports/glTF/Table_Large.gltf",
+			"pivot_offset_y": -0.0013
+		},
+		{
+			"path": "res://assets/fantasy_props/Exports/glTF/Table_Spoon.gltf",
+			"pivot_offset_y": 0.0151
+		},
+		{
+			"path": "res://assets/fantasy_props/Exports/glTF/Torch_Metal.gltf",
+			"pivot_offset_y": 0.2776
+		},
+		{
+			"path": "res://assets/fantasy_props/Exports/glTF/Vase_Rubble_Medium.gltf",
+			"pivot_offset_y": -0.0032
+		},
+		{
+			"path": "res://assets/fantasy_props/Exports/glTF/WeaponStand.gltf",
+			"pivot_offset_y": 0.0034
+		},
+		{
+			"path": "res://assets/fantasy_props/Exports/glTF/Whetstone.gltf",
+			"pivot_offset_y": -0.0029
+		},
+		{
+			"path": "res://assets/fantasy_props/Exports/glTF/Workbench_Drawers.gltf",
+			"pivot_offset_y": -0.8842
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Balcony_Cross_Corner.gltf",
+			"pivot_offset_y": 0.1051
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Balcony_Cross_Straight.gltf",
+			"pivot_offset_y": 0.1051
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Balcony_Simple_Corner.gltf",
+			"pivot_offset_y": 0.1051
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Balcony_Simple_Straight.gltf",
+			"pivot_offset_y": 0.1051
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Corner_ExteriorWide_Brick.gltf",
+			"pivot_offset_y": 0.0185
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Corner_Exterior_Brick.gltf",
+			"pivot_offset_y": 0.0071
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Corner_Exterior_TopDown.gltf",
+			"pivot_offset_y": -0.6496
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Corner_Exterior_TopOnly.gltf",
+			"pivot_offset_y": -2.8832
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/DoorFrame_Flat_Brick.gltf",
+			"pivot_offset_y": 0.0017
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/DoorFrame_Flat_WoodDark.gltf",
+			"pivot_offset_y": 0.0085
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/DoorFrame_Round_Brick.gltf",
+			"pivot_offset_y": 0.0017
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/DoorFrame_Round_WoodDark.gltf",
+			"pivot_offset_y": 0.0085
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Door_1_Flat.gltf",
+			"pivot_offset_y": -0.0352
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Door_1_Round.gltf",
+			"pivot_offset_y": -0.0331
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Door_2_Flat.gltf",
+			"pivot_offset_y": -0.0396
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Door_2_Round.gltf",
+			"pivot_offset_y": -0.0283
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Door_4_Flat.gltf",
+			"pivot_offset_y": -0.0352
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Door_4_Round.gltf",
+			"pivot_offset_y": -0.0331
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Door_8_Flat.gltf",
+			"pivot_offset_y": -0.0352
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Door_8_Round.gltf",
+			"pivot_offset_y": -0.0331
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Floor_Brick.gltf",
+			"pivot_offset_y": 0.01
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Floor_RedBrick.gltf",
+			"pivot_offset_y": 0.01
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Floor_UnevenBrick.gltf",
+			"pivot_offset_y": 0.01
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Floor_WoodDark.gltf",
+			"pivot_offset_y": 0.01
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Floor_WoodDark_Half1.gltf",
+			"pivot_offset_y": 0.01
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Floor_WoodDark_Half2.gltf",
+			"pivot_offset_y": 0.01
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Floor_WoodDark_Half3.gltf",
+			"pivot_offset_y": 0.01
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Floor_WoodDark_OverhangCorner.gltf",
+			"pivot_offset_y": 0.01
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Floor_WoodDark_OverhangCorner2.gltf",
+			"pivot_offset_y": 0.01
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Floor_WoodLight.gltf",
+			"pivot_offset_y": 0.01
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Floor_WoodLight_OverhangCorner.gltf",
+			"pivot_offset_y": 0.01
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Floor_WoodLight_OverhangCorner2.gltf",
+			"pivot_offset_y": 0.01
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/HoleCover_90Angle.gltf",
+			"pivot_offset_y": 0.1051
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/HoleCover_90Half.gltf",
+			"pivot_offset_y": 0.1051
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/HoleCover_90Stairs.gltf",
+			"pivot_offset_y": 0.1051
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/HoleCover_Straight.gltf",
+			"pivot_offset_y": 0.1051
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/HoleCover_StraightHalf.gltf",
+			"pivot_offset_y": 0.1051
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Overhang_Plaster_Corner_Front.gltf",
+			"pivot_offset_y": 0.023
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Overhang_RoofIncline_Plaster.gltf",
+			"pivot_offset_y": 0.3244
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Overhang_RoofIncline_UnevenBricks.gltf",
+			"pivot_offset_y": 0.3244
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Overhang_Roof_Plaster.gltf",
+			"pivot_offset_y": 0.3244
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Overhang_Roof_UnevenBricks.gltf",
+			"pivot_offset_y": 0.3244
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Prop_Brick1.gltf",
+			"pivot_offset_y": 0.1104
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Prop_Brick2.gltf",
+			"pivot_offset_y": 0.112
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Prop_Brick3.gltf",
+			"pivot_offset_y": 0.1149
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Prop_Brick4.gltf",
+			"pivot_offset_y": 0.1149
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Prop_Crate.gltf",
+			"pivot_offset_y": -0.0034
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Prop_Support.gltf",
+			"pivot_offset_y": -1.2114
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Prop_Vine1.gltf",
+			"pivot_offset_y": 2.1205
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Prop_Vine2.gltf",
+			"pivot_offset_y": 2.1205
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Prop_Vine4.gltf",
+			"pivot_offset_y": 1.0139
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Prop_Vine5.gltf",
+			"pivot_offset_y": 1.9548
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Prop_Vine6.gltf",
+			"pivot_offset_y": 1.072
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Prop_Vine9.gltf",
+			"pivot_offset_y": 0.6334
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Prop_Wagon.gltf",
+			"pivot_offset_y": -0.0031
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Prop_WoodenFence_Extension1.gltf",
+			"pivot_offset_y": 0.0283
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Prop_WoodenFence_Extension2.gltf",
+			"pivot_offset_y": 0.0283
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Prop_WoodenFence_Single.gltf",
+			"pivot_offset_y": 0.0283
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Roof_2x4_RoundTile.gltf",
+			"pivot_offset_y": 0.3416
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Roof_Dormer_RoundTile.gltf",
+			"pivot_offset_y": -0.0297
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Roof_FrontSupports.gltf",
+			"pivot_offset_y": 0.1183
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Roof_Front_Brick2.gltf",
+			"pivot_offset_y": 0.1331
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Roof_Front_Brick4.gltf",
+			"pivot_offset_y": 0.1318
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Roof_Front_Brick4_Half_L.gltf",
+			"pivot_offset_y": 0.1318
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Roof_Front_Brick4_Half_R.gltf",
+			"pivot_offset_y": 0.1318
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Roof_Front_Brick6.gltf",
+			"pivot_offset_y": 0.1318
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Roof_Front_Brick6_Half_L.gltf",
+			"pivot_offset_y": 0.1318
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Roof_Front_Brick6_Half_R.gltf",
+			"pivot_offset_y": 0.1318
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Roof_Front_Brick8.gltf",
+			"pivot_offset_y": 0.1318
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Roof_Front_Brick8_Half_L.gltf",
+			"pivot_offset_y": 0.1318
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Roof_Front_Brick8_Half_R.gltf",
+			"pivot_offset_y": 0.1318
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Roof_Log.gltf",
+			"pivot_offset_y": -3.8487
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Roof_Modular_RoundTiles.gltf",
+			"pivot_offset_y": -0.0064
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Roof_RoundTile_2x1.gltf",
+			"pivot_offset_y": 0.3416
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Roof_RoundTile_2x1_Long.gltf",
+			"pivot_offset_y": 1.0081
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Roof_RoundTiles_4x4.gltf",
+			"pivot_offset_y": 0.5157
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Roof_RoundTiles_4x6.gltf",
+			"pivot_offset_y": 0.5157
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Roof_RoundTiles_4x8.gltf",
+			"pivot_offset_y": 0.5157
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Roof_RoundTiles_6x10.gltf",
+			"pivot_offset_y": 0.7821
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Roof_RoundTiles_6x12.gltf",
+			"pivot_offset_y": 0.7821
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Roof_RoundTiles_6x14.gltf",
+			"pivot_offset_y": 0.7821
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Roof_RoundTiles_6x4.gltf",
+			"pivot_offset_y": 0.7821
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Roof_RoundTiles_6x6.gltf",
+			"pivot_offset_y": 0.7821
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Roof_RoundTiles_6x8.gltf",
+			"pivot_offset_y": 0.7821
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Roof_RoundTiles_8x10.gltf",
+			"pivot_offset_y": 0.78
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Roof_RoundTiles_8x12.gltf",
+			"pivot_offset_y": 0.78
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Roof_RoundTiles_8x14.gltf",
+			"pivot_offset_y": 0.78
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Roof_RoundTiles_8x8.gltf",
+			"pivot_offset_y": 0.78
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Roof_Support2.gltf",
+			"pivot_offset_y": 0.6773
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Roof_Tower_RoundTiles.gltf",
+			"pivot_offset_y": 0.572
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Roof_Wooden_2x1.gltf",
+			"pivot_offset_y": 0.1612
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Roof_Wooden_2x1_Center.gltf",
+			"pivot_offset_y": 0.1453
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Roof_Wooden_2x1_Center_Mirror.gltf",
+			"pivot_offset_y": 0.1453
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Roof_Wooden_2x1_Corner.gltf",
+			"pivot_offset_y": 0.1688
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Roof_Wooden_2x1_L.gltf",
+			"pivot_offset_y": 0.1612
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Roof_Wooden_2x1_Middle.gltf",
+			"pivot_offset_y": -0.9243
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Roof_Wooden_2x1_R.gltf",
+			"pivot_offset_y": 0.1612
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Stair_Interior_Rails.gltf",
+			"pivot_offset_y": -0.0225
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Stair_Interior_Simple.gltf",
+			"pivot_offset_y": 0.0104
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Stair_Interior_Solid.gltf",
+			"pivot_offset_y": 0.0182
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Stair_Interior_SolidExtended.gltf",
+			"pivot_offset_y": 0.0182
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Stairs_Exterior_Straight.gltf",
+			"pivot_offset_y": 0.2037
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Stairs_Exterior_Straight_Center.gltf",
+			"pivot_offset_y": 0.2037
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Stairs_Exterior_Straight_L.gltf",
+			"pivot_offset_y": 0.2037
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Stairs_Exterior_Straight_R.gltf",
+			"pivot_offset_y": 0.2037
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Wall_BottomCover.gltf",
+			"pivot_offset_y": 0.1168
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Wall_Plaster_Straight.gltf",
+			"pivot_offset_y": 0.0021
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Wall_Plaster_Window_Wide_Flat2.gltf",
+			"pivot_offset_y": 0.023
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/WindowShutters_Thin_Flat_Closed.gltf",
+			"pivot_offset_y": -1.0932
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/WindowShutters_Thin_Flat_Open.gltf",
+			"pivot_offset_y": -1.0932
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/WindowShutters_Thin_Round_Closed.gltf",
+			"pivot_offset_y": -1.0932
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/WindowShutters_Thin_Round_Open.gltf",
+			"pivot_offset_y": -1.0932
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/WindowShutters_Wide_Flat_Closed.gltf",
+			"pivot_offset_y": -1.0932
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/WindowShutters_Wide_Flat_Open.gltf",
+			"pivot_offset_y": -1.0932
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/WindowShutters_Wide_Round_Closed.gltf",
+			"pivot_offset_y": -1.0932
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/WindowShutters_Wide_Round_Open.gltf",
+			"pivot_offset_y": -1.0932
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Window_Roof_Thin.gltf",
+			"pivot_offset_y": -1.3382
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Window_Roof_Wide.gltf",
+			"pivot_offset_y": -1.3382
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Window_Thin_Flat1.gltf",
+			"pivot_offset_y": -0.9747
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Window_Thin_Round1.gltf",
+			"pivot_offset_y": -1.016
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Window_Wide_Flat1.gltf",
+			"pivot_offset_y": -0.9442
+		},
+		{
+			"path": "res://assets/medieval_village/glTF/Window_Wide_Round1.gltf",
+			"pivot_offset_y": -1.016
+		}
+	],
+	"top_errors_warnings": [
+		"Warning: modular_ruins has 0 glTF/GLB entries in asset_manifest.json.",
+		"Error: failed to load res://scenes/world/PitHazard.tscn"
+	],
+	"total_assets": 271
+}

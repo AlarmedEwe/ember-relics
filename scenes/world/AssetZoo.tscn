@@ -1,0 +1,3272 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://assets/fantasy_props/Exports/glTF/Anvil.gltf" id="1_6x052"]
+[ext_resource type="PackedScene" path="res://assets/fantasy_props/Exports/glTF/Anvil_Log.gltf" id="2_myrlh"]
+[ext_resource type="PackedScene" path="res://assets/fantasy_props/Exports/glTF/Axe_Bronze.gltf" id="3_n6e6i"]
+[ext_resource type="PackedScene" path="res://assets/fantasy_props/Exports/glTF/Bag.gltf" id="4_iwqo5"]
+[ext_resource type="PackedScene" path="res://assets/fantasy_props/Exports/glTF/Banner_1.gltf" id="5_htb2q"]
+[ext_resource type="PackedScene" path="res://assets/fantasy_props/Exports/glTF/Banner_1_Cloth.gltf" id="6_12a31"]
+[ext_resource type="PackedScene" path="res://assets/fantasy_props/Exports/glTF/Banner_2.gltf" id="7_4v5cm"]
+[ext_resource type="PackedScene" path="res://assets/fantasy_props/Exports/glTF/Banner_2_Cloth.gltf" id="8_2ih3c"]
+[ext_resource type="PackedScene" path="res://assets/fantasy_props/Exports/glTF/Barrel.gltf" id="9_50p14"]
+[ext_resource type="PackedScene" path="res://assets/fantasy_props/Exports/glTF/Barrel_Apples.gltf" id="10_ec8g2"]
+[ext_resource type="PackedScene" path="res://assets/fantasy_props/Exports/glTF/Barrel_Holder.gltf" id="11_fixvi"]
+[ext_resource type="PackedScene" path="res://assets/fantasy_props/Exports/glTF/Bed_Twin1.gltf" id="12_fvtpg"]
+[ext_resource type="PackedScene" path="res://assets/fantasy_props/Exports/glTF/Bed_Twin2.gltf" id="13_544bf"]
+[ext_resource type="PackedScene" path="res://assets/fantasy_props/Exports/glTF/Bench.gltf" id="14_txnwn"]
+[ext_resource type="PackedScene" path="res://assets/fantasy_props/Exports/glTF/BookGroup_Medium_1.gltf" id="15_1rdpx"]
+[ext_resource type="PackedScene" path="res://assets/fantasy_props/Exports/glTF/BookGroup_Medium_2.gltf" id="16_wmit0"]
+[ext_resource type="PackedScene" path="res://assets/fantasy_props/Exports/glTF/BookGroup_Medium_3.gltf" id="17_pacsl"]
+[ext_resource type="PackedScene" path="res://assets/fantasy_props/Exports/glTF/BookGroup_Small_1.gltf" id="18_wk4il"]
+[ext_resource type="PackedScene" path="res://assets/fantasy_props/Exports/glTF/BookGroup_Small_2.gltf" id="19_cb1sq"]
+[ext_resource type="PackedScene" path="res://assets/fantasy_props/Exports/glTF/BookGroup_Small_3.gltf" id="20_xu4a7"]
+[ext_resource type="PackedScene" path="res://assets/fantasy_props/Exports/glTF/BookStand.gltf" id="21_6s20l"]
+[ext_resource type="PackedScene" path="res://assets/fantasy_props/Exports/glTF/Book_5.gltf" id="22_ravu8"]
+[ext_resource type="PackedScene" path="res://assets/fantasy_props/Exports/glTF/Book_7.gltf" id="23_8mg62"]
+[ext_resource type="PackedScene" path="res://assets/fantasy_props/Exports/glTF/Book_Simplified_Single.gltf" id="24_b8icj"]
+[ext_resource type="PackedScene" path="res://assets/fantasy_props/Exports/glTF/Book_Stack_1.gltf" id="25_mu2u3"]
+[ext_resource type="PackedScene" path="res://assets/fantasy_props/Exports/glTF/Book_Stack_2.gltf" id="26_8e5f6"]
+[ext_resource type="PackedScene" path="res://assets/fantasy_props/Exports/glTF/Bookcase_2.gltf" id="27_hi6du"]
+[ext_resource type="PackedScene" path="res://assets/fantasy_props/Exports/glTF/Bottle_1.gltf" id="28_h2sas"]
+[ext_resource type="PackedScene" path="res://assets/fantasy_props/Exports/glTF/Bucket_Metal.gltf" id="29_vkm8w"]
+[ext_resource type="PackedScene" path="res://assets/fantasy_props/Exports/glTF/Bucket_Wooden_1.gltf" id="30_8wphx"]
+[ext_resource type="PackedScene" path="res://assets/fantasy_props/Exports/glTF/Cabinet.gltf" id="31_bspv7"]
+[ext_resource type="PackedScene" path="res://assets/fantasy_props/Exports/glTF/Cage_Small.gltf" id="32_vx473"]
+[ext_resource type="PackedScene" path="res://assets/fantasy_props/Exports/glTF/CandleStick.gltf" id="33_d2s5g"]
+[ext_resource type="PackedScene" path="res://assets/fantasy_props/Exports/glTF/CandleStick_Stand.gltf" id="34_gw6mq"]
+[ext_resource type="PackedScene" path="res://assets/fantasy_props/Exports/glTF/CandleStick_Triple.gltf" id="35_abe86"]
+[ext_resource type="PackedScene" path="res://assets/fantasy_props/Exports/glTF/Candle_1.gltf" id="36_gnrnw"]
+[ext_resource type="PackedScene" path="res://assets/fantasy_props/Exports/glTF/Candle_2.gltf" id="37_x0aly"]
+[ext_resource type="PackedScene" path="res://assets/fantasy_props/Exports/glTF/Carrot.gltf" id="38_cpigl"]
+[ext_resource type="PackedScene" path="res://assets/fantasy_props/Exports/glTF/Cauldron.gltf" id="39_xtphe"]
+[ext_resource type="PackedScene" path="res://assets/fantasy_props/Exports/glTF/Chain_Coil.gltf" id="40_smmxa"]
+[ext_resource type="PackedScene" path="res://assets/fantasy_props/Exports/glTF/Chair_1.gltf" id="41_vpa4y"]
+[ext_resource type="PackedScene" path="res://assets/fantasy_props/Exports/glTF/Chalice.gltf" id="42_rhcrl"]
+[ext_resource type="PackedScene" path="res://assets/fantasy_props/Exports/glTF/Chandelier.gltf" id="43_guvqp"]
+[ext_resource type="PackedScene" path="res://assets/fantasy_props/Exports/glTF/Chest_Wood.gltf" id="44_bmbpl"]
+[ext_resource type="PackedScene" path="res://assets/fantasy_props/Exports/glTF/Coin.gltf" id="45_7mcn4"]
+[ext_resource type="PackedScene" path="res://assets/fantasy_props/Exports/glTF/Coin_Pile.gltf" id="46_g0lq4"]
+[ext_resource type="PackedScene" path="res://assets/fantasy_props/Exports/glTF/Coin_Pile_2.gltf" id="47_13mq7"]
+[ext_resource type="PackedScene" path="res://assets/fantasy_props/Exports/glTF/Crate_Metal.gltf" id="48_vyvby"]
+[ext_resource type="PackedScene" path="res://assets/fantasy_props/Exports/glTF/Crate_Wooden.gltf" id="49_74w0o"]
+[ext_resource type="PackedScene" path="res://assets/fantasy_props/Exports/glTF/Dummy.gltf" id="50_lenkp"]
+[ext_resource type="PackedScene" path="res://assets/fantasy_props/Exports/glTF/FarmCrate_Apple.gltf" id="51_240io"]
+[ext_resource type="PackedScene" path="res://assets/fantasy_props/Exports/glTF/FarmCrate_Carrot.gltf" id="52_dobij"]
+[ext_resource type="PackedScene" path="res://assets/fantasy_props/Exports/glTF/FarmCrate_Empty.gltf" id="53_qn6mf"]
+[ext_resource type="PackedScene" path="res://assets/fantasy_props/Exports/glTF/Key_Gold.gltf" id="54_yc8fb"]
+[ext_resource type="PackedScene" path="res://assets/fantasy_props/Exports/glTF/Key_Metal.gltf" id="55_kwfbj"]
+[ext_resource type="PackedScene" path="res://assets/fantasy_props/Exports/glTF/Lantern_Wall.gltf" id="56_kcteo"]
+[ext_resource type="PackedScene" path="res://assets/fantasy_props/Exports/glTF/Mug.gltf" id="57_44q3b"]
+[ext_resource type="PackedScene" path="res://assets/fantasy_props/Exports/glTF/Nightstand_Shelf.gltf" id="58_mr58t"]
+[ext_resource type="PackedScene" path="res://assets/fantasy_props/Exports/glTF/Peg_Rack.gltf" id="59_5nve6"]
+[ext_resource type="PackedScene" path="res://assets/fantasy_props/Exports/glTF/Pickaxe_Bronze.gltf" id="60_44v53"]
+[ext_resource type="PackedScene" path="res://assets/fantasy_props/Exports/glTF/Pot_1.gltf" id="61_o6ts0"]
+[ext_resource type="PackedScene" path="res://assets/fantasy_props/Exports/glTF/Pot_1_Lid.gltf" id="62_lya47"]
+[ext_resource type="PackedScene" path="res://assets/fantasy_props/Exports/glTF/Potion_1.gltf" id="63_0pido"]
+[ext_resource type="PackedScene" path="res://assets/fantasy_props/Exports/glTF/Potion_2.gltf" id="64_il1ms"]
+[ext_resource type="PackedScene" path="res://assets/fantasy_props/Exports/glTF/Potion_4.gltf" id="65_wsw6f"]
+[ext_resource type="PackedScene" path="res://assets/fantasy_props/Exports/glTF/Pouch_Large.gltf" id="66_kkpi1"]
+[ext_resource type="PackedScene" path="res://assets/fantasy_props/Exports/glTF/Rope_1.gltf" id="67_st048"]
+[ext_resource type="PackedScene" path="res://assets/fantasy_props/Exports/glTF/Rope_2.gltf" id="68_apgek"]
+[ext_resource type="PackedScene" path="res://assets/fantasy_props/Exports/glTF/Rope_3.gltf" id="69_f5ovg"]
+[ext_resource type="PackedScene" path="res://assets/fantasy_props/Exports/glTF/Scroll_1.gltf" id="70_oo7um"]
+[ext_resource type="PackedScene" path="res://assets/fantasy_props/Exports/glTF/Scroll_2.gltf" id="71_xywyq"]
+[ext_resource type="PackedScene" path="res://assets/fantasy_props/Exports/glTF/Shelf_Arch.gltf" id="72_6pi2k"]
+[ext_resource type="PackedScene" path="res://assets/fantasy_props/Exports/glTF/Shelf_Simple.gltf" id="73_y45lx"]
+[ext_resource type="PackedScene" path="res://assets/fantasy_props/Exports/glTF/Shelf_Small_Bottles.gltf" id="74_eaaax"]
+[ext_resource type="PackedScene" path="res://assets/fantasy_props/Exports/glTF/Shield_Wooden.gltf" id="75_bdrg6"]
+[ext_resource type="PackedScene" path="res://assets/fantasy_props/Exports/glTF/SmallBottle.gltf" id="76_6b4f7"]
+[ext_resource type="PackedScene" path="res://assets/fantasy_props/Exports/glTF/SmallBottles_1.gltf" id="77_f1wid"]
+[ext_resource type="PackedScene" path="res://assets/fantasy_props/Exports/glTF/Stall_Cart_Empty.gltf" id="78_p8qcl"]
+[ext_resource type="PackedScene" path="res://assets/fantasy_props/Exports/glTF/Stall_Empty.gltf" id="79_ui5nv"]
+[ext_resource type="PackedScene" path="res://assets/fantasy_props/Exports/glTF/Stool.gltf" id="80_0h812"]
+[ext_resource type="PackedScene" path="res://assets/fantasy_props/Exports/glTF/Sword_Bronze.gltf" id="81_fq5ac"]
+[ext_resource type="PackedScene" path="res://assets/fantasy_props/Exports/glTF/Table_Fork.gltf" id="82_3axcd"]
+[ext_resource type="PackedScene" path="res://assets/fantasy_props/Exports/glTF/Table_Knife.gltf" id="83_5areb"]
+[ext_resource type="PackedScene" path="res://assets/fantasy_props/Exports/glTF/Table_Large.gltf" id="84_bcoix"]
+[ext_resource type="PackedScene" path="res://assets/fantasy_props/Exports/glTF/Table_Plate.gltf" id="85_vw65b"]
+[ext_resource type="PackedScene" path="res://assets/fantasy_props/Exports/glTF/Table_Spoon.gltf" id="86_xs8gu"]
+[ext_resource type="PackedScene" path="res://assets/fantasy_props/Exports/glTF/Torch_Metal.gltf" id="87_5c8sf"]
+[ext_resource type="PackedScene" path="res://assets/fantasy_props/Exports/glTF/Vase_2.gltf" id="88_4doe5"]
+[ext_resource type="PackedScene" path="res://assets/fantasy_props/Exports/glTF/Vase_4.gltf" id="89_uwpvu"]
+[ext_resource type="PackedScene" path="res://assets/fantasy_props/Exports/glTF/Vase_Rubble_Medium.gltf" id="90_a00rn"]
+[ext_resource type="PackedScene" path="res://assets/fantasy_props/Exports/glTF/WeaponStand.gltf" id="91_nl3ba"]
+[ext_resource type="PackedScene" path="res://assets/fantasy_props/Exports/glTF/Whetstone.gltf" id="92_wrodj"]
+[ext_resource type="PackedScene" path="res://assets/fantasy_props/Exports/glTF/Workbench.gltf" id="93_vdqvw"]
+[ext_resource type="PackedScene" path="res://assets/fantasy_props/Exports/glTF/Workbench_Drawers.gltf" id="94_uaaui"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Balcony_Cross_Corner.gltf" id="95_rep86"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Balcony_Cross_Straight.gltf" id="96_1mmf6"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Balcony_Simple_Corner.gltf" id="97_7tepn"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Balcony_Simple_Straight.gltf" id="98_dpqen"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Corner_ExteriorWide_Brick.gltf" id="99_yr4l0"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Corner_ExteriorWide_Wood.gltf" id="100_h6o5i"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Corner_Exterior_Brick.gltf" id="101_5su2q"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Corner_Exterior_TopDown.gltf" id="102_3g4dd"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Corner_Exterior_TopOnly.gltf" id="103_12e51"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Corner_Exterior_Wood.gltf" id="104_wg7m5"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Corner_Interior_Big.gltf" id="105_n8cw3"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Corner_Interior_Small.gltf" id="106_t4mdt"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/DoorFrame_Flat_Brick.gltf" id="107_4q0wi"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/DoorFrame_Flat_WoodDark.gltf" id="108_ne6gm"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/DoorFrame_Round_Brick.gltf" id="109_y35wk"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/DoorFrame_Round_WoodDark.gltf" id="110_t1o38"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Door_1_Flat.gltf" id="111_dju5u"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Door_1_Round.gltf" id="112_b622k"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Door_2_Flat.gltf" id="113_xob0a"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Door_2_Round.gltf" id="114_h5n53"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Door_4_Flat.gltf" id="115_mpxtt"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Door_4_Round.gltf" id="116_oggxb"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Door_8_Flat.gltf" id="117_if4us"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Door_8_Round.gltf" id="118_v65vj"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Floor_Brick.gltf" id="119_82sdm"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Floor_RedBrick.gltf" id="120_4xypt"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Floor_UnevenBrick.gltf" id="121_5cx2c"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Floor_WoodDark.gltf" id="122_l2ws0"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Floor_WoodDark_Half1.gltf" id="123_lxc47"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Floor_WoodDark_Half2.gltf" id="124_0b88l"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Floor_WoodDark_Half3.gltf" id="125_wtm45"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Floor_WoodDark_OverhangCorner.gltf" id="126_134ki"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Floor_WoodDark_OverhangCorner2.gltf" id="127_ox5ua"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Floor_WoodLight.gltf" id="128_037vg"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Floor_WoodLight_OverhangCorner.gltf" id="129_oxoua"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Floor_WoodLight_OverhangCorner2.gltf" id="130_cdg8n"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/HoleCover_90Angle.gltf" id="131_lhe7j"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/HoleCover_90Half.gltf" id="132_dygbq"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/HoleCover_90Stairs.gltf" id="133_itbir"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/HoleCover_Straight.gltf" id="134_agjbq"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/HoleCover_StraightHalf.gltf" id="135_ffh0j"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Overhang_Plaster_Corner.gltf" id="136_ivyea"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Overhang_Plaster_Corner_Front.gltf" id="137_x6u5w"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Overhang_Plaster_Long.gltf" id="138_otaf2"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Overhang_Plaster_Short.gltf" id="139_25khm"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Overhang_RoofIncline_Plaster.gltf" id="140_l3o4t"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Overhang_RoofIncline_UnevenBricks.gltf" id="141_qi3n2"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Overhang_Roof_Plaster.gltf" id="142_maf81"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Overhang_Roof_UnevenBricks.gltf" id="143_7vrtw"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Overhang_Side_Plaster_Long_L.gltf" id="144_4yp5e"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Overhang_Side_Plaster_Long_R.gltf" id="145_twoaf"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Overhang_Side_Plaster_Short_L.gltf" id="146_kp82p"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Overhang_Side_Plaster_Short_R.gltf" id="147_64wd3"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Overhang_Side_UnevenBrick_Long_L.gltf" id="148_c3rsn"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Overhang_Side_UnevenBrick_Long_R.gltf" id="149_s24pe"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Overhang_Side_UnevenBrick_Short_L.gltf" id="150_ncdb2"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Overhang_Side_UnevenBrick_Short_R.gltf" id="151_wu15m"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Overhang_UnevenBrick_Corner.gltf" id="152_gnp8u"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Overhang_UnevenBrick_Corner_Front.gltf" id="153_1h0hr"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Overhang_UnevenBrick_Long.gltf" id="154_wui78"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Overhang_UnevenBrick_Short.gltf" id="155_ocmm1"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Prop_Brick1.gltf" id="156_1ynum"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Prop_Brick2.gltf" id="157_4uq4m"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Prop_Brick3.gltf" id="158_n7w10"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Prop_Brick4.gltf" id="159_t4mg7"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Prop_Chimney.gltf" id="160_k7ocj"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Prop_Chimney2.gltf" id="161_k2wyi"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Prop_Crate.gltf" id="162_vn3c7"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Prop_ExteriorBorder_Corner.gltf" id="163_accqq"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Prop_ExteriorBorder_Straight1.gltf" id="164_mwkis"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Prop_ExteriorBorder_Straight2.gltf" id="165_buvxv"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Prop_MetalFence_Ornament.gltf" id="166_hn03o"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Prop_MetalFence_Simple.gltf" id="167_o7i4j"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Prop_Support.gltf" id="168_dnxne"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Prop_Vine1.gltf" id="169_s5osm"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Prop_Vine2.gltf" id="170_ke7wn"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Prop_Vine4.gltf" id="171_6n3sj"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Prop_Vine5.gltf" id="172_jww0b"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Prop_Vine6.gltf" id="173_k7deg"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Prop_Vine9.gltf" id="174_xoy10"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Prop_Wagon.gltf" id="175_n2a14"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Prop_WoodenFence_Extension1.gltf" id="176_6sdi2"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Prop_WoodenFence_Extension2.gltf" id="177_l6dd1"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Prop_WoodenFence_Single.gltf" id="178_2syrt"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Roof_2x4_RoundTile.gltf" id="179_pluja"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Roof_Dormer_RoundTile.gltf" id="180_a1kwr"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Roof_FrontSupports.gltf" id="181_1kwg2"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Roof_Front_Brick2.gltf" id="182_q6h0q"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Roof_Front_Brick4.gltf" id="183_6her3"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Roof_Front_Brick4_Half_L.gltf" id="184_32v86"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Roof_Front_Brick4_Half_R.gltf" id="185_ot4w4"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Roof_Front_Brick6.gltf" id="186_g1qjy"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Roof_Front_Brick6_Half_L.gltf" id="187_dpmds"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Roof_Front_Brick6_Half_R.gltf" id="188_on7eh"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Roof_Front_Brick8.gltf" id="189_sdvwl"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Roof_Front_Brick8_Half_L.gltf" id="190_28k2j"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Roof_Front_Brick8_Half_R.gltf" id="191_hw8ui"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Roof_Log.gltf" id="192_g288h"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Roof_Modular_RoundTiles.gltf" id="193_frwe2"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Roof_RoundTile_2x1.gltf" id="194_fejs4"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Roof_RoundTile_2x1_Long.gltf" id="195_xl3x0"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Roof_RoundTiles_4x4.gltf" id="196_fim58"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Roof_RoundTiles_4x6.gltf" id="197_nfnbe"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Roof_RoundTiles_4x8.gltf" id="198_ek8xt"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Roof_RoundTiles_6x10.gltf" id="199_tu2wh"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Roof_RoundTiles_6x12.gltf" id="200_6fbk6"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Roof_RoundTiles_6x14.gltf" id="201_5r3jx"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Roof_RoundTiles_6x4.gltf" id="202_5s1l1"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Roof_RoundTiles_6x6.gltf" id="203_x0lfb"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Roof_RoundTiles_6x8.gltf" id="204_qqr44"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Roof_RoundTiles_8x10.gltf" id="205_jlmd7"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Roof_RoundTiles_8x12.gltf" id="206_eqk2d"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Roof_RoundTiles_8x14.gltf" id="207_d03oq"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Roof_RoundTiles_8x8.gltf" id="208_bbgj5"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Roof_Support2.gltf" id="209_bawsm"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Roof_Tower_RoundTiles.gltf" id="210_rxvu0"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Roof_Wooden_2x1.gltf" id="211_sndxt"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Roof_Wooden_2x1_Center.gltf" id="212_6bimx"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Roof_Wooden_2x1_Center_Mirror.gltf" id="213_1q64w"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Roof_Wooden_2x1_Corner.gltf" id="214_ne3i6"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Roof_Wooden_2x1_L.gltf" id="215_5fq4b"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Roof_Wooden_2x1_Middle.gltf" id="216_klj25"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Roof_Wooden_2x1_R.gltf" id="217_fma6n"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Stair_Interior_Rails.gltf" id="218_pohe6"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Stair_Interior_Simple.gltf" id="219_rx6u3"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Stair_Interior_Solid.gltf" id="220_6fwvu"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Stair_Interior_SolidExtended.gltf" id="221_xt5kn"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Stairs_Exterior_NoFirstStep.gltf" id="222_taq7g"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Stairs_Exterior_Platform.gltf" id="223_oh1h5"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Stairs_Exterior_Platform45.gltf" id="224_uo6lm"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Stairs_Exterior_Platform45Clean.gltf" id="225_1f2gd"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Stairs_Exterior_PlatformU.gltf" id="226_oa6lg"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Stairs_Exterior_SidePlatform.gltf" id="227_dnusi"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Stairs_Exterior_Sides.gltf" id="228_teq5g"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Stairs_Exterior_Sides45.gltf" id="229_ovnrl"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Stairs_Exterior_SidesU.gltf" id="230_ydjjq"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Stairs_Exterior_SingleSide.gltf" id="231_g5cou"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Stairs_Exterior_SingleSideThick.gltf" id="232_j87ew"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Stairs_Exterior_Straight.gltf" id="233_ncj5q"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Stairs_Exterior_Straight_Center.gltf" id="234_8gw3n"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Stairs_Exterior_Straight_L.gltf" id="235_lwn4j"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Stairs_Exterior_Straight_R.gltf" id="236_1rpo0"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Wall_Arch.gltf" id="237_gtgpv"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Wall_BottomCover.gltf" id="238_4o3yp"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Wall_Plaster_Door_Flat.gltf" id="239_0mcnv"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Wall_Plaster_Door_Round.gltf" id="240_x0bns"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Wall_Plaster_Door_RoundInset.gltf" id="241_d6wqi"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Wall_Plaster_Straight.gltf" id="242_onwa8"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Wall_Plaster_Straight_Base.gltf" id="243_03ryv"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Wall_Plaster_Straight_L.gltf" id="244_ices2"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Wall_Plaster_Straight_R.gltf" id="245_dhter"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Wall_Plaster_Window_Thin_Round.gltf" id="246_fqioc"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Wall_Plaster_Window_Wide_Flat.gltf" id="247_i6v7s"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Wall_Plaster_Window_Wide_Flat2.gltf" id="248_gkb7n"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Wall_Plaster_Window_Wide_Round.gltf" id="249_b4pv1"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Wall_Plaster_WoodGrid.gltf" id="250_yn7ka"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Wall_UnevenBrick_Door_Flat.gltf" id="251_8j4uu"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Wall_UnevenBrick_Door_Round.gltf" id="252_yiiqo"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Wall_UnevenBrick_Straight.gltf" id="253_dqlca"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Wall_UnevenBrick_Window_Thin_Round.gltf" id="254_qysy3"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Wall_UnevenBrick_Window_Wide_Flat.gltf" id="255_300pj"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Wall_UnevenBrick_Window_Wide_Round.gltf" id="256_54fgk"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/WindowShutters_Thin_Flat_Closed.gltf" id="257_321qr"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/WindowShutters_Thin_Flat_Open.gltf" id="258_o5eod"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/WindowShutters_Thin_Round_Closed.gltf" id="259_lkin7"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/WindowShutters_Thin_Round_Open.gltf" id="260_88orj"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/WindowShutters_Wide_Flat_Closed.gltf" id="261_b77x2"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/WindowShutters_Wide_Flat_Open.gltf" id="262_jiny1"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/WindowShutters_Wide_Round_Closed.gltf" id="263_1rcgo"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/WindowShutters_Wide_Round_Open.gltf" id="264_abmd5"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Window_Roof_Thin.gltf" id="265_u1qp7"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Window_Roof_Wide.gltf" id="266_2eui3"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Window_Thin_Flat1.gltf" id="267_23oln"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Window_Thin_Round1.gltf" id="268_3nyt7"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Window_Wide_Flat1.gltf" id="269_c21kl"]
+[ext_resource type="PackedScene" path="res://assets/medieval_village/glTF/Window_Wide_Round1.gltf" id="270_qww8k"]
+
+[sub_resource type="Environment" id="Environment_fxxxt"]
+background_mode = 1
+background_color = Color(0.12, 0.13, 0.16, 1)
+ambient_light_source = 2
+ambient_light_color = Color(0.55, 0.55, 0.6, 1)
+ambient_light_energy = 0.8
+
+[node name="AssetZoo" type="Node3D" unique_id=384982596]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1975128212]
+environment = SubResource("Environment_fxxxt")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=473813054]
+transform = Transform3D(0.81915206, -0.43938506, 0.36868784, 0, 0.64278764, 0.76604444, -0.57357645, -0.62750685, 0.5265408, 0, 0, 0)
+light_energy = 1.2
+
+[node name="ModularRuins" type="Node3D" parent="." unique_id=1364805470]
+
+[node name="FantasyProps" type="Node3D" parent="." unique_id=734436287]
+
+[node name="Anvil" type="Node3D" parent="FantasyProps" unique_id=2096739286 instance=ExtResource("1_6x052")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.0027, 0)
+
+[node name="Label3D" type="Label3D" parent="FantasyProps/Anvil" unique_id=893005506]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.156, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Anvil
+scale: 1.00
+1.08x0.56x0.40"
+
+[node name="Anvil_Log" type="Node3D" parent="FantasyProps" unique_id=2079571183 instance=ExtResource("2_myrlh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.541, -0.0014, 0)
+
+[node name="Label3D" type="Label3D" parent="FantasyProps/Anvil_Log" unique_id=1775370165]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.6734, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Anvil_Log
+scale: 1.00
+0.93x1.07x0.82"
+
+[node name="Axe_Bronze" type="Node3D" parent="FantasyProps" unique_id=795737607 instance=ExtResource("3_n6e6i")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.082, 0.3806, 0)
+
+[node name="Label3D" type="Label3D" parent="FantasyProps/Axe_Bronze" unique_id=2000105179]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.4269, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Axe_Bronze
+scale: 1.00
+0.29x0.83x0.05"
+
+[node name="Bag" type="Node3D" parent="FantasyProps" unique_id=818862 instance=ExtResource("4_iwqo5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.623, -0.0024, 0)
+
+[node name="Label3D" type="Label3D" parent="FantasyProps/Bag" unique_id=1538860845]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.3992, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Bag
+scale: 1.00
+0.66x0.80x0.54"
+
+[node name="Banner_1" type="Node3D" parent="FantasyProps" unique_id=2064369840 instance=ExtResource("5_htb2q")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 30.164, 1.5487, 0)
+
+[node name="Label3D" type="Label3D" parent="FantasyProps/Banner_1" unique_id=587024434]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.9922, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Banner_1
+scale: 1.00
+1.61x2.39x0.19"
+
+[node name="Banner_1_Cloth" type="Node3D" parent="FantasyProps" unique_id=1006241896 instance=ExtResource("6_12a31")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 37.705, 2.2464, 0)
+
+[node name="Label3D" type="Label3D" parent="FantasyProps/Banner_1_Cloth" unique_id=1429711301]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.8464, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Banner_1_Cloth
+scale: 1.00
+0.81x2.25x0.06"
+
+[node name="Banner_2" type="Node3D" parent="FantasyProps" unique_id=434496502 instance=ExtResource("7_4v5cm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 45.246, 1.2336, 0)
+
+[node name="Label3D" type="Label3D" parent="FantasyProps/Banner_2" unique_id=1521996189]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.6771, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Banner_2
+scale: 1.00
+1.61x2.08x0.19"
+
+[node name="Banner_2_Cloth" type="Node3D" parent="FantasyProps" unique_id=697902779 instance=ExtResource("8_2ih3c")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 52.787, 1.9313, 0)
+
+[node name="Label3D" type="Label3D" parent="FantasyProps/Banner_2_Cloth" unique_id=1243832990]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.5313, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Banner_2_Cloth
+scale: 1.00
+0.81x1.93x0.06"
+
+[node name="Barrel" type="Node3D" parent="FantasyProps" unique_id=1147292319 instance=ExtResource("9_50p14")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 60.328, -0.0034, 0)
+
+[node name="Label3D" type="Label3D" parent="FantasyProps/Barrel" unique_id=1571848206]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.498, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Barrel
+scale: 1.00
+0.70x0.90x0.70"
+
+[node name="Barrel_Apples" type="Node3D" parent="FantasyProps" unique_id=622096523 instance=ExtResource("10_ec8g2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 67.869, -0.0034, 0)
+
+[node name="Label3D" type="Label3D" parent="FantasyProps/Barrel_Apples" unique_id=1630701203]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.498, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Barrel_Apples
+scale: 1.00
+0.70x0.90x0.70"
+
+[node name="Barrel_Holder" type="Node3D" parent="FantasyProps" unique_id=771453856 instance=ExtResource("11_fixvi")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.0063, 7.541)
+
+[node name="Label3D" type="Label3D" parent="FantasyProps/Barrel_Holder" unique_id=314753110]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.8574, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Barrel_Holder
+scale: 1.00
+1.36x1.26x0.74"
+
+[node name="Bed_Twin1" type="Node3D" parent="FantasyProps" unique_id=43119809 instance=ExtResource("12_fvtpg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.541, -0.0005, 7.541)
+
+[node name="Label3D" type="Label3D" parent="FantasyProps/Bed_Twin1" unique_id=1877263475]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.4051, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Bed_Twin1
+scale: 1.00
+1.88x0.81x2.41"
+
+[node name="Bed_Twin2" type="Node3D" parent="FantasyProps" unique_id=652748983 instance=ExtResource("13_544bf")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.082, -0.0005, 7.541)
+
+[node name="Label3D" type="Label3D" parent="FantasyProps/Bed_Twin2" unique_id=190728154]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.3596, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Bed_Twin2
+scale: 1.00
+1.88x0.76x2.41"
+
+[node name="Bench" type="Node3D" parent="FantasyProps" unique_id=2001258975 instance=ExtResource("14_txnwn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.623, 0.0073, 7.541)
+
+[node name="Label3D" type="Label3D" parent="FantasyProps/Bench" unique_id=1501001343]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.1332, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Bench
+scale: 1.00
+2.78x0.53x0.53"
+
+[node name="BookGroup_Medium_1" type="Node3D" parent="FantasyProps" unique_id=1175849768 instance=ExtResource("15_1rdpx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 30.164, 0.0038, 7.541)
+
+[node name="Label3D" type="Label3D" parent="FantasyProps/BookGroup_Medium_1" unique_id=213437250]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8983, 0)
+pixel_size = 0.015
+billboard = 1
+text = "BookGroup_Medium_1
+scale: 1.00
+1.06x0.30x0.25"
+
+[node name="BookGroup_Medium_2" type="Node3D" parent="FantasyProps" unique_id=1488767850 instance=ExtResource("16_wmit0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 37.705, 0.0004, 7.541)
+
+[node name="Label3D" type="Label3D" parent="FantasyProps/BookGroup_Medium_2" unique_id=768476837]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8949, 0)
+pixel_size = 0.015
+billboard = 1
+text = "BookGroup_Medium_2
+scale: 1.00
+1.10x0.29x0.25"
+
+[node name="BookGroup_Medium_3" type="Node3D" parent="FantasyProps" unique_id=2113047950 instance=ExtResource("17_pacsl")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 45.246, 0.0005, 7.541)
+
+[node name="Label3D" type="Label3D" parent="FantasyProps/BookGroup_Medium_3" unique_id=341000857]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8949, 0)
+pixel_size = 0.015
+billboard = 1
+text = "BookGroup_Medium_3
+scale: 1.00
+1.04x0.29x0.25"
+
+[node name="BookGroup_Small_1" type="Node3D" parent="FantasyProps" unique_id=676714644 instance=ExtResource("18_wk4il")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 52.787, 0.0045, 7.541)
+
+[node name="Label3D" type="Label3D" parent="FantasyProps/BookGroup_Small_1" unique_id=957549676]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8983, 0)
+pixel_size = 0.015
+billboard = 1
+text = "BookGroup_Small_1
+scale: 1.00
+0.29x0.30x0.23"
+
+[node name="BookGroup_Small_2" type="Node3D" parent="FantasyProps" unique_id=1574322658 instance=ExtResource("19_cb1sq")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 60.328, 0.0011, 7.541)
+
+[node name="Label3D" type="Label3D" parent="FantasyProps/BookGroup_Small_2" unique_id=2108487388]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8831, 0)
+pixel_size = 0.015
+billboard = 1
+text = "BookGroup_Small_2
+scale: 1.00
+0.23x0.28x0.24"
+
+[node name="BookGroup_Small_3" type="Node3D" parent="FantasyProps" unique_id=2119179442 instance=ExtResource("20_xu4a7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 67.869, 0.0011, 7.541)
+
+[node name="Label3D" type="Label3D" parent="FantasyProps/BookGroup_Small_3" unique_id=1033415250]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8774, 0)
+pixel_size = 0.015
+billboard = 1
+text = "BookGroup_Small_3
+scale: 1.00
+0.24x0.28x0.24"
+
+[node name="BookStand" type="Node3D" parent="FantasyProps" unique_id=1916392728 instance=ExtResource("21_6s20l")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.0025, 15.082)
+
+[node name="Label3D" type="Label3D" parent="FantasyProps/BookStand" unique_id=1464776107]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.0468, 0)
+pixel_size = 0.015
+billboard = 1
+text = "BookStand
+scale: 1.00
+0.51x1.45x0.51"
+
+[node name="Book_5" type="Node3D" parent="FantasyProps" unique_id=1798895835 instance=ExtResource("22_ravu8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.541, 0.0318, 15.082)
+
+[node name="Label3D" type="Label3D" parent="FantasyProps/Book_5" unique_id=1759097999]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6636, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Book_5
+scale: 1.00
+0.21x0.06x0.29"
+
+[node name="Book_7" type="Node3D" parent="FantasyProps" unique_id=212670421 instance=ExtResource("23_8mg62")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.082, 0.0339, 15.082)
+
+[node name="Label3D" type="Label3D" parent="FantasyProps/Book_7" unique_id=31693089]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6679, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Book_7
+scale: 1.00
+0.25x0.07x0.33"
+
+[node name="Book_Simplified_Single" type="Node3D" parent="FantasyProps" unique_id=895126231 instance=ExtResource("24_b8icj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.623, 0.0008, 15.082)
+
+[node name="Label3D" type="Label3D" parent="FantasyProps/Book_Simplified_Single" unique_id=1267809667]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8683, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Book_Simplified_Single
+scale: 1.00
+0.06x0.27x0.21"
+
+[node name="Book_Stack_1" type="Node3D" parent="FantasyProps" unique_id=720789763 instance=ExtResource("25_mu2u3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 30.164, -0.0012, 15.082)
+
+[node name="Label3D" type="Label3D" parent="FantasyProps/Book_Stack_1" unique_id=2015365647]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8137, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Book_Stack_1
+scale: 1.00
+0.28x0.21x0.23"
+
+[node name="Book_Stack_2" type="Node3D" parent="FantasyProps" unique_id=1682505977 instance=ExtResource("26_8e5f6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 37.705, 0.0014, 15.082)
+
+[node name="Label3D" type="Label3D" parent="FantasyProps/Book_Stack_2" unique_id=1341864069]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.7984, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Book_Stack_2
+scale: 1.00
+0.27x0.20x0.23"
+
+[node name="Bookcase_2" type="Node3D" parent="FantasyProps" unique_id=668776976 instance=ExtResource("27_hi6du")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 45.246, 0.0174, 15.082)
+
+[node name="Label3D" type="Label3D" parent="FantasyProps/Bookcase_2" unique_id=52222808]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.1449, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Bookcase_2
+scale: 1.00
+1.46x2.54x0.43"
+
+[node name="Bottle_1" type="Node3D" parent="FantasyProps" unique_id=1259597446 instance=ExtResource("28_h2sas")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 52.787, -0.0016, 15.082)
+
+[node name="Label3D" type="Label3D" parent="FantasyProps/Bottle_1" unique_id=1581730522]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9647, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Bottle_1
+scale: 1.00
+0.11x0.36x0.11"
+
+[node name="Bucket_Metal" type="Node3D" parent="FantasyProps" unique_id=1058430033 instance=ExtResource("29_vkm8w")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 60.328, 0.0052, 15.082)
+
+[node name="Label3D" type="Label3D" parent="FantasyProps/Bucket_Metal" unique_id=463534634]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.965, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Bucket_Metal
+scale: 1.00
+0.49x0.36x0.45"
+
+[node name="Bucket_Wooden_1" type="Node3D" parent="FantasyProps" unique_id=416985064 instance=ExtResource("30_8wphx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 67.869, -0.0007, 15.082)
+
+[node name="Label3D" type="Label3D" parent="FantasyProps/Bucket_Wooden_1" unique_id=2027318164]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8928, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Bucket_Wooden_1
+scale: 1.00
+0.43x0.29x0.38"
+
+[node name="Cabinet" type="Node3D" parent="FantasyProps" unique_id=2106473606 instance=ExtResource("31_bspv7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.0002, 22.623)
+
+[node name="Label3D" type="Label3D" parent="FantasyProps/Cabinet" unique_id=198265445]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5974, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Cabinet
+scale: 1.00
+1.36x1.00x0.36"
+
+[node name="Cage_Small" type="Node3D" parent="FantasyProps" unique_id=1399569835 instance=ExtResource("32_vx473")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.541, 0.0425, 22.623)
+
+[node name="Label3D" type="Label3D" parent="FantasyProps/Cage_Small" unique_id=1509947295]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.4052, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Cage_Small
+scale: 1.00
+0.85x0.81x0.88"
+
+[node name="CandleStick" type="Node3D" parent="FantasyProps" unique_id=270804780 instance=ExtResource("33_d2s5g")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.082, -0.0015, 22.623)
+
+[node name="Label3D" type="Label3D" parent="FantasyProps/CandleStick" unique_id=1968144581]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.7552, 0)
+pixel_size = 0.015
+billboard = 1
+text = "CandleStick
+scale: 1.00
+0.26x0.16x0.18"
+
+[node name="CandleStick_Stand" type="Node3D" parent="FantasyProps" unique_id=2086309816 instance=ExtResource("34_gw6mq")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.623, 0.0079, 22.623)
+
+[node name="Label3D" type="Label3D" parent="FantasyProps/CandleStick_Stand" unique_id=1594940348]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.9125, 0)
+pixel_size = 0.015
+billboard = 1
+text = "CandleStick_Stand
+scale: 1.00
+0.73x1.31x0.73"
+
+[node name="CandleStick_Triple" type="Node3D" parent="FantasyProps" unique_id=1473501968 instance=ExtResource("35_abe86")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 30.164, 0.0008, 22.623)
+
+[node name="Label3D" type="Label3D" parent="FantasyProps/CandleStick_Triple" unique_id=1332031549]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.0633, 0)
+pixel_size = 0.015
+billboard = 1
+text = "CandleStick_Triple
+scale: 1.00
+0.44x0.46x0.14"
+
+[node name="Candle_1" type="Node3D" parent="FantasyProps" unique_id=635017248 instance=ExtResource("36_gnrnw")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 37.705, -0.0007, 22.623)
+
+[node name="Label3D" type="Label3D" parent="FantasyProps/Candle_1" unique_id=326513890]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.732, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Candle_1
+scale: 1.00
+0.09x0.13x0.11"
+
+[node name="Candle_2" type="Node3D" parent="FantasyProps" unique_id=2063708417 instance=ExtResource("37_x0aly")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 45.246, -0.0023, 22.623)
+
+[node name="Label3D" type="Label3D" parent="FantasyProps/Candle_2" unique_id=1620380138]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8511, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Candle_2
+scale: 1.00
+0.09x0.25x0.10"
+
+[node name="Carrot" type="Node3D" parent="FantasyProps" unique_id=1612134011 instance=ExtResource("38_cpigl")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 52.787, 0.2378, 22.623)
+
+[node name="Label3D" type="Label3D" parent="FantasyProps/Carrot" unique_id=325304358]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.1658, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Carrot
+scale: 1.00
+0.18x0.57x0.22"
+
+[node name="Cauldron" type="Node3D" parent="FantasyProps" unique_id=845385372 instance=ExtResource("39_xtphe")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 60.328, 0.0028, 22.623)
+
+[node name="Label3D" type="Label3D" parent="FantasyProps/Cauldron" unique_id=1769133819]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.4155, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Cauldron
+scale: 1.00
+0.99x0.82x0.94"
+
+[node name="Chain_Coil" type="Node3D" parent="FantasyProps" unique_id=205329091 instance=ExtResource("40_smmxa")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 67.869, -0.0047, 22.623)
+
+[node name="Label3D" type="Label3D" parent="FantasyProps/Chain_Coil" unique_id=775140757]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6872, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Chain_Coil
+scale: 1.00
+1.07x0.09x0.91"
+
+[node name="Chair_1" type="Node3D" parent="FantasyProps" unique_id=255172957 instance=ExtResource("41_vpa4y")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.0027, 30.164)
+
+[node name="Label3D" type="Label3D" parent="FantasyProps/Chair_1" unique_id=1611867018]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.7233, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Chair_1
+scale: 1.00
+0.58x1.12x0.55"
+
+[node name="Chalice" type="Node3D" parent="FantasyProps" unique_id=763484063 instance=ExtResource("42_rhcrl")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.541, 0.0009, 30.164)
+
+[node name="Label3D" type="Label3D" parent="FantasyProps/Chalice" unique_id=205368219]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8567, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Chalice
+scale: 1.00
+0.12x0.26x0.12"
+
+[node name="Chandelier" type="Node3D" parent="FantasyProps" unique_id=1711887785 instance=ExtResource("43_guvqp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.082, 1.4217, 30.164)
+
+[node name="Label3D" type="Label3D" parent="FantasyProps/Chandelier" unique_id=438169965]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.0576, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Chandelier
+scale: 1.00
+1.30x1.46x1.30"
+
+[node name="Chest_Wood" type="Node3D" parent="FantasyProps" unique_id=128901539 instance=ExtResource("44_bmbpl")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.623, 0.0227, 30.164)
+
+[node name="Label3D" type="Label3D" parent="FantasyProps/Chest_Wood" unique_id=995302766]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.3152, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Chest_Wood
+scale: 1.00
+1.28x0.72x0.76"
+
+[node name="Coin" type="Node3D" parent="FantasyProps" unique_id=555911556 instance=ExtResource("45_7mcn4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 30.164, 0.0341, 30.164)
+
+[node name="Label3D" type="Label3D" parent="FantasyProps/Coin" unique_id=770691866]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6683, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Coin
+scale: 1.00
+0.07x0.07x0.01"
+
+[node name="Coin_Pile" type="Node3D" parent="FantasyProps" unique_id=1030552632 instance=ExtResource("46_g0lq4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 37.705, 0.0035, 30.164)
+
+[node name="Label3D" type="Label3D" parent="FantasyProps/Coin_Pile" unique_id=1819360040]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6735, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Coin_Pile
+scale: 1.00
+0.20x0.07x0.15"
+
+[node name="Coin_Pile_2" type="Node3D" parent="FantasyProps" unique_id=1927035149 instance=ExtResource("47_13mq7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 45.246, -0.0003, 30.164)
+
+[node name="Label3D" type="Label3D" parent="FantasyProps/Coin_Pile_2" unique_id=429490490]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6584, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Coin_Pile_2
+scale: 1.00
+0.28x0.06x0.20"
+
+[node name="Crate_Metal" type="Node3D" parent="FantasyProps" unique_id=712637157 instance=ExtResource("48_vyvby")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 52.787, -0.0026, 30.164)
+
+[node name="Label3D" type="Label3D" parent="FantasyProps/Crate_Metal" unique_id=944925595]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.4679, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Crate_Metal
+scale: 1.00
+0.86x0.87x0.87"
+
+[node name="Crate_Wooden" type="Node3D" parent="FantasyProps" unique_id=373214318 instance=ExtResource("49_74w0o")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 60.328, 0.0524, 30.164)
+
+[node name="Label3D" type="Label3D" parent="FantasyProps/Crate_Wooden" unique_id=44519904]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5309, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Crate_Wooden
+scale: 1.00
+0.84x0.93x0.91"
+
+[node name="Dummy" type="Node3D" parent="FantasyProps" unique_id=96340197 instance=ExtResource("50_lenkp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 67.869, 0.0029, 30.164)
+
+[node name="Label3D" type="Label3D" parent="FantasyProps/Dummy" unique_id=1323115978]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.4627, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Dummy
+scale: 1.00
+0.81x1.86x0.58"
+
+[node name="FarmCrate_Apple" type="Node3D" parent="FantasyProps" unique_id=2010704110 instance=ExtResource("51_240io")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.016, 37.705)
+
+[node name="Label3D" type="Label3D" parent="FantasyProps/FarmCrate_Apple" unique_id=726000619]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8438, 0)
+pixel_size = 0.015
+billboard = 1
+text = "FarmCrate_Apple
+scale: 1.00
+0.71x0.24x0.41"
+
+[node name="FarmCrate_Carrot" type="Node3D" parent="FantasyProps" unique_id=1392979662 instance=ExtResource("52_dobij")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.541, 0.016, 37.705)
+
+[node name="Label3D" type="Label3D" parent="FantasyProps/FarmCrate_Carrot" unique_id=42875780]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.0113, 0)
+pixel_size = 0.015
+billboard = 1
+text = "FarmCrate_Carrot
+scale: 1.00
+0.71x0.41x0.57"
+
+[node name="FarmCrate_Empty" type="Node3D" parent="FantasyProps" unique_id=2097936348 instance=ExtResource("53_qn6mf")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.082, 0.016, 37.705)
+
+[node name="Label3D" type="Label3D" parent="FantasyProps/FarmCrate_Empty" unique_id=1189155925]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8438, 0)
+pixel_size = 0.015
+billboard = 1
+text = "FarmCrate_Empty
+scale: 1.00
+0.71x0.24x0.41"
+
+[node name="Key_Gold" type="Node3D" parent="FantasyProps" unique_id=2103995856 instance=ExtResource("54_yc8fb")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.623, 0.0063, 37.705)
+
+[node name="Label3D" type="Label3D" parent="FantasyProps/Key_Gold" unique_id=410883299]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6123, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Key_Gold
+scale: 1.00
+0.06x0.01x0.12"
+
+[node name="Key_Metal" type="Node3D" parent="FantasyProps" unique_id=303340954 instance=ExtResource("55_kwfbj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 30.164, 0.0063, 37.705)
+
+[node name="Label3D" type="Label3D" parent="FantasyProps/Key_Metal" unique_id=831180470]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6124, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Key_Metal
+scale: 1.00
+0.05x0.01x0.11"
+
+[node name="Lantern_Wall" type="Node3D" parent="FantasyProps" unique_id=1555458382 instance=ExtResource("56_kcteo")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 37.705, -0.0818, 37.705)
+
+[node name="Label3D" type="Label3D" parent="FantasyProps/Lantern_Wall" unique_id=1613305867]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.937, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Lantern_Wall
+scale: 1.00
+0.36x1.34x1.30"
+
+[node name="Mug" type="Node3D" parent="FantasyProps" unique_id=1397519843 instance=ExtResource("57_44q3b")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 45.246, 0.0046, 37.705)
+
+[node name="Label3D" type="Label3D" parent="FantasyProps/Mug" unique_id=1638006011]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.7839, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Mug
+scale: 1.00
+0.19x0.18x0.15"
+
+[node name="Nightstand_Shelf" type="Node3D" parent="FantasyProps" unique_id=1146751883 instance=ExtResource("58_mr58t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 52.787, 0.0062, 37.705)
+
+[node name="Label3D" type="Label3D" parent="FantasyProps/Nightstand_Shelf" unique_id=1100915956]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.8156, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Nightstand_Shelf
+scale: 1.00
+0.69x1.22x0.39"
+
+[node name="Peg_Rack" type="Node3D" parent="FantasyProps" unique_id=41646203 instance=ExtResource("59_5nve6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 60.328, 0.1739, 37.705)
+
+[node name="Label3D" type="Label3D" parent="FantasyProps/Peg_Rack" unique_id=589728843]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9479, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Peg_Rack
+scale: 1.00
+1.18x0.35x0.10"
+
+[node name="Pickaxe_Bronze" type="Node3D" parent="FantasyProps" unique_id=313383374 instance=ExtResource("60_44v53")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 67.869, 0.4939, 37.705)
+
+[node name="Label3D" type="Label3D" parent="FantasyProps/Pickaxe_Bronze" unique_id=816648546]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.7976, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Pickaxe_Bronze
+scale: 1.00
+0.81x1.20x0.14"
+
+[node name="Pot_1" type="Node3D" parent="FantasyProps" unique_id=1022348849 instance=ExtResource("61_o6ts0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.0226, 45.246)
+
+[node name="Label3D" type="Label3D" parent="FantasyProps/Pot_1" unique_id=1798293660]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8238, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Pot_1
+scale: 1.00
+0.54x0.22x0.49"
+
+[node name="Pot_1_Lid" type="Node3D" parent="FantasyProps" unique_id=124503063 instance=ExtResource("62_lya47")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.541, 0.0226, 45.246)
+
+[node name="Label3D" type="Label3D" parent="FantasyProps/Pot_1_Lid" unique_id=1972971887]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8805, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Pot_1_Lid
+scale: 1.00
+0.54x0.28x0.49"
+
+[node name="Potion_1" type="Node3D" parent="FantasyProps" unique_id=1591510988 instance=ExtResource("63_0pido")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.082, 0.0004, 45.246)
+
+[node name="Label3D" type="Label3D" parent="FantasyProps/Potion_1" unique_id=1715174411]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.7404, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Potion_1
+scale: 1.00
+0.11x0.14x0.11"
+
+[node name="Potion_2" type="Node3D" parent="FantasyProps" unique_id=1474634588 instance=ExtResource("64_il1ms")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.623, 0.0002, 45.246)
+
+[node name="Label3D" type="Label3D" parent="FantasyProps/Potion_2" unique_id=2039461220]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8615, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Potion_2
+scale: 1.00
+0.13x0.26x0.13"
+
+[node name="Potion_4" type="Node3D" parent="FantasyProps" unique_id=1913550029 instance=ExtResource("65_wsw6f")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 30.164, 0.0002, 45.246)
+
+[node name="Label3D" type="Label3D" parent="FantasyProps/Potion_4" unique_id=1504352454]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8006, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Potion_4
+scale: 1.00
+0.15x0.20x0.15"
+
+[node name="Pouch_Large" type="Node3D" parent="FantasyProps" unique_id=396072169 instance=ExtResource("66_kkpi1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 37.705, -0.0007, 45.246)
+
+[node name="Label3D" type="Label3D" parent="FantasyProps/Pouch_Large" unique_id=1624518540]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.7591, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Pouch_Large
+scale: 1.00
+0.23x0.16x0.12"
+
+[node name="Rope_1" type="Node3D" parent="FantasyProps" unique_id=487970226 instance=ExtResource("67_st048")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 45.246, 0.0269, 45.246)
+
+[node name="Label3D" type="Label3D" parent="FantasyProps/Rope_1" unique_id=900392602]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6979, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Rope_1
+scale: 1.00
+0.56x0.10x0.61"
+
+[node name="Rope_2" type="Node3D" parent="FantasyProps" unique_id=1542538154 instance=ExtResource("68_apgek")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 52.787, 0.0033, 45.246)
+
+[node name="Label3D" type="Label3D" parent="FantasyProps/Rope_2" unique_id=1881011723]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.7236, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Rope_2
+scale: 1.00
+0.81x0.12x0.84"
+
+[node name="Rope_3" type="Node3D" parent="FantasyProps" unique_id=1348109936 instance=ExtResource("69_f5ovg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 60.328, 0.0271, 45.246)
+
+[node name="Label3D" type="Label3D" parent="FantasyProps/Rope_3" unique_id=1132353354]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.7018, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Rope_3
+scale: 1.00
+1.23x0.10x0.95"
+
+[node name="Scroll_1" type="Node3D" parent="FantasyProps" unique_id=1418392435 instance=ExtResource("70_oo7um")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 67.869, -0.001, 45.246)
+
+[node name="Label3D" type="Label3D" parent="FantasyProps/Scroll_1" unique_id=1543834711]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6588, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Scroll_1
+scale: 1.00
+0.24x0.06x0.06"
+
+[node name="Scroll_2" type="Node3D" parent="FantasyProps" unique_id=690912070 instance=ExtResource("71_xywyq")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.0004, 52.787)
+
+[node name="Label3D" type="Label3D" parent="FantasyProps/Scroll_2" unique_id=1232745252]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6587, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Scroll_2
+scale: 1.00
+0.23x0.06x0.06"
+
+[node name="Shelf_Arch" type="Node3D" parent="FantasyProps" unique_id=1153250239 instance=ExtResource("72_6pi2k")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.541, 0.6145, 52.787)
+
+[node name="Label3D" type="Label3D" parent="FantasyProps/Shelf_Arch" unique_id=94768195]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.1892, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Shelf_Arch
+scale: 1.00
+1.25x1.59x0.31"
+
+[node name="Shelf_Simple" type="Node3D" parent="FantasyProps" unique_id=270499461 instance=ExtResource("73_y45lx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.082, 0.2011, 52.787)
+
+[node name="Label3D" type="Label3D" parent="FantasyProps/Shelf_Simple" unique_id=1579966112]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9087, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Shelf_Simple
+scale: 1.00
+1.18x0.31x0.29"
+
+[node name="Shelf_Small_Bottles" type="Node3D" parent="FantasyProps" unique_id=983379111 instance=ExtResource("74_eaaax")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.623, 0.0191, 52.787)
+
+[node name="Label3D" type="Label3D" parent="FantasyProps/Shelf_Small_Bottles" unique_id=206046649]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.2474, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Shelf_Small_Bottles
+scale: 1.00
+1.14x0.65x0.28"
+
+[node name="Shield_Wooden" type="Node3D" parent="FantasyProps" unique_id=266348351 instance=ExtResource("75_bdrg6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 30.164, 0.3104, 52.787)
+
+[node name="Label3D" type="Label3D" parent="FantasyProps/Shield_Wooden" unique_id=739418326]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.2209, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Shield_Wooden
+scale: 1.00
+0.61x0.62x0.18"
+
+[node name="SmallBottle" type="Node3D" parent="FantasyProps" unique_id=243576609 instance=ExtResource("76_6b4f7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 37.705, 0, 52.787)
+
+[node name="Label3D" type="Label3D" parent="FantasyProps/SmallBottle" unique_id=1433160383]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.7195, 0)
+pixel_size = 0.015
+billboard = 1
+text = "SmallBottle
+scale: 1.00
+0.06x0.12x0.05"
+
+[node name="SmallBottles_1" type="Node3D" parent="FantasyProps" unique_id=1227705427 instance=ExtResource("77_f1wid")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 45.246, -0.0013, 52.787)
+
+[node name="Label3D" type="Label3D" parent="FantasyProps/SmallBottles_1" unique_id=1532426593]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.7454, 0)
+pixel_size = 0.015
+billboard = 1
+text = "SmallBottles_1
+scale: 1.00
+0.22x0.15x0.06"
+
+[node name="Stall_Cart_Empty" type="Node3D" parent="FantasyProps" unique_id=1013572483 instance=ExtResource("78_p8qcl")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 52.787, 0.0039, 52.787)
+
+[node name="Label3D" type="Label3D" parent="FantasyProps/Stall_Cart_Empty" unique_id=536730023]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.2318, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Stall_Cart_Empty
+scale: 1.00
+3.02x2.63x1.06"
+
+[node name="Stall_Empty" type="Node3D" parent="FantasyProps" unique_id=436068663 instance=ExtResource("79_ui5nv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 60.328, 0.0048, 52.787)
+
+[node name="Label3D" type="Label3D" parent="FantasyProps/Stall_Empty" unique_id=1865812808]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.2272, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Stall_Empty
+scale: 1.00
+1.84x2.63x0.93"
+
+[node name="Stool" type="Node3D" parent="FantasyProps" unique_id=168948256 instance=ExtResource("80_0h812")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 67.869, 0.0064, 52.787)
+
+[node name="Label3D" type="Label3D" parent="FantasyProps/Stool" unique_id=162596717]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.1887, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Stool
+scale: 1.00
+0.47x0.59x0.47"
+
+[node name="Sword_Bronze" type="Node3D" parent="FantasyProps" unique_id=2048725123 instance=ExtResource("81_fq5ac")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2081, 60.328)
+
+[node name="Label3D" type="Label3D" parent="FantasyProps/Sword_Bronze" unique_id=270954119]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.7322, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Sword_Bronze
+scale: 1.00
+0.27x1.13x0.07"
+
+[node name="Table_Fork" type="Node3D" parent="FantasyProps" unique_id=194904317 instance=ExtResource("82_3axcd")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.541, 0.0031, 60.328)
+
+[node name="Label3D" type="Label3D" parent="FantasyProps/Table_Fork" unique_id=1949412836]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6062, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Table_Fork
+scale: 1.00
+0.05x0.01x0.26"
+
+[node name="Table_Knife" type="Node3D" parent="FantasyProps" unique_id=1668973687 instance=ExtResource("83_5areb")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.082, 0.0031, 60.328)
+
+[node name="Label3D" type="Label3D" parent="FantasyProps/Table_Knife" unique_id=127011920]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6062, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Table_Knife
+scale: 1.00
+0.04x0.01x0.29"
+
+[node name="Table_Large" type="Node3D" parent="FantasyProps" unique_id=200832987 instance=ExtResource("84_bcoix")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.623, -0.0013, 60.328)
+
+[node name="Label3D" type="Label3D" parent="FantasyProps/Table_Large" unique_id=1331902705]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.4134, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Table_Large
+scale: 1.00
+2.85x0.81x1.10"
+
+[node name="Table_Plate" type="Node3D" parent="FantasyProps" unique_id=1636823553 instance=ExtResource("85_vw65b")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 30.164, 0.0008, 60.328)
+
+[node name="Label3D" type="Label3D" parent="FantasyProps/Table_Plate" unique_id=995946749]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6202, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Table_Plate
+scale: 1.00
+0.33x0.02x0.34"
+
+[node name="Table_Spoon" type="Node3D" parent="FantasyProps" unique_id=2004931533 instance=ExtResource("86_xs8gu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 37.705, 0.0151, 60.328)
+
+[node name="Label3D" type="Label3D" parent="FantasyProps/Table_Spoon" unique_id=1525193535]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6182, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Table_Spoon
+scale: 1.00
+0.05x0.02x0.27"
+
+[node name="Torch_Metal" type="Node3D" parent="FantasyProps" unique_id=1647433037 instance=ExtResource("87_5c8sf")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 45.246, 0.2776, 60.328)
+
+[node name="Label3D" type="Label3D" parent="FantasyProps/Torch_Metal" unique_id=1655604836]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.2482, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Torch_Metal
+scale: 1.00
+0.22x0.65x0.39"
+
+[node name="Vase_2" type="Node3D" parent="FantasyProps" unique_id=84597823 instance=ExtResource("88_4doe5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 52.787, 0.0009, 60.328)
+
+[node name="Label3D" type="Label3D" parent="FantasyProps/Vase_2" unique_id=1472082032]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.1163, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Vase_2
+scale: 1.00
+0.69x0.52x0.69"
+
+[node name="Vase_4" type="Node3D" parent="FantasyProps" unique_id=736125761 instance=ExtResource("89_uwpvu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 60.328, -0.0008, 60.328)
+
+[node name="Label3D" type="Label3D" parent="FantasyProps/Vase_4" unique_id=448997198]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.0855, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Vase_4
+scale: 1.00
+0.36x0.49x0.36"
+
+[node name="Vase_Rubble_Medium" type="Node3D" parent="FantasyProps" unique_id=881860648 instance=ExtResource("90_a00rn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 67.869, -0.0032, 60.328)
+
+[node name="Label3D" type="Label3D" parent="FantasyProps/Vase_Rubble_Medium" unique_id=962942382]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.7746, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Vase_Rubble_Medium
+scale: 1.00
+0.80x0.17x0.60"
+
+[node name="WeaponStand" type="Node3D" parent="FantasyProps" unique_id=438025783 instance=ExtResource("91_nl3ba")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.0034, 67.869)
+
+[node name="Label3D" type="Label3D" parent="FantasyProps/WeaponStand" unique_id=1467905138]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.7093, 0)
+pixel_size = 0.015
+billboard = 1
+text = "WeaponStand
+scale: 1.00
+1.39x1.11x0.98"
+
+[node name="Whetstone" type="Node3D" parent="FantasyProps" unique_id=1433036196 instance=ExtResource("92_wrodj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.541, -0.0029, 67.869)
+
+[node name="Label3D" type="Label3D" parent="FantasyProps/Whetstone" unique_id=404037949]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.7699, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Whetstone
+scale: 1.00
+1.14x1.17x0.90"
+
+[node name="Workbench" type="Node3D" parent="FantasyProps" unique_id=574491070 instance=ExtResource("93_vdqvw")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.082, -0.0002, 67.869)
+
+[node name="Label3D" type="Label3D" parent="FantasyProps/Workbench" unique_id=2090573628]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.4946, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Workbench
+scale: 1.00
+2.02x0.89x1.02"
+
+[node name="Workbench_Drawers" type="Node3D" parent="FantasyProps" unique_id=33507336 instance=ExtResource("94_uaaui")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.623, -0.8842, 67.869)
+
+[node name="Label3D" type="Label3D" parent="FantasyProps/Workbench_Drawers" unique_id=1893148000]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8423, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Workbench_Drawers
+scale: 1.00
+0.42x0.24x0.30"
+
+[node name="MedievalVillage" type="Node3D" parent="." unique_id=403254202]
+
+[node name="Balcony_Cross_Corner" type="Node3D" parent="MedievalVillage" unique_id=1705748175 instance=ExtResource("95_rep86")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.1051, 79.41)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Balcony_Cross_Corner" unique_id=1884435848]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.8299, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Balcony_Cross_Corner
+scale: 1.00
+2.10x1.23x2.10"
+
+[node name="Balcony_Cross_Straight" type="Node3D" parent="MedievalVillage" unique_id=628072599 instance=ExtResource("96_1mmf6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 32.9118, 0.1051, 79.41)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Balcony_Cross_Straight" unique_id=325640926]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.8299, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Balcony_Cross_Straight
+scale: 1.00
+2.00x1.23x0.21"
+
+[node name="Balcony_Simple_Corner" type="Node3D" parent="MedievalVillage" unique_id=766527329 instance=ExtResource("97_7tepn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 65.8236, 0.1051, 79.41)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Balcony_Simple_Corner" unique_id=260184147]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.8299, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Balcony_Simple_Corner
+scale: 1.00
+2.10x1.23x2.10"
+
+[node name="Balcony_Simple_Straight" type="Node3D" parent="MedievalVillage" unique_id=1960118072 instance=ExtResource("98_dpqen")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 98.7354, 0.1051, 79.41)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Balcony_Simple_Straight" unique_id=1130176893]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.8299, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Balcony_Simple_Straight
+scale: 1.00
+2.00x1.23x0.21"
+
+[node name="Corner_ExteriorWide_Brick" type="Node3D" parent="MedievalVillage" unique_id=1131829843 instance=ExtResource("99_yr4l0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 131.6472, 0.0185, 79.41)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Corner_ExteriorWide_Brick" unique_id=1971328995]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.6428, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Corner_ExteriorWide_Brick
+scale: 1.00
+0.71x3.04x0.76"
+
+[node name="Corner_ExteriorWide_Wood" type="Node3D" parent="MedievalVillage" unique_id=347394692 instance=ExtResource("100_h6o5i")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 164.559, 0, 79.41)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Corner_ExteriorWide_Wood" unique_id=596466695]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.6, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Corner_ExteriorWide_Wood
+scale: 1.00
+0.29x3.00x0.33"
+
+[node name="Corner_Exterior_Brick" type="Node3D" parent="MedievalVillage" unique_id=342022376 instance=ExtResource("101_5su2q")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 197.4708, 0.0071, 79.41)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Corner_Exterior_Brick" unique_id=1281846389]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.6156, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Corner_Exterior_Brick
+scale: 1.00
+0.53x3.02x0.58"
+
+[node name="Corner_Exterior_TopDown" type="Node3D" parent="MedievalVillage" unique_id=145607428 instance=ExtResource("102_3g4dd")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 230.3826, -0.6496, 79.41)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Corner_Exterior_TopDown" unique_id=413297204]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.0672, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Corner_Exterior_TopDown
+scale: 1.00
+0.09x2.47x0.09"
+
+[node name="Corner_Exterior_TopOnly" type="Node3D" parent="MedievalVillage" unique_id=370873604 instance=ExtResource("103_12e51")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 263.2944, -2.8832, 79.41)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Corner_Exterior_TopOnly" unique_id=1314072194]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8335, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Corner_Exterior_TopOnly
+scale: 1.00
+0.09x0.23x0.09"
+
+[node name="Corner_Exterior_Wood" type="Node3D" parent="MedievalVillage" unique_id=193363095 instance=ExtResource("104_wg7m5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 296.2062, 0, 79.41)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Corner_Exterior_Wood" unique_id=1070997853]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.6, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Corner_Exterior_Wood
+scale: 1.00
+0.21x3.00x0.24"
+
+[node name="Corner_Interior_Big" type="Node3D" parent="MedievalVillage" unique_id=1214305450 instance=ExtResource("105_n8cw3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 329.118, 0, 79.41)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Corner_Interior_Big" unique_id=171784590]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.6, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Corner_Interior_Big
+scale: 1.00
+0.33x3.00x0.37"
+
+[node name="Corner_Interior_Small" type="Node3D" parent="MedievalVillage" unique_id=1931260513 instance=ExtResource("106_t4mdt")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 362.0298, 0, 79.41)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Corner_Interior_Small" unique_id=12652261]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.6, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Corner_Interior_Small
+scale: 1.00
+0.21x3.00x0.24"
+
+[node name="DoorFrame_Flat_Brick" type="Node3D" parent="MedievalVillage" unique_id=2103125443 instance=ExtResource("107_4q0wi")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 394.9416, 0.0017, 79.41)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/DoorFrame_Flat_Brick" unique_id=1337151797]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.9757, 0)
+pixel_size = 0.015
+billboard = 1
+text = "DoorFrame_Flat_Brick
+scale: 1.00
+1.57x2.38x0.49"
+
+[node name="DoorFrame_Flat_WoodDark" type="Node3D" parent="MedievalVillage" unique_id=738603859 instance=ExtResource("108_ne6gm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 427.8534, 0.0085, 79.41)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/DoorFrame_Flat_WoodDark" unique_id=2007255280]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.9123, 0)
+pixel_size = 0.015
+billboard = 1
+text = "DoorFrame_Flat_WoodDark
+scale: 1.00
+1.57x2.31x0.39"
+
+[node name="DoorFrame_Round_Brick" type="Node3D" parent="MedievalVillage" unique_id=86122597 instance=ExtResource("109_y35wk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.0017, 112.3218)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/DoorFrame_Round_Brick" unique_id=820883827]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.1862, 0)
+pixel_size = 0.015
+billboard = 1
+text = "DoorFrame_Round_Brick
+scale: 1.00
+1.60x2.59x0.48"
+
+[node name="DoorFrame_Round_WoodDark" type="Node3D" parent="MedievalVillage" unique_id=784295527 instance=ExtResource("110_t1o38")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 32.9118, 0.0085, 112.3218)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/DoorFrame_Round_WoodDark" unique_id=991937712]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.1634, 0)
+pixel_size = 0.015
+billboard = 1
+text = "DoorFrame_Round_WoodDark
+scale: 1.00
+1.41x2.56x0.54"
+
+[node name="Door_1_Flat" type="Node3D" parent="MedievalVillage" unique_id=1329201693 instance=ExtResource("111_dju5u")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 65.8236, -0.0352, 112.3218)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Door_1_Flat" unique_id=2002150498]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.6997, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Door_1_Flat
+scale: 1.00
+1.12x2.10x0.12"
+
+[node name="Door_1_Round" type="Node3D" parent="MedievalVillage" unique_id=1230338322 instance=ExtResource("112_b622k")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 98.7354, -0.0331, 112.3218)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Door_1_Round" unique_id=974647813]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.9182, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Door_1_Round
+scale: 1.00
+1.12x2.32x0.12"
+
+[node name="Door_2_Flat" type="Node3D" parent="MedievalVillage" unique_id=627261064 instance=ExtResource("113_xob0a")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 131.6472, -0.0396, 112.3218)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Door_2_Flat" unique_id=1982954114]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.7004, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Door_2_Flat
+scale: 1.00
+1.11x2.10x0.26"
+
+[node name="Door_2_Round" type="Node3D" parent="MedievalVillage" unique_id=672794704 instance=ExtResource("114_h5n53")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 164.559, -0.0283, 112.3218)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Door_2_Round" unique_id=1030348980]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.9275, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Door_2_Round
+scale: 1.00
+1.12x2.33x0.26"
+
+[node name="Door_4_Flat" type="Node3D" parent="MedievalVillage" unique_id=2015185460 instance=ExtResource("115_mpxtt")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 197.4708, -0.0352, 112.3218)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Door_4_Flat" unique_id=95079179]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.6919, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Door_4_Flat
+scale: 1.00
+1.12x2.09x0.21"
+
+[node name="Door_4_Round" type="Node3D" parent="MedievalVillage" unique_id=1108513818 instance=ExtResource("116_oggxb")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 230.3826, -0.0331, 112.3218)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Door_4_Round" unique_id=731815889]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.9228, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Door_4_Round
+scale: 1.00
+1.11x2.32x0.21"
+
+[node name="Door_8_Flat" type="Node3D" parent="MedievalVillage" unique_id=1941021507 instance=ExtResource("117_if4us")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 263.2944, -0.0352, 112.3218)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Door_8_Flat" unique_id=313906692]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.6993, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Door_8_Flat
+scale: 1.00
+1.12x2.10x0.20"
+
+[node name="Door_8_Round" type="Node3D" parent="MedievalVillage" unique_id=2053974532 instance=ExtResource("118_v65vj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 296.2062, -0.0331, 112.3218)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Door_8_Round" unique_id=427800072]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.924, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Door_8_Round
+scale: 1.00
+1.15x2.32x0.20"
+
+[node name="Floor_Brick" type="Node3D" parent="MedievalVillage" unique_id=1283549870 instance=ExtResource("119_82sdm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 329.118, 0.01, 112.3218)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Floor_Brick" unique_id=22893773]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.62, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Floor_Brick
+scale: 1.00
+2.00x0.02x2.00"
+
+[node name="Floor_RedBrick" type="Node3D" parent="MedievalVillage" unique_id=2103909897 instance=ExtResource("120_4xypt")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 362.0298, 0.01, 112.3218)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Floor_RedBrick" unique_id=971382383]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.62, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Floor_RedBrick
+scale: 1.00
+2.00x0.02x2.00"
+
+[node name="Floor_UnevenBrick" type="Node3D" parent="MedievalVillage" unique_id=1132274018 instance=ExtResource("121_5cx2c")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 394.9416, 0.01, 112.3218)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Floor_UnevenBrick" unique_id=721037465]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.62, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Floor_UnevenBrick
+scale: 1.00
+2.00x0.02x2.00"
+
+[node name="Floor_WoodDark" type="Node3D" parent="MedievalVillage" unique_id=1732301808 instance=ExtResource("122_l2ws0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 427.8534, 0.01, 112.3218)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Floor_WoodDark" unique_id=310309263]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.62, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Floor_WoodDark
+scale: 1.00
+2.00x0.02x2.00"
+
+[node name="Floor_WoodDark_Half1" type="Node3D" parent="MedievalVillage" unique_id=731251406 instance=ExtResource("123_lxc47")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.01, 145.2336)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Floor_WoodDark_Half1" unique_id=613562518]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.62, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Floor_WoodDark_Half1
+scale: 1.00
+1.00x0.02x2.00"
+
+[node name="Floor_WoodDark_Half2" type="Node3D" parent="MedievalVillage" unique_id=1840202122 instance=ExtResource("124_0b88l")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 32.9118, 0.01, 145.2336)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Floor_WoodDark_Half2" unique_id=1058336740]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.62, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Floor_WoodDark_Half2
+scale: 1.00
+1.00x0.02x2.00"
+
+[node name="Floor_WoodDark_Half3" type="Node3D" parent="MedievalVillage" unique_id=379419364 instance=ExtResource("125_wtm45")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 65.8236, 0.01, 145.2336)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Floor_WoodDark_Half3" unique_id=687843852]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.62, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Floor_WoodDark_Half3
+scale: 1.00
+2.00x0.02x1.00"
+
+[node name="Floor_WoodDark_OverhangCorner" type="Node3D" parent="MedievalVillage" unique_id=339441870 instance=ExtResource("126_134ki")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 98.7354, 0.01, 145.2336)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Floor_WoodDark_OverhangCorner" unique_id=2088850118]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.62, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Floor_WoodDark_OverhangCorner
+scale: 1.00
+1.00x0.02x1.76"
+
+[node name="Floor_WoodDark_OverhangCorner2" type="Node3D" parent="MedievalVillage" unique_id=1351861117 instance=ExtResource("127_ox5ua")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 131.6472, 0.01, 145.2336)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Floor_WoodDark_OverhangCorner2" unique_id=330417646]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.62, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Floor_WoodDark_OverhangCorner2
+scale: 1.00
+0.96x0.02x1.75"
+
+[node name="Floor_WoodLight" type="Node3D" parent="MedievalVillage" unique_id=1941211086 instance=ExtResource("128_037vg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 164.559, 0.01, 145.2336)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Floor_WoodLight" unique_id=1073508299]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.62, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Floor_WoodLight
+scale: 1.00
+2.00x0.02x2.00"
+
+[node name="Floor_WoodLight_OverhangCorner" type="Node3D" parent="MedievalVillage" unique_id=1969724014 instance=ExtResource("129_oxoua")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 197.4708, 0.01, 145.2336)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Floor_WoodLight_OverhangCorner" unique_id=812085568]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.62, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Floor_WoodLight_OverhangCorner
+scale: 1.00
+1.00x0.02x1.76"
+
+[node name="Floor_WoodLight_OverhangCorner2" type="Node3D" parent="MedievalVillage" unique_id=576545440 instance=ExtResource("130_cdg8n")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 230.3826, 0.01, 145.2336)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Floor_WoodLight_OverhangCorner2" unique_id=1660353860]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.62, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Floor_WoodLight_OverhangCorner2
+scale: 1.00
+0.96x0.02x1.75"
+
+[node name="HoleCover_90Angle" type="Node3D" parent="MedievalVillage" unique_id=1498066566 instance=ExtResource("131_lhe7j")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 263.2944, 0.1051, 145.2336)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/HoleCover_90Angle" unique_id=1384670134]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8102, 0)
+pixel_size = 0.015
+billboard = 1
+text = "HoleCover_90Angle
+scale: 1.00
+2.12x0.21x2.12"
+
+[node name="HoleCover_90Half" type="Node3D" parent="MedievalVillage" unique_id=231534123 instance=ExtResource("132_dygbq")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 296.2062, 0.1051, 145.2336)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/HoleCover_90Half" unique_id=291077029]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8102, 0)
+pixel_size = 0.015
+billboard = 1
+text = "HoleCover_90Half
+scale: 1.00
+1.12x0.21x1.12"
+
+[node name="HoleCover_90Stairs" type="Node3D" parent="MedievalVillage" unique_id=1774086416 instance=ExtResource("133_itbir")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 329.118, 0.1051, 145.2336)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/HoleCover_90Stairs" unique_id=1454603451]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8102, 0)
+pixel_size = 0.015
+billboard = 1
+text = "HoleCover_90Stairs
+scale: 1.00
+0.32x0.21x2.12"
+
+[node name="HoleCover_Straight" type="Node3D" parent="MedievalVillage" unique_id=1170933348 instance=ExtResource("134_agjbq")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 362.0298, 0.1051, 145.2336)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/HoleCover_Straight" unique_id=862614147]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8102, 0)
+pixel_size = 0.015
+billboard = 1
+text = "HoleCover_Straight
+scale: 1.00
+2.00x0.21x0.24"
+
+[node name="HoleCover_StraightHalf" type="Node3D" parent="MedievalVillage" unique_id=1967106187 instance=ExtResource("135_ffh0j")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 394.9416, 0.1051, 145.2336)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/HoleCover_StraightHalf" unique_id=651689341]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8102, 0)
+pixel_size = 0.015
+billboard = 1
+text = "HoleCover_StraightHalf
+scale: 1.00
+1.00x0.21x0.24"
+
+[node name="Overhang_Plaster_Corner" type="Node3D" parent="MedievalVillage" unique_id=1779729523 instance=ExtResource("136_ivyea")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 427.8534, 0, 145.2336)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Overhang_Plaster_Corner" unique_id=263072160]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.7168, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Overhang_Plaster_Corner
+scale: 1.00
+3.10x3.12x3.10"
+
+[node name="Overhang_Plaster_Corner_Front" type="Node3D" parent="MedievalVillage" unique_id=2140450817 instance=ExtResource("137_x6u5w")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.023, 178.1454)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Overhang_Plaster_Corner_Front" unique_id=2051912866]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.7398, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Overhang_Plaster_Corner_Front
+scale: 1.00
+3.12x3.14x3.12"
+
+[node name="Overhang_Plaster_Long" type="Node3D" parent="MedievalVillage" unique_id=547601833 instance=ExtResource("138_otaf2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 32.9118, 0, 178.1454)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Overhang_Plaster_Long" unique_id=2137468615]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.628, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Overhang_Plaster_Long
+scale: 1.00
+2.00x3.03x2.20"
+
+[node name="Overhang_Plaster_Short" type="Node3D" parent="MedievalVillage" unique_id=2053532273 instance=ExtResource("139_25khm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 65.8236, 0, 178.1454)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Overhang_Plaster_Short" unique_id=2003661889]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.7227, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Overhang_Plaster_Short
+scale: 1.00
+2.00x3.12x1.32"
+
+[node name="Overhang_RoofIncline_Plaster" type="Node3D" parent="MedievalVillage" unique_id=451880722 instance=ExtResource("140_l3o4t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 98.7354, 0.3244, 178.1454)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Overhang_RoofIncline_Plaster" unique_id=296929214]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8659, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Overhang_RoofIncline_Plaster
+scale: 1.00
+2.00x0.27x1.43"
+
+[node name="Overhang_RoofIncline_UnevenBricks" type="Node3D" parent="MedievalVillage" unique_id=823599592 instance=ExtResource("141_qi3n2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 131.6472, 0.3244, 178.1454)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Overhang_RoofIncline_UnevenBricks" unique_id=1505915643]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8659, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Overhang_RoofIncline_UnevenBricks
+scale: 1.00
+2.00x0.27x1.43"
+
+[node name="Overhang_Roof_Plaster" type="Node3D" parent="MedievalVillage" unique_id=1609981182 instance=ExtResource("142_maf81")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 164.559, 0.3244, 178.1454)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Overhang_Roof_Plaster" unique_id=8166965]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8659, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Overhang_Roof_Plaster
+scale: 1.00
+2.00x0.27x2.02"
+
+[node name="Overhang_Roof_UnevenBricks" type="Node3D" parent="MedievalVillage" unique_id=1818444364 instance=ExtResource("143_7vrtw")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 197.4708, 0.3244, 178.1454)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Overhang_Roof_UnevenBricks" unique_id=286689373]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8659, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Overhang_Roof_UnevenBricks
+scale: 1.00
+2.00x0.27x2.02"
+
+[node name="Overhang_Side_Plaster_Long_L" type="Node3D" parent="MedievalVillage" unique_id=1485193367 instance=ExtResource("144_4yp5e")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 230.3826, 0, 178.1454)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Overhang_Side_Plaster_Long_L" unique_id=276473736]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 6.7168, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Overhang_Side_Plaster_Long_L
+scale: 1.00
+0.48x6.12x2.31"
+
+[node name="Overhang_Side_Plaster_Long_R" type="Node3D" parent="MedievalVillage" unique_id=402713089 instance=ExtResource("145_twoaf")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 263.2944, 0, 178.1454)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Overhang_Side_Plaster_Long_R" unique_id=536178133]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 6.7168, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Overhang_Side_Plaster_Long_R
+scale: 1.00
+0.48x6.12x2.31"
+
+[node name="Overhang_Side_Plaster_Short_L" type="Node3D" parent="MedievalVillage" unique_id=812514731 instance=ExtResource("146_kp82p")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 296.2062, 0, 178.1454)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Overhang_Side_Plaster_Short_L" unique_id=2099900193]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 6.7168, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Overhang_Side_Plaster_Short_L
+scale: 1.00
+0.48x6.12x1.44"
+
+[node name="Overhang_Side_Plaster_Short_R" type="Node3D" parent="MedievalVillage" unique_id=1258798058 instance=ExtResource("147_64wd3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 329.118, 0, 178.1454)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Overhang_Side_Plaster_Short_R" unique_id=1378022694]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 6.7168, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Overhang_Side_Plaster_Short_R
+scale: 1.00
+0.48x6.12x1.44"
+
+[node name="Overhang_Side_UnevenBrick_Long_L" type="Node3D" parent="MedievalVillage" unique_id=215049696 instance=ExtResource("148_c3rsn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 362.0298, 0, 178.1454)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Overhang_Side_UnevenBrick_Long_L" unique_id=1525115642]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 6.7168, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Overhang_Side_UnevenBrick_Long_L
+scale: 1.00
+0.48x6.12x2.31"
+
+[node name="Overhang_Side_UnevenBrick_Long_R" type="Node3D" parent="MedievalVillage" unique_id=121588701 instance=ExtResource("149_s24pe")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 394.9416, 0, 178.1454)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Overhang_Side_UnevenBrick_Long_R" unique_id=913483959]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 6.7168, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Overhang_Side_UnevenBrick_Long_R
+scale: 1.00
+0.48x6.12x2.31"
+
+[node name="Overhang_Side_UnevenBrick_Short_L" type="Node3D" parent="MedievalVillage" unique_id=260907450 instance=ExtResource("150_ncdb2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 427.8534, 0, 178.1454)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Overhang_Side_UnevenBrick_Short_L" unique_id=1712606539]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 6.7168, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Overhang_Side_UnevenBrick_Short_L
+scale: 1.00
+0.48x6.12x1.44"
+
+[node name="Overhang_Side_UnevenBrick_Short_R" type="Node3D" parent="MedievalVillage" unique_id=511380968 instance=ExtResource("151_wu15m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 211.0572)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Overhang_Side_UnevenBrick_Short_R" unique_id=574363912]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 6.7168, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Overhang_Side_UnevenBrick_Short_R
+scale: 1.00
+0.48x6.12x1.44"
+
+[node name="Overhang_UnevenBrick_Corner" type="Node3D" parent="MedievalVillage" unique_id=844775196 instance=ExtResource("152_gnp8u")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 32.9118, 0, 211.0572)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Overhang_UnevenBrick_Corner" unique_id=1259845745]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.7168, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Overhang_UnevenBrick_Corner
+scale: 1.00
+3.10x3.12x3.10"
+
+[node name="Overhang_UnevenBrick_Corner_Front" type="Node3D" parent="MedievalVillage" unique_id=794623673 instance=ExtResource("153_1h0hr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 65.8236, 0, 211.0572)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Overhang_UnevenBrick_Corner_Front" unique_id=259460098]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.7168, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Overhang_UnevenBrick_Corner_Front
+scale: 1.00
+3.12x3.12x3.12"
+
+[node name="Overhang_UnevenBrick_Long" type="Node3D" parent="MedievalVillage" unique_id=947517890 instance=ExtResource("154_wui78")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 98.7354, 0, 211.0572)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Overhang_UnevenBrick_Long" unique_id=831607189]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.628, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Overhang_UnevenBrick_Long
+scale: 1.00
+2.00x3.03x2.20"
+
+[node name="Overhang_UnevenBrick_Short" type="Node3D" parent="MedievalVillage" unique_id=757174192 instance=ExtResource("155_ocmm1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 131.6472, 0, 211.0572)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Overhang_UnevenBrick_Short" unique_id=1450334486]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.7227, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Overhang_UnevenBrick_Short
+scale: 1.00
+2.00x3.12x1.32"
+
+[node name="Prop_Brick1" type="Node3D" parent="MedievalVillage" unique_id=933657503 instance=ExtResource("156_1ynum")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 164.559, 0.1104, 211.0572)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Prop_Brick1" unique_id=1479624491]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.808, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Prop_Brick1
+scale: 1.00
+0.35x0.21x0.25"
+
+[node name="Prop_Brick2" type="Node3D" parent="MedievalVillage" unique_id=1260999181 instance=ExtResource("157_4uq4m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 197.4708, 0.112, 211.0572)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Prop_Brick2" unique_id=2027056966]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8449, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Prop_Brick2
+scale: 1.00
+0.40x0.24x0.22"
+
+[node name="Prop_Brick3" type="Node3D" parent="MedievalVillage" unique_id=1440941930 instance=ExtResource("158_n7w10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 230.3826, 0.1149, 211.0572)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Prop_Brick3" unique_id=1272131243]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8497, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Prop_Brick3
+scale: 1.00
+0.38x0.25x0.22"
+
+[node name="Prop_Brick4" type="Node3D" parent="MedievalVillage" unique_id=2097641073 instance=ExtResource("159_t4mg7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 263.2944, 0.1149, 211.0572)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Prop_Brick4" unique_id=154595419]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8497, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Prop_Brick4
+scale: 1.00
+0.26x0.25x0.22"
+
+[node name="Prop_Chimney" type="Node3D" parent="MedievalVillage" unique_id=946634069 instance=ExtResource("160_k7ocj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 296.2062, 0, 211.0572)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Prop_Chimney" unique_id=820271644]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.7779, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Prop_Chimney
+scale: 1.00
+0.95x3.18x1.00"
+
+[node name="Prop_Chimney2" type="Node3D" parent="MedievalVillage" unique_id=1453209394 instance=ExtResource("161_k2wyi")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 329.118, 0, 211.0572)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Prop_Chimney2" unique_id=851013331]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.6, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Prop_Chimney2
+scale: 1.00
+0.95x3.00x0.99"
+
+[node name="Prop_Crate" type="Node3D" parent="MedievalVillage" unique_id=69952333 instance=ExtResource("162_vn3c7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 362.0298, -0.0034, 211.0572)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Prop_Crate" unique_id=2115258457]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.6596, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Prop_Crate
+scale: 1.00
+1.08x1.06x1.08"
+
+[node name="Prop_ExteriorBorder_Corner" type="Node3D" parent="MedievalVillage" unique_id=708750999 instance=ExtResource("163_accqq")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 394.9416, 0, 211.0572)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Prop_ExteriorBorder_Corner" unique_id=1872136053]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.734, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Prop_ExteriorBorder_Corner
+scale: 1.00
+0.70x0.13x0.70"
+
+[node name="Prop_ExteriorBorder_Straight1" type="Node3D" parent="MedievalVillage" unique_id=1439157686 instance=ExtResource("164_mwkis")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 427.8534, 0, 211.0572)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Prop_ExteriorBorder_Straight1" unique_id=420614184]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.734, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Prop_ExteriorBorder_Straight1
+scale: 1.00
+2.00x0.13x0.70"
+
+[node name="Prop_ExteriorBorder_Straight2" type="Node3D" parent="MedievalVillage" unique_id=888747232 instance=ExtResource("165_buvxv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 243.969)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Prop_ExteriorBorder_Straight2" unique_id=2023558730]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.734, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Prop_ExteriorBorder_Straight2
+scale: 1.00
+2.00x0.13x0.70"
+
+[node name="Prop_MetalFence_Ornament" type="Node3D" parent="MedievalVillage" unique_id=140161959 instance=ExtResource("166_hn03o")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 32.9118, 0, 243.969)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Prop_MetalFence_Ornament" unique_id=1966942040]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.4524, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Prop_MetalFence_Ornament
+scale: 1.00
+1.95x2.85x0.16"
+
+[node name="Prop_MetalFence_Simple" type="Node3D" parent="MedievalVillage" unique_id=1942687320 instance=ExtResource("167_o7i4j")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 65.8236, 0, 243.969)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Prop_MetalFence_Simple" unique_id=1778826607]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.4684, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Prop_MetalFence_Simple
+scale: 1.00
+1.95x2.87x0.16"
+
+[node name="Prop_Support" type="Node3D" parent="MedievalVillage" unique_id=2142902031 instance=ExtResource("168_dnxne")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 98.7354, -1.2114, 243.969)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Prop_Support" unique_id=1910195836]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.3086, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Prop_Support
+scale: 1.00
+0.20x1.71x2.04"
+
+[node name="Prop_Vine1" type="Node3D" parent="MedievalVillage" unique_id=837688327 instance=ExtResource("169_s5osm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 131.6472, 2.1205, 243.969)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Prop_Vine1" unique_id=514662885]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.2026, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Prop_Vine1
+scale: 1.00
+1.54x2.60x0.22"
+
+[node name="Prop_Vine2" type="Node3D" parent="MedievalVillage" unique_id=113008243 instance=ExtResource("170_ke7wn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 164.559, 2.1205, 243.969)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Prop_Vine2" unique_id=1595601714]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.2026, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Prop_Vine2
+scale: 1.00
+1.39x2.60x0.21"
+
+[node name="Prop_Vine4" type="Node3D" parent="MedievalVillage" unique_id=489143692 instance=ExtResource("171_6n3sj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 197.4708, 1.0139, 243.969)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Prop_Vine4" unique_id=1788757272]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.1882, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Prop_Vine4
+scale: 1.00
+1.02x1.59x0.15"
+
+[node name="Prop_Vine5" type="Node3D" parent="MedievalVillage" unique_id=1033158903 instance=ExtResource("172_jww0b")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 230.3826, 1.9548, 243.969)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Prop_Vine5" unique_id=1992959481]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.5857, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Prop_Vine5
+scale: 1.00
+2.30x2.99x1.13"
+
+[node name="Prop_Vine6" type="Node3D" parent="MedievalVillage" unique_id=425493399 instance=ExtResource("173_k7deg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 263.2944, 1.072, 243.969)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Prop_Vine6" unique_id=1189904423]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.0683, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Prop_Vine6
+scale: 1.00
+4.14x2.47x1.47"
+
+[node name="Prop_Vine9" type="Node3D" parent="MedievalVillage" unique_id=1189362364 instance=ExtResource("174_xoy10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 296.2062, 0.6334, 243.969)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Prop_Vine9" unique_id=868569675]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.0672, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Prop_Vine9
+scale: 1.00
+4.14x1.47x1.47"
+
+[node name="Prop_Wagon" type="Node3D" parent="MedievalVillage" unique_id=414043554 instance=ExtResource("175_n2a14")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 329.118, -0.0031, 243.969)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Prop_Wagon" unique_id=155024155]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.1292, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Prop_Wagon
+scale: 1.00
+1.95x1.53x4.02"
+
+[node name="Prop_WoodenFence_Extension1" type="Node3D" parent="MedievalVillage" unique_id=896250173 instance=ExtResource("176_6sdi2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 362.0298, 0.0283, 243.969)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Prop_WoodenFence_Extension1" unique_id=855734769]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.4381, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Prop_WoodenFence_Extension1
+scale: 1.00
+2.04x0.84x0.11"
+
+[node name="Prop_WoodenFence_Extension2" type="Node3D" parent="MedievalVillage" unique_id=1810706980 instance=ExtResource("177_l6dd1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 394.9416, 0.0283, 243.969)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Prop_WoodenFence_Extension2" unique_id=1569053304]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.4381, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Prop_WoodenFence_Extension2
+scale: 1.00
+2.03x0.84x0.11"
+
+[node name="Prop_WoodenFence_Single" type="Node3D" parent="MedievalVillage" unique_id=1707424488 instance=ExtResource("178_2syrt")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 427.8534, 0.0283, 243.969)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Prop_WoodenFence_Single" unique_id=1027049076]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.4381, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Prop_WoodenFence_Single
+scale: 1.00
+2.06x0.84x0.12"
+
+[node name="Roof_2x4_RoundTile" type="Node3D" parent="MedievalVillage" unique_id=1395948073 instance=ExtResource("179_pluja")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.3416, 276.8808)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Roof_2x4_RoundTile" unique_id=921708512]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.2657, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Roof_2x4_RoundTile
+scale: 1.00
+3.29x2.67x4.23"
+
+[node name="Roof_Dormer_RoundTile" type="Node3D" parent="MedievalVillage" unique_id=1658469021 instance=ExtResource("180_a1kwr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 32.9118, -0.0297, 276.8808)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Roof_Dormer_RoundTile" unique_id=69482919]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.2731, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Roof_Dormer_RoundTile
+scale: 1.00
+1.97x2.67x2.44"
+
+[node name="Roof_FrontSupports" type="Node3D" parent="MedievalVillage" unique_id=2141167594 instance=ExtResource("181_1kwg2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 65.8236, 0.1183, 276.8808)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Roof_FrontSupports" unique_id=1261966792]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8312, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Roof_FrontSupports
+scale: 1.00
+5.49x0.23x0.65"
+
+[node name="Roof_Front_Brick2" type="Node3D" parent="MedievalVillage" unique_id=2101141264 instance=ExtResource("182_q6h0q")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 98.7354, 0.1331, 276.8808)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Roof_Front_Brick2" unique_id=1970096335]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.3749, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Roof_Front_Brick2
+scale: 1.00
+2.61x1.77x0.75"
+
+[node name="Roof_Front_Brick4" type="Node3D" parent="MedievalVillage" unique_id=1687618986 instance=ExtResource("183_6her3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 131.6472, 0.1318, 276.8808)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Roof_Front_Brick4" unique_id=1586444311]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.6685, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Roof_Front_Brick4
+scale: 1.00
+4.40x3.07x1.13"
+
+[node name="Roof_Front_Brick4_Half_L" type="Node3D" parent="MedievalVillage" unique_id=778809784 instance=ExtResource("184_32v86")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 164.559, 0.1318, 276.8808)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Roof_Front_Brick4_Half_L" unique_id=796785244]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.7967, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Roof_Front_Brick4_Half_L
+scale: 1.00
+2.41x3.20x0.49"
+
+[node name="Roof_Front_Brick4_Half_R" type="Node3D" parent="MedievalVillage" unique_id=669636215 instance=ExtResource("185_ot4w4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 197.4708, 0.1318, 276.8808)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Roof_Front_Brick4_Half_R" unique_id=474793259]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.7967, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Roof_Front_Brick4_Half_R
+scale: 1.00
+2.42x3.20x0.49"
+
+[node name="Roof_Front_Brick6" type="Node3D" parent="MedievalVillage" unique_id=1849330289 instance=ExtResource("186_g1qjy")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 230.3826, 0.1318, 276.8808)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Roof_Front_Brick6" unique_id=1226292863]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 5.1158, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Roof_Front_Brick6
+scale: 1.00
+6.69x4.52x1.13"
+
+[node name="Roof_Front_Brick6_Half_L" type="Node3D" parent="MedievalVillage" unique_id=1854199334 instance=ExtResource("187_dpmds")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 263.2944, 0.1318, 276.8808)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Roof_Front_Brick6_Half_L" unique_id=1037611394]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 5.1158, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Roof_Front_Brick6_Half_L
+scale: 1.00
+3.41x4.52x0.49"
+
+[node name="Roof_Front_Brick6_Half_R" type="Node3D" parent="MedievalVillage" unique_id=1790851751 instance=ExtResource("188_on7eh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 296.2062, 0.1318, 276.8808)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Roof_Front_Brick6_Half_R" unique_id=18280730]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 5.1158, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Roof_Front_Brick6_Half_R
+scale: 1.00
+3.40x4.52x0.49"
+
+[node name="Roof_Front_Brick8" type="Node3D" parent="MedievalVillage" unique_id=457277252 instance=ExtResource("189_sdvwl")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 329.118, 0.1318, 276.8808)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Roof_Front_Brick8" unique_id=1466341362]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 6.0459, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Roof_Front_Brick8
+scale: 1.00
+8.51x5.45x1.13"
+
+[node name="Roof_Front_Brick8_Half_L" type="Node3D" parent="MedievalVillage" unique_id=1798327305 instance=ExtResource("190_28k2j")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 362.0298, 0.1318, 276.8808)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Roof_Front_Brick8_Half_L" unique_id=1503388924]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 6.0459, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Roof_Front_Brick8_Half_L
+scale: 1.00
+4.33x5.45x0.49"
+
+[node name="Roof_Front_Brick8_Half_R" type="Node3D" parent="MedievalVillage" unique_id=1907343739 instance=ExtResource("191_hw8ui")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 394.9416, 0.1318, 276.8808)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Roof_Front_Brick8_Half_R" unique_id=665045300]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 6.0459, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Roof_Front_Brick8_Half_R
+scale: 1.00
+4.35x5.45x0.49"
+
+[node name="Roof_Log" type="Node3D" parent="MedievalVillage" unique_id=576159573 instance=ExtResource("192_g288h")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 427.8534, -3.8487, 276.8808)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Roof_Log" unique_id=1882081569]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.9869, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Roof_Log
+scale: 1.00
+1.15x1.39x10.70"
+
+[node name="Roof_Modular_RoundTiles" type="Node3D" parent="MedievalVillage" unique_id=1580586916 instance=ExtResource("193_frwe2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.0064, 309.7926)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Roof_Modular_RoundTiles" unique_id=257474407]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.1055, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Roof_Modular_RoundTiles
+scale: 1.00
+0.66x0.51x2.25"
+
+[node name="Roof_RoundTile_2x1" type="Node3D" parent="MedievalVillage" unique_id=1449670860 instance=ExtResource("194_fejs4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 32.9118, 0.3416, 309.7926)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Roof_RoundTile_2x1" unique_id=2112737631]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.2589, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Roof_RoundTile_2x1
+scale: 1.00
+3.30x2.66x1.95"
+
+[node name="Roof_RoundTile_2x1_Long" type="Node3D" parent="MedievalVillage" unique_id=1157768986 instance=ExtResource("195_xl3x0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 65.8236, 1.0081, 309.7926)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Roof_RoundTile_2x1_Long" unique_id=1192031119]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.9254, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Roof_RoundTile_2x1_Long
+scale: 1.00
+4.35x3.33x1.95"
+
+[node name="Roof_RoundTiles_4x4" type="Node3D" parent="MedievalVillage" unique_id=315620925 instance=ExtResource("196_fim58")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 98.7354, 0.5157, 309.7926)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Roof_RoundTiles_4x4" unique_id=1181789055]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.8494, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Roof_RoundTiles_4x4
+scale: 1.00
+5.51x4.25x5.56"
+
+[node name="Roof_RoundTiles_4x6" type="Node3D" parent="MedievalVillage" unique_id=1801668437 instance=ExtResource("197_nfnbe")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 131.6472, 0.5157, 309.7926)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Roof_RoundTiles_4x6" unique_id=640107539]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.8336, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Roof_RoundTiles_4x6
+scale: 1.00
+5.51x4.23x7.57"
+
+[node name="Roof_RoundTiles_4x8" type="Node3D" parent="MedievalVillage" unique_id=84292034 instance=ExtResource("198_ek8xt")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 164.559, 0.5157, 309.7926)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Roof_RoundTiles_4x8" unique_id=435936712]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.8292, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Roof_RoundTiles_4x8
+scale: 1.00
+5.51x4.23x9.68"
+
+[node name="Roof_RoundTiles_6x10" type="Node3D" parent="MedievalVillage" unique_id=1136529886 instance=ExtResource("199_tu2wh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 197.4708, 0.7821, 309.7926)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Roof_RoundTiles_6x10" unique_id=983441225]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 6.2722, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Roof_RoundTiles_6x10
+scale: 1.00
+8.25x5.67x11.85"
+
+[node name="Roof_RoundTiles_6x12" type="Node3D" parent="MedievalVillage" unique_id=1855185120 instance=ExtResource("200_6fbk6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 230.3826, 0.7821, 309.7926)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Roof_RoundTiles_6x12" unique_id=1965372781]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 6.2722, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Roof_RoundTiles_6x12
+scale: 1.00
+8.25x5.67x13.66"
+
+[node name="Roof_RoundTiles_6x14" type="Node3D" parent="MedievalVillage" unique_id=548387258 instance=ExtResource("201_5r3jx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 263.2944, 0.7821, 309.7926)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Roof_RoundTiles_6x14" unique_id=355881949]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 6.2722, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Roof_RoundTiles_6x14
+scale: 1.00
+8.25x5.67x15.71"
+
+[node name="Roof_RoundTiles_6x4" type="Node3D" parent="MedievalVillage" unique_id=448716474 instance=ExtResource("202_5s1l1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 296.2062, 0.7821, 309.7926)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Roof_RoundTiles_6x4" unique_id=442824374]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 6.2722, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Roof_RoundTiles_6x4
+scale: 1.00
+8.25x5.67x4.99"
+
+[node name="Roof_RoundTiles_6x6" type="Node3D" parent="MedievalVillage" unique_id=561728737 instance=ExtResource("203_x0lfb")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 329.118, 0.7821, 309.7926)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Roof_RoundTiles_6x6" unique_id=1091977796]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 6.2722, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Roof_RoundTiles_6x6
+scale: 1.00
+8.25x5.67x8.03"
+
+[node name="Roof_RoundTiles_6x8" type="Node3D" parent="MedievalVillage" unique_id=387137802 instance=ExtResource("204_qqr44")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 362.0298, 0.7821, 309.7926)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Roof_RoundTiles_6x8" unique_id=1775485228]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 6.2722, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Roof_RoundTiles_6x8
+scale: 1.00
+8.25x5.67x9.68"
+
+[node name="Roof_RoundTiles_8x10" type="Node3D" parent="MedievalVillage" unique_id=1671851905 instance=ExtResource("205_jlmd7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 394.9416, 0.78, 309.7926)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Roof_RoundTiles_8x10" unique_id=111405197]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 7.3813, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Roof_RoundTiles_8x10
+scale: 1.00
+9.95x6.78x11.86"
+
+[node name="Roof_RoundTiles_8x12" type="Node3D" parent="MedievalVillage" unique_id=1877198644 instance=ExtResource("206_eqk2d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 427.8534, 0.78, 309.7926)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Roof_RoundTiles_8x12" unique_id=2094915848]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 7.3813, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Roof_RoundTiles_8x12
+scale: 1.00
+9.95x6.78x14.13"
+
+[node name="Roof_RoundTiles_8x14" type="Node3D" parent="MedievalVillage" unique_id=1714894869 instance=ExtResource("207_d03oq")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.78, 342.7044)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Roof_RoundTiles_8x14" unique_id=1558132791]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 7.3813, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Roof_RoundTiles_8x14
+scale: 1.00
+9.95x6.78x15.71"
+
+[node name="Roof_RoundTiles_8x8" type="Node3D" parent="MedievalVillage" unique_id=881354562 instance=ExtResource("208_bbgj5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 32.9118, 0.78, 342.7044)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Roof_RoundTiles_8x8" unique_id=2080906390]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 7.3813, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Roof_RoundTiles_8x8
+scale: 1.00
+9.95x6.78x10.33"
+
+[node name="Roof_Support2" type="Node3D" parent="MedievalVillage" unique_id=244869801 instance=ExtResource("209_bawsm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 65.8236, 0.6773, 342.7044)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Roof_Support2" unique_id=862302140]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.3429, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Roof_Support2
+scale: 1.00
+0.20x0.74x0.77"
+
+[node name="Roof_Tower_RoundTiles" type="Node3D" parent="MedievalVillage" unique_id=976455188 instance=ExtResource("210_rxvu0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 98.7354, 0.572, 342.7044)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Roof_Tower_RoundTiles" unique_id=2109196609]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 7.9608, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Roof_Tower_RoundTiles
+scale: 1.00
+5.65x7.36x5.43"
+
+[node name="Roof_Wooden_2x1" type="Node3D" parent="MedievalVillage" unique_id=1382352162 instance=ExtResource("211_sndxt")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 131.6472, 0.1612, 342.7044)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Roof_Wooden_2x1" unique_id=1799784387]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.8484, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Roof_Wooden_2x1
+scale: 1.00
+2.26x1.25x1.56"
+
+[node name="Roof_Wooden_2x1_Center" type="Node3D" parent="MedievalVillage" unique_id=465027330 instance=ExtResource("212_6bimx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 164.559, 0.1453, 342.7044)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Roof_Wooden_2x1_Center" unique_id=1941292158]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.8075, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Roof_Wooden_2x1_Center
+scale: 1.00
+2.00x1.21x1.50"
+
+[node name="Roof_Wooden_2x1_Center_Mirror" type="Node3D" parent="MedievalVillage" unique_id=601934253 instance=ExtResource("213_1q64w")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 197.4708, 0.1453, 342.7044)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Roof_Wooden_2x1_Center_Mirror" unique_id=1032494597]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.8075, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Roof_Wooden_2x1_Center_Mirror
+scale: 1.00
+2.00x1.21x1.50"
+
+[node name="Roof_Wooden_2x1_Corner" type="Node3D" parent="MedievalVillage" unique_id=1650101885 instance=ExtResource("214_ne3i6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 230.3826, 0.1688, 342.7044)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Roof_Wooden_2x1_Corner" unique_id=169119440]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.7831, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Roof_Wooden_2x1_Corner
+scale: 1.00
+1.54x1.18x1.56"
+
+[node name="Roof_Wooden_2x1_L" type="Node3D" parent="MedievalVillage" unique_id=579754170 instance=ExtResource("215_5fq4b")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 263.2944, 0.1612, 342.7044)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Roof_Wooden_2x1_L" unique_id=718834043]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.8484, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Roof_Wooden_2x1_L
+scale: 1.00
+2.13x1.25x1.56"
+
+[node name="Roof_Wooden_2x1_Middle" type="Node3D" parent="MedievalVillage" unique_id=554442956 instance=ExtResource("216_klj25")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 296.2062, -0.9243, 342.7044)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Roof_Wooden_2x1_Middle" unique_id=1837803823]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.7379, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Roof_Wooden_2x1_Middle
+scale: 1.00
+2.00x0.14x2.00"
+
+[node name="Roof_Wooden_2x1_R" type="Node3D" parent="MedievalVillage" unique_id=23115163 instance=ExtResource("217_fma6n")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 329.118, 0.1612, 342.7044)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Roof_Wooden_2x1_R" unique_id=247235081]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.8484, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Roof_Wooden_2x1_R
+scale: 1.00
+2.13x1.25x1.56"
+
+[node name="Stair_Interior_Rails" type="Node3D" parent="MedievalVillage" unique_id=1649053842 instance=ExtResource("218_pohe6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 362.0298, -0.0225, 342.7044)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Stair_Interior_Rails" unique_id=642366357]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.5306, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Stair_Interior_Rails
+scale: 1.00
+1.72x3.93x4.56"
+
+[node name="Stair_Interior_Simple" type="Node3D" parent="MedievalVillage" unique_id=1124963814 instance=ExtResource("219_rx6u3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 394.9416, 0.0104, 342.7044)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Stair_Interior_Simple" unique_id=357018019]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.635, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Stair_Interior_Simple
+scale: 1.00
+1.68x3.04x4.62"
+
+[node name="Stair_Interior_Solid" type="Node3D" parent="MedievalVillage" unique_id=1302363191 instance=ExtResource("220_6fwvu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 427.8534, 0.0182, 342.7044)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Stair_Interior_Solid" unique_id=1725835171]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.646, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Stair_Interior_Solid
+scale: 1.00
+1.77x3.05x4.71"
+
+[node name="Stair_Interior_SolidExtended" type="Node3D" parent="MedievalVillage" unique_id=246457814 instance=ExtResource("221_xt5kn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.0182, 375.6162)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Stair_Interior_SolidExtended" unique_id=1573107772]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.646, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Stair_Interior_SolidExtended
+scale: 1.00
+1.77x3.05x6.16"
+
+[node name="Stairs_Exterior_NoFirstStep" type="Node3D" parent="MedievalVillage" unique_id=429724338 instance=ExtResource("222_taq7g")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 32.9118, 0, 375.6162)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Stairs_Exterior_NoFirstStep" unique_id=2064563085]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.6, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Stairs_Exterior_NoFirstStep
+scale: 1.00
+2.00x1.00x2.08"
+
+[node name="Stairs_Exterior_Platform" type="Node3D" parent="MedievalVillage" unique_id=1825857300 instance=ExtResource("223_oh1h5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 65.8236, 0, 375.6162)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Stairs_Exterior_Platform" unique_id=1414366067]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.6, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Stairs_Exterior_Platform
+scale: 1.00
+2.00x1.00x2.00"
+
+[node name="Stairs_Exterior_Platform45" type="Node3D" parent="MedievalVillage" unique_id=439355818 instance=ExtResource("224_uo6lm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 98.7354, 0, 375.6162)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Stairs_Exterior_Platform45" unique_id=1565056745]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.6, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Stairs_Exterior_Platform45
+scale: 1.00
+2.00x1.00x2.00"
+
+[node name="Stairs_Exterior_Platform45Clean" type="Node3D" parent="MedievalVillage" unique_id=1929395346 instance=ExtResource("225_1f2gd")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 131.6472, 0, 375.6162)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Stairs_Exterior_Platform45Clean" unique_id=703866273]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.6, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Stairs_Exterior_Platform45Clean
+scale: 1.00
+2.00x1.00x2.00"
+
+[node name="Stairs_Exterior_PlatformU" type="Node3D" parent="MedievalVillage" unique_id=136197977 instance=ExtResource("226_oa6lg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 164.559, 0, 375.6162)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Stairs_Exterior_PlatformU" unique_id=678663656]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.6, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Stairs_Exterior_PlatformU
+scale: 1.00
+2.00x1.00x2.00"
+
+[node name="Stairs_Exterior_SidePlatform" type="Node3D" parent="MedievalVillage" unique_id=1298137493 instance=ExtResource("227_dnusi")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 197.4708, 0, 375.6162)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Stairs_Exterior_SidePlatform" unique_id=355759532]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.6, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Stairs_Exterior_SidePlatform
+scale: 1.00
+2.00x1.00x2.00"
+
+[node name="Stairs_Exterior_Sides" type="Node3D" parent="MedievalVillage" unique_id=1272511697 instance=ExtResource("228_teq5g")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 230.3826, 0, 375.6162)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Stairs_Exterior_Sides" unique_id=589756312]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.6, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Stairs_Exterior_Sides
+scale: 1.00
+2.00x1.00x2.00"
+
+[node name="Stairs_Exterior_Sides45" type="Node3D" parent="MedievalVillage" unique_id=1149355333 instance=ExtResource("229_ovnrl")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 263.2944, 0, 375.6162)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Stairs_Exterior_Sides45" unique_id=131933122]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.6, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Stairs_Exterior_Sides45
+scale: 1.00
+2.00x1.00x2.00"
+
+[node name="Stairs_Exterior_SidesU" type="Node3D" parent="MedievalVillage" unique_id=82771274 instance=ExtResource("230_ydjjq")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 296.2062, 0, 375.6162)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Stairs_Exterior_SidesU" unique_id=1799463538]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.6, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Stairs_Exterior_SidesU
+scale: 1.00
+2.00x1.00x2.00"
+
+[node name="Stairs_Exterior_SingleSide" type="Node3D" parent="MedievalVillage" unique_id=1619557913 instance=ExtResource("231_g5cou")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 329.118, 0, 375.6162)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Stairs_Exterior_SingleSide" unique_id=446557938]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.6, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Stairs_Exterior_SingleSide
+scale: 1.00
+0.20x1.00x2.00"
+
+[node name="Stairs_Exterior_SingleSideThick" type="Node3D" parent="MedievalVillage" unique_id=944679222 instance=ExtResource("232_j87ew")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 362.0298, 0, 375.6162)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Stairs_Exterior_SingleSideThick" unique_id=1841293408]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.6, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Stairs_Exterior_SingleSideThick
+scale: 1.00
+0.40x1.00x2.00"
+
+[node name="Stairs_Exterior_Straight" type="Node3D" parent="MedievalVillage" unique_id=723034838 instance=ExtResource("233_ncj5q")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 394.9416, 0.2037, 375.6162)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Stairs_Exterior_Straight" unique_id=1791733530]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.8037, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Stairs_Exterior_Straight
+scale: 1.00
+2.00x1.20x2.08"
+
+[node name="Stairs_Exterior_Straight_Center" type="Node3D" parent="MedievalVillage" unique_id=2115657805 instance=ExtResource("234_8gw3n")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 427.8534, 0.2037, 375.6162)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Stairs_Exterior_Straight_Center" unique_id=1794751071]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.6221, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Stairs_Exterior_Straight_Center
+scale: 1.00
+2.00x1.02x2.08"
+
+[node name="Stairs_Exterior_Straight_L" type="Node3D" parent="MedievalVillage" unique_id=189942456 instance=ExtResource("235_lwn4j")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2037, 408.528)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Stairs_Exterior_Straight_L" unique_id=1941802829]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.8037, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Stairs_Exterior_Straight_L
+scale: 1.00
+2.00x1.20x2.08"
+
+[node name="Stairs_Exterior_Straight_R" type="Node3D" parent="MedievalVillage" unique_id=1658323222 instance=ExtResource("236_1rpo0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 32.9118, 0.2037, 408.528)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Stairs_Exterior_Straight_R" unique_id=281421876]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.8037, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Stairs_Exterior_Straight_R
+scale: 1.00
+2.00x1.20x2.08"
+
+[node name="Wall_Arch" type="Node3D" parent="MedievalVillage" unique_id=1172661306 instance=ExtResource("237_gtgpv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 65.8236, 0, 408.528)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Wall_Arch" unique_id=640382286]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.6, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Wall_Arch
+scale: 1.00
+2.00x3.00x0.06"
+
+[node name="Wall_BottomCover" type="Node3D" parent="MedievalVillage" unique_id=747254616 instance=ExtResource("238_4o3yp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 98.7354, 0.1168, 408.528)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Wall_BottomCover" unique_id=1220377404]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8375, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Wall_BottomCover
+scale: 1.00
+2.00x0.24x0.43"
+
+[node name="Wall_Plaster_Door_Flat" type="Node3D" parent="MedievalVillage" unique_id=1169023094 instance=ExtResource("239_0mcnv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 131.6472, 0, 408.528)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Wall_Plaster_Door_Flat" unique_id=152368383]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.7227, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Wall_Plaster_Door_Flat
+scale: 1.00
+2.00x3.12x0.41"
+
+[node name="Wall_Plaster_Door_Round" type="Node3D" parent="MedievalVillage" unique_id=1186120106 instance=ExtResource("240_x0bns")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 164.559, 0, 408.528)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Wall_Plaster_Door_Round" unique_id=1029025124]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.7227, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Wall_Plaster_Door_Round
+scale: 1.00
+2.00x3.12x0.41"
+
+[node name="Wall_Plaster_Door_RoundInset" type="Node3D" parent="MedievalVillage" unique_id=2046807803 instance=ExtResource("241_d6wqi")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 197.4708, 0, 408.528)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Wall_Plaster_Door_RoundInset" unique_id=1362544829]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.7227, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Wall_Plaster_Door_RoundInset
+scale: 1.00
+2.00x3.12x1.09"
+
+[node name="Wall_Plaster_Straight" type="Node3D" parent="MedievalVillage" unique_id=570867340 instance=ExtResource("242_onwa8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 230.3826, 0.0021, 408.528)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Wall_Plaster_Straight" unique_id=968467798]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.7248, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Wall_Plaster_Straight
+scale: 1.00
+2.00x3.12x0.41"
+
+[node name="Wall_Plaster_Straight_Base" type="Node3D" parent="MedievalVillage" unique_id=39255798 instance=ExtResource("243_03ryv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 263.2944, 0, 408.528)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Wall_Plaster_Straight_Base" unique_id=755057168]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.7227, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Wall_Plaster_Straight_Base
+scale: 1.00
+2.00x3.12x0.41"
+
+[node name="Wall_Plaster_Straight_L" type="Node3D" parent="MedievalVillage" unique_id=189542621 instance=ExtResource("244_ices2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 296.2062, 0, 408.528)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Wall_Plaster_Straight_L" unique_id=905020414]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.7227, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Wall_Plaster_Straight_L
+scale: 1.00
+2.00x3.12x0.41"
+
+[node name="Wall_Plaster_Straight_R" type="Node3D" parent="MedievalVillage" unique_id=581061428 instance=ExtResource("245_dhter")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 329.118, 0, 408.528)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Wall_Plaster_Straight_R" unique_id=557782880]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.7227, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Wall_Plaster_Straight_R
+scale: 1.00
+2.00x3.12x0.41"
+
+[node name="Wall_Plaster_Window_Thin_Round" type="Node3D" parent="MedievalVillage" unique_id=1810561940 instance=ExtResource("246_fqioc")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 362.0298, 0, 408.528)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Wall_Plaster_Window_Thin_Round" unique_id=290848368]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.7227, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Wall_Plaster_Window_Thin_Round
+scale: 1.00
+2.00x3.12x0.41"
+
+[node name="Wall_Plaster_Window_Wide_Flat" type="Node3D" parent="MedievalVillage" unique_id=1180909552 instance=ExtResource("247_i6v7s")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 394.9416, 0, 408.528)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Wall_Plaster_Window_Wide_Flat" unique_id=2146294917]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.7227, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Wall_Plaster_Window_Wide_Flat
+scale: 1.00
+2.00x3.12x0.41"
+
+[node name="Wall_Plaster_Window_Wide_Flat2" type="Node3D" parent="MedievalVillage" unique_id=559668748 instance=ExtResource("248_gkb7n")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 427.8534, 0.023, 408.528)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Wall_Plaster_Window_Wide_Flat2" unique_id=1938892930]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.7457, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Wall_Plaster_Window_Wide_Flat2
+scale: 1.00
+2.00x3.15x0.41"
+
+[node name="Wall_Plaster_Window_Wide_Round" type="Node3D" parent="MedievalVillage" unique_id=431589134 instance=ExtResource("249_b4pv1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 441.4398)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Wall_Plaster_Window_Wide_Round" unique_id=1951552833]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.7227, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Wall_Plaster_Window_Wide_Round
+scale: 1.00
+2.00x3.12x0.41"
+
+[node name="Wall_Plaster_WoodGrid" type="Node3D" parent="MedievalVillage" unique_id=1543353214 instance=ExtResource("250_yn7ka")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 32.9118, 0, 441.4398)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Wall_Plaster_WoodGrid" unique_id=1800927453]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.7227, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Wall_Plaster_WoodGrid
+scale: 1.00
+2.00x3.12x0.41"
+
+[node name="Wall_UnevenBrick_Door_Flat" type="Node3D" parent="MedievalVillage" unique_id=1760183663 instance=ExtResource("251_8j4uu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 65.8236, 0, 441.4398)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Wall_UnevenBrick_Door_Flat" unique_id=1415933024]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.7227, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Wall_UnevenBrick_Door_Flat
+scale: 1.00
+2.00x3.12x0.41"
+
+[node name="Wall_UnevenBrick_Door_Round" type="Node3D" parent="MedievalVillage" unique_id=1762185682 instance=ExtResource("252_yiiqo")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 98.7354, 0, 441.4398)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Wall_UnevenBrick_Door_Round" unique_id=477551751]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.7227, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Wall_UnevenBrick_Door_Round
+scale: 1.00
+2.00x3.12x0.41"
+
+[node name="Wall_UnevenBrick_Straight" type="Node3D" parent="MedievalVillage" unique_id=628139788 instance=ExtResource("253_dqlca")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 131.6472, 0, 441.4398)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Wall_UnevenBrick_Straight" unique_id=1009891855]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.7227, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Wall_UnevenBrick_Straight
+scale: 1.00
+2.00x3.12x0.41"
+
+[node name="Wall_UnevenBrick_Window_Thin_Round" type="Node3D" parent="MedievalVillage" unique_id=1322368313 instance=ExtResource("254_qysy3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 164.559, 0, 441.4398)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Wall_UnevenBrick_Window_Thin_Round" unique_id=1951266228]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.7227, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Wall_UnevenBrick_Window_Thin_Round
+scale: 1.00
+2.00x3.12x0.41"
+
+[node name="Wall_UnevenBrick_Window_Wide_Flat" type="Node3D" parent="MedievalVillage" unique_id=648818197 instance=ExtResource("255_300pj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 197.4708, 0, 441.4398)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Wall_UnevenBrick_Window_Wide_Flat" unique_id=396996031]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.7227, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Wall_UnevenBrick_Window_Wide_Flat
+scale: 1.00
+2.00x3.12x0.41"
+
+[node name="Wall_UnevenBrick_Window_Wide_Round" type="Node3D" parent="MedievalVillage" unique_id=973533050 instance=ExtResource("256_54fgk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 230.3826, 0, 441.4398)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Wall_UnevenBrick_Window_Wide_Round" unique_id=447476495]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.7227, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Wall_UnevenBrick_Window_Wide_Round
+scale: 1.00
+2.00x3.12x0.41"
+
+[node name="WindowShutters_Thin_Flat_Closed" type="Node3D" parent="MedievalVillage" unique_id=1811579239 instance=ExtResource("257_321qr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 263.2944, -1.0932, 441.4398)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/WindowShutters_Thin_Flat_Closed" unique_id=1899638473]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.024, 0)
+pixel_size = 0.015
+billboard = 1
+text = "WindowShutters_Thin_Flat_Closed
+scale: 1.00
+0.85x1.42x0.14"
+
+[node name="WindowShutters_Thin_Flat_Open" type="Node3D" parent="MedievalVillage" unique_id=74153838 instance=ExtResource("258_o5eod")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 296.2062, -1.0932, 441.4398)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/WindowShutters_Thin_Flat_Open" unique_id=1390663425]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.0242, 0)
+pixel_size = 0.015
+billboard = 1
+text = "WindowShutters_Thin_Flat_Open
+scale: 1.00
+1.35x1.42x0.38"
+
+[node name="WindowShutters_Thin_Round_Closed" type="Node3D" parent="MedievalVillage" unique_id=1540409845 instance=ExtResource("259_lkin7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 329.118, -1.0932, 441.4398)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/WindowShutters_Thin_Round_Closed" unique_id=1749150903]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.1184, 0)
+pixel_size = 0.015
+billboard = 1
+text = "WindowShutters_Thin_Round_Closed
+scale: 1.00
+0.87x1.52x0.14"
+
+[node name="WindowShutters_Thin_Round_Open" type="Node3D" parent="MedievalVillage" unique_id=2145120619 instance=ExtResource("260_88orj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 362.0298, -1.0932, 441.4398)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/WindowShutters_Thin_Round_Open" unique_id=746108540]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.1184, 0)
+pixel_size = 0.015
+billboard = 1
+text = "WindowShutters_Thin_Round_Open
+scale: 1.00
+1.61x1.52x0.38"
+
+[node name="WindowShutters_Wide_Flat_Closed" type="Node3D" parent="MedievalVillage" unique_id=792000715 instance=ExtResource("261_b77x2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 394.9416, -1.0932, 441.4398)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/WindowShutters_Wide_Flat_Closed" unique_id=2006933361]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.024, 0)
+pixel_size = 0.015
+billboard = 1
+text = "WindowShutters_Wide_Flat_Closed
+scale: 1.00
+1.35x1.42x0.14"
+
+[node name="WindowShutters_Wide_Flat_Open" type="Node3D" parent="MedievalVillage" unique_id=937282473 instance=ExtResource("262_jiny1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 427.8534, -1.0932, 441.4398)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/WindowShutters_Wide_Flat_Open" unique_id=483909901]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.024, 0)
+pixel_size = 0.015
+billboard = 1
+text = "WindowShutters_Wide_Flat_Open
+scale: 1.00
+2.48x1.42x0.46"
+
+[node name="WindowShutters_Wide_Round_Closed" type="Node3D" parent="MedievalVillage" unique_id=983959132 instance=ExtResource("263_1rcgo")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.0932, 474.3516)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/WindowShutters_Wide_Round_Closed" unique_id=1206820287]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.2472, 0)
+pixel_size = 0.015
+billboard = 1
+text = "WindowShutters_Wide_Round_Closed
+scale: 1.00
+1.35x1.65x0.14"
+
+[node name="WindowShutters_Wide_Round_Open" type="Node3D" parent="MedievalVillage" unique_id=684683030 instance=ExtResource("264_abmd5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 32.9118, -1.0932, 474.3516)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/WindowShutters_Wide_Round_Open" unique_id=209711084]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.2472, 0)
+pixel_size = 0.015
+billboard = 1
+text = "WindowShutters_Wide_Round_Open
+scale: 1.00
+2.30x1.65x0.47"
+
+[node name="Window_Roof_Thin" type="Node3D" parent="MedievalVillage" unique_id=1103803151 instance=ExtResource("265_u1qp7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 65.8236, -1.3382, 474.3516)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Window_Roof_Thin" unique_id=933873828]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.7773, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Window_Roof_Thin
+scale: 1.00
+0.85x1.18x1.18"
+
+[node name="Window_Roof_Wide" type="Node3D" parent="MedievalVillage" unique_id=88683684 instance=ExtResource("266_2eui3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 98.7354, -1.3382, 474.3516)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Window_Roof_Wide" unique_id=192761867]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.7811, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Window_Roof_Wide
+scale: 1.00
+1.42x1.18x1.18"
+
+[node name="Window_Thin_Flat1" type="Node3D" parent="MedievalVillage" unique_id=1790939360 instance=ExtResource("267_23oln")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 131.6472, -0.9747, 474.3516)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Window_Thin_Flat1" unique_id=1708051817]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.158, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Window_Thin_Flat1
+scale: 1.00
+0.79x1.56x0.44"
+
+[node name="Window_Thin_Round1" type="Node3D" parent="MedievalVillage" unique_id=1653257876 instance=ExtResource("268_3nyt7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 164.559, -1.016, 474.3516)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Window_Thin_Round1" unique_id=1760977125]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.2047, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Window_Thin_Round1
+scale: 1.00
+0.89x1.60x0.34"
+
+[node name="Window_Wide_Flat1" type="Node3D" parent="MedievalVillage" unique_id=1667157085 instance=ExtResource("269_c21kl")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 197.4708, -0.9442, 474.3516)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Window_Wide_Flat1" unique_id=936005228]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.1801, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Window_Wide_Flat1
+scale: 1.00
+1.61x1.58x0.68"
+
+[node name="Window_Wide_Round1" type="Node3D" parent="MedievalVillage" unique_id=456996769 instance=ExtResource("270_qww8k")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 230.3826, -1.016, 474.3516)
+
+[node name="Label3D" type="Label3D" parent="MedievalVillage/Window_Wide_Round1" unique_id=1188362011]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.3257, 0)
+pixel_size = 0.015
+billboard = 1
+text = "Window_Wide_Round1
+scale: 1.00
+1.36x1.73x0.53"
+
+[node name="Scenes" type="Node3D" parent="." unique_id=1050919493]
+
+[node name="ZooCamera" type="Camera3D" parent="." unique_id=1564588213]
+transform = Transform3D(0.70710677, -0.49999997, 0.49999997, 0, 0.70710677, 0.70710677, -0.70710677, -0.49999997, 0.49999997, 433.83203, 310.99313, 482.28705)
+projection = 1
+current = true
+size = 472.28705

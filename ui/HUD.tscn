@@ -1,0 +1,483 @@
+[gd_scene load_steps=8 format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/hud.gd" id="1_hud_script"]
+[ext_resource type="FontFile" path="res://assets/fonts/fa-solid-900.ttf" id="2_fa_solid"]
+[ext_resource type="Theme" path="res://ui/ember_theme.tres" id="3_ember_theme"]
+[ext_resource type="Texture2D" path="res://assets/logo.png" id="4_logo"]
+
+[sub_resource type="Shader" id="Shader_vignette"]
+code = "shader_type canvas_item;
+
+uniform float vignette_intensity : hint_range(0.0, 1.0) = 0.55;
+uniform float vignette_softness : hint_range(0.1, 1.0) = 0.45;
+uniform float grain_amount : hint_range(0.0, 0.08) = 0.018;
+
+float hash(vec2 p) {
+	return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453123);
+}
+
+void fragment() {
+	vec2 uv = UV - vec2(0.5);
+	float dist = length(uv * vec2(1.15, 1.0));
+	float vig = smoothstep(0.32, 0.32 + vignette_softness, dist);
+	float noise = (hash(UV * 512.0) - 0.5) * grain_amount;
+	float alpha = clamp(vig * vignette_intensity + noise, 0.0, 0.85);
+	COLOR = vec4(0.025, 0.028, 0.038, alpha);
+}
+"
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_vignette"]
+shader = SubResource("Shader_vignette")
+shader_parameter/vignette_intensity = 0.55
+shader_parameter/vignette_softness = 0.45
+shader_parameter/grain_amount = 0.018
+
+[sub_resource type="SystemFont" id="SystemFont_tabular"]
+font_names = PackedStringArray("JetBrains Mono", "Liberation Mono", "DejaVu Sans Mono", "monospace")
+font_weight = 600
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_compact_plate"]
+content_margin_left = 14.0
+content_margin_top = 10.0
+content_margin_right = 14.0
+content_margin_bottom = 10.0
+bg_color = Color(0.055, 0.06, 0.078, 0.84)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.478, 0.384, 0.263, 0.85)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+shadow_color = Color(0, 0, 0, 0.45)
+shadow_size = 6
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_respawn_band"]
+content_margin_left = 28.0
+content_margin_top = 14.0
+content_margin_right = 28.0
+content_margin_bottom = 14.0
+bg_color = Color(0.051, 0.055, 0.071, 0.9)
+border_width_left = 2
+border_width_top = 1
+border_width_right = 2
+border_width_bottom = 1
+border_color = Color(0.851, 0.282, 0.231, 0.9)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+shadow_color = Color(0, 0, 0, 0.65)
+shadow_size = 12
+
+[node name="HUD" type="CanvasLayer"]
+script = ExtResource("1_hud_script")
+
+[node name="VignetteOverlay" type="ColorRect" parent="."]
+material = SubResource("ShaderMaterial_vignette")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="GameplayHUD" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme = ExtResource("3_ember_theme")
+
+[node name="TopBar" type="HBoxContainer" parent="GameplayHUD"]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_left = 24.0
+offset_top = 20.0
+offset_right = -24.0
+offset_bottom = 80.0
+grow_horizontal = 2
+mouse_filter = 2
+
+[node name="RelicsPlate" type="PanelContainer" parent="GameplayHUD/TopBar"]
+layout_mode = 2
+size_flags_vertical = 0
+theme_override_styles/panel = SubResource("StyleBoxFlat_compact_plate")
+
+[node name="HBox" type="HBoxContainer" parent="GameplayHUD/TopBar/RelicsPlate"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="RelicsIcon" type="Label" parent="GameplayHUD/TopBar/RelicsPlate/HBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.91, 0.596, 0.22, 1)
+theme_override_fonts/font = ExtResource("2_fa_solid")
+theme_override_font_sizes/font_size = 20
+text = ""
+
+[node name="RelicSlots" type="HBoxContainer" parent="GameplayHUD/TopBar/RelicsPlate/HBox"]
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_constants/separation = 6
+
+[node name="Slot0" type="Panel" parent="GameplayHUD/TopBar/RelicsPlate/HBox/RelicSlots"]
+custom_minimum_size = Vector2(14, 14)
+layout_mode = 2
+
+[node name="Slot1" type="Panel" parent="GameplayHUD/TopBar/RelicsPlate/HBox/RelicSlots"]
+custom_minimum_size = Vector2(14, 14)
+layout_mode = 2
+
+[node name="Slot2" type="Panel" parent="GameplayHUD/TopBar/RelicsPlate/HBox/RelicSlots"]
+custom_minimum_size = Vector2(14, 14)
+layout_mode = 2
+
+[node name="Slot3" type="Panel" parent="GameplayHUD/TopBar/RelicsPlate/HBox/RelicSlots"]
+custom_minimum_size = Vector2(14, 14)
+layout_mode = 2
+
+[node name="Slot4" type="Panel" parent="GameplayHUD/TopBar/RelicsPlate/HBox/RelicSlots"]
+custom_minimum_size = Vector2(14, 14)
+layout_mode = 2
+
+[node name="RelicsLabel" type="Label" parent="GameplayHUD/TopBar/RelicsPlate/HBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.918, 0.894, 0.843, 1)
+theme_override_fonts/font = SubResource("SystemFont_tabular")
+theme_override_font_sizes/font_size = 18
+text = "0 / 5"
+
+[node name="Spacer" type="Control" parent="GameplayHUD/TopBar"]
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 2
+
+[node name="TorchPlate" type="PanelContainer" parent="GameplayHUD/TopBar"]
+layout_mode = 2
+size_flags_vertical = 0
+theme_override_styles/panel = SubResource("StyleBoxFlat_compact_plate")
+
+[node name="VBox" type="VBoxContainer" parent="GameplayHUD/TopBar/TorchPlate"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="TorchHeader" type="HBoxContainer" parent="GameplayHUD/TopBar/TorchPlate/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 10
+alignment = 1
+
+[node name="TimerIcon" type="Label" parent="GameplayHUD/TopBar/TorchPlate/VBox/TorchHeader"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.91, 0.596, 0.22, 1)
+theme_override_fonts/font = ExtResource("2_fa_solid")
+theme_override_font_sizes/font_size = 18
+text = ""
+
+[node name="TimerLabel" type="Label" parent="GameplayHUD/TopBar/TorchPlate/VBox/TorchHeader"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.918, 0.894, 0.843, 1)
+theme_override_fonts/font = SubResource("SystemFont_tabular")
+theme_override_font_sizes/font_size = 20
+text = "02:00"
+
+[node name="TorchBar" type="ProgressBar" parent="GameplayHUD/TopBar/TorchPlate/VBox"]
+custom_minimum_size = Vector2(180, 8)
+layout_mode = 2
+max_value = 120.0
+value = 120.0
+show_percentage = false
+
+[node name="BottomBar" type="VBoxContainer" parent="GameplayHUD"]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -120.0
+offset_top = -48.0
+offset_right = 120.0
+offset_bottom = -18.0
+grow_horizontal = 2
+grow_vertical = 0
+mouse_filter = 2
+theme_override_constants/separation = 4
+
+[node name="StaminaHeader" type="HBoxContainer" parent="GameplayHUD/BottomBar"]
+layout_mode = 2
+theme_override_constants/separation = 6
+alignment = 1
+
+[node name="StaminaIcon" type="Label" parent="GameplayHUD/BottomBar/StaminaHeader"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.604, 0.584, 0.549, 1)
+theme_override_fonts/font = ExtResource("2_fa_solid")
+theme_override_font_sizes/font_size = 13
+text = ""
+
+[node name="StaminaLabel" type="Label" parent="GameplayHUD/BottomBar/StaminaHeader"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.604, 0.584, 0.549, 1)
+theme_override_font_sizes/font_size = 13
+text = "Estamina"
+horizontal_alignment = 1
+
+[node name="StaminaBar" type="ProgressBar" parent="GameplayHUD/BottomBar"]
+custom_minimum_size = Vector2(240, 8)
+layout_mode = 2
+value = 100.0
+show_percentage = false
+
+[node name="RespawnPanel" type="PanelContainer" parent="GameplayHUD"]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -190.0
+offset_top = -40.0
+offset_right = 190.0
+offset_bottom = 40.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_respawn_band")
+
+[node name="VBox" type="VBoxContainer" parent="GameplayHUD/RespawnPanel"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="RespawnLabel" type="Label" parent="GameplayHUD/RespawnPanel/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.918, 0.894, 0.843, 1)
+theme_override_fonts/font = SubResource("SystemFont_tabular")
+theme_override_font_sizes/font_size = 18
+text = "Você caiu! Renascendo em 5.0s..."
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="RespawnBar" type="ProgressBar" parent="GameplayHUD/RespawnPanel/VBox"]
+custom_minimum_size = Vector2(320, 6)
+layout_mode = 2
+max_value = 5.0
+value = 5.0
+show_percentage = false
+
+[node name="MenuBackdrop" type="ColorRect" parent="."]
+visible = false
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.03, 0.035, 0.05, 0.58)
+
+[node name="StartPanel" type="CenterContainer" parent="."]
+visible = false
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("3_ember_theme")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="StartPanel"]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="LogoRect" type="TextureRect" parent="StartPanel/VBoxContainer"]
+custom_minimum_size = Vector2(520, 220)
+layout_mode = 2
+size_flags_horizontal = 4
+texture = ExtResource("4_logo")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="SubtitleLabel" type="Label" parent="StartPanel/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.85)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 2
+theme_override_font_sizes/font_size = 18
+text = "Colete 5 relíquias antes que a tocha se apague"
+horizontal_alignment = 1
+
+[node name="Spacer" type="Control" parent="StartPanel/VBoxContainer"]
+custom_minimum_size = Vector2(0, 6)
+layout_mode = 2
+
+[node name="PlayButton" type="Button" parent="StartPanel/VBoxContainer"]
+custom_minimum_size = Vector2(220, 46)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_font_sizes/font_size = 20
+text = "Jogar"
+
+[node name="CreditsButton" type="Button" parent="StartPanel/VBoxContainer"]
+custom_minimum_size = Vector2(220, 46)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_font_sizes/font_size = 20
+text = "Créditos"
+
+[node name="QuitButton" type="Button" parent="StartPanel/VBoxContainer"]
+custom_minimum_size = Vector2(220, 46)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_font_sizes/font_size = 20
+text = "Sair do jogo"
+
+[node name="CreditsPanel" type="CenterContainer" parent="."]
+visible = false
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("3_ember_theme")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CreditsPanel"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="TitleLabel" type="Label" parent="CreditsPanel/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.949, 0.757, 0.353, 1)
+theme_override_font_sizes/font_size = 32
+text = "CRÉDITOS"
+horizontal_alignment = 1
+
+[node name="CreditsLabel" type="Label" parent="CreditsPanel/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.918, 0.894, 0.843, 1)
+theme_override_font_sizes/font_size = 16
+text = "Ember Relics
+
+Desenvolvido com Godot 4.7.2
+Assets: KayKit / Kenney / Quaternius
+Ícones: FontAwesome"
+horizontal_alignment = 1
+
+[node name="BackButton" type="Button" parent="CreditsPanel/VBoxContainer"]
+custom_minimum_size = Vector2(200, 44)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_font_sizes/font_size = 18
+text = "Voltar"
+
+[node name="EndPanel" type="CenterContainer" parent="."]
+visible = false
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("3_ember_theme")
+
+[node name="Card" type="PanelContainer" parent="EndPanel"]
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="EndPanel/Card"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="TitleLabel" type="Label" parent="EndPanel/Card/VBoxContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 38
+text = "VITÓRIA!"
+horizontal_alignment = 1
+
+[node name="TimeLabel" type="Label" parent="EndPanel/Card/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.604, 0.584, 0.549, 1)
+theme_override_fonts/font = SubResource("SystemFont_tabular")
+theme_override_font_sizes/font_size = 20
+text = "Tempo final: 00:00"
+horizontal_alignment = 1
+
+[node name="RestartButton" type="Button" parent="EndPanel/Card/VBoxContainer"]
+custom_minimum_size = Vector2(240, 46)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_font_sizes/font_size = 18
+text = "Jogar Novamente (R)"
+
+[node name="QuitButton" type="Button" parent="EndPanel/Card/VBoxContainer"]
+custom_minimum_size = Vector2(240, 46)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_font_sizes/font_size = 18
+text = "Sair do Jogo"
+
+[node name="PausePanel" type="CenterContainer" parent="."]
+visible = false
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("3_ember_theme")
+
+[node name="Card" type="PanelContainer" parent="PausePanel"]
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PausePanel/Card"]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="TitleLabel" type="Label" parent="PausePanel/Card/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.949, 0.757, 0.353, 1)
+theme_override_font_sizes/font_size = 34
+text = "JOGO PAUSADO"
+horizontal_alignment = 1
+
+[node name="ResumeButton" type="Button" parent="PausePanel/Card/VBoxContainer"]
+custom_minimum_size = Vector2(240, 46)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_font_sizes/font_size = 18
+text = "Continuar (ESC)"
+
+[node name="RestartButton" type="Button" parent="PausePanel/Card/VBoxContainer"]
+custom_minimum_size = Vector2(240, 46)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_font_sizes/font_size = 18
+text = "Reiniciar"
+
+[node name="QuitButton" type="Button" parent="PausePanel/Card/VBoxContainer"]
+custom_minimum_size = Vector2(240, 46)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_font_sizes/font_size = 18
+text = "Sair do Jogo"
+
+[node name="FullscreenButton" type="Button" parent="."]
+custom_minimum_size = Vector2(44, 44)
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -64.0
+offset_top = 20.0
+offset_right = -20.0
+offset_bottom = 64.0
+grow_horizontal = 0
+theme = ExtResource("3_ember_theme")
+theme_override_fonts/font = ExtResource("2_fa_solid")
+theme_override_font_sizes/font_size = 20
+text = ""
